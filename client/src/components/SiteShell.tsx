@@ -1,1 +1,94 @@
-aW1wb3J0IHsgc3RhcnRMb2dpbiB9IGZyb20gIkAvY29uc3QiOwppbXBvcnQgeyB1c2VBdXRoIH0gZnJvbSAiQC9fY29yZS9ob29rcy91c2VBdXRoIjsKaW1wb3J0IHsgQnV0dG9uIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2J1dHRvbiI7CmltcG9ydCB7IEJvb2tPcGVuLCBMb2dPdXQsIE1lbnUsIFNoaWVsZENoZWNrLCBTcGFya2xlcyB9IGZyb20gImx1Y2lkZS1yZWFjdCI7CmltcG9ydCB7IHVzZVN0YXRlLCB0eXBlIFJlYWN0Tm9kZSB9IGZyb20gInJlYWN0IjsKaW1wb3J0IHsgTGluayB9IGZyb20gIndvdXRlciI7Cgpjb25zdCBuYXZpZ2F0aW9uID0gWwogIHsgaHJlZjogIi9saWJyYXJ5IiwgbGFiZWw6ICLlhoXlrrnlupMiIH0sCiAgeyBocmVmOiAiL3RvcGljcyIsIGxhYmVsOiAi5LiT6aKY5a2m5LmgIiB9LAogIHsgaHJlZjogIi9jb21tdW5pdHkiLCBsYWJlbDogIuS8muWRmOmXruetlCIgfSwKICB7IGhyZWY6ICIvY2hlY2tpbiIsIGxhYmVsOiAi5q+P5pel5omT5Y2hIiB9LAogIHsgaHJlZjogIi9ldmVudHMiLCBsYWJlbDogIua0u+WKqCIgfSwKICB7IGhyZWY6ICIvcmVzb3VyY2VzIiwgbGFiZWw6ICLotYTmupDkuIvovb0iIH0sCl07CgpleHBvcnQgZnVuY3Rpb24gU2l0ZVNoZWxsKHsgY2hpbGRyZW4gfTogeyBjaGlsZHJlbjogUmVhY3ROb2RlIH0pIHsKICBjb25zdCB7IHVzZXIsIGlzQXV0aGVudGljYXRlZCwgbG9hZGluZywgbG9nb3V0IH0gPSB1c2VBdXRoKCk7CiAgY29uc3QgW21lbnVPcGVuLCBzZXRNZW51T3Blbl0gPSB1c2VTdGF0ZShmYWxzZSk7CgogIHJldHVybiAoCiAgICA8ZGl2IGNsYXNzTmFtZT0icGFnZS1zaGVsbCI+CiAgICAgIDxoZWFkZXIgY2xhc3NOYW1lPSJzdGlja3kgdG9wLTAgei00MCBib3JkZXItYiBib3JkZXItWyNkZGNmYjhdLzgwIGJnLVsjZmZmY2Y1XS84OCBiYWNrZHJvcC1ibHVyLXhsIj4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iY29udGFpbmVyIGZsZXggaC1bNzRweF0gaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlbiBnYXAtNSI+CiAgICAgICAgICA8TGluayBocmVmPSIvIiBjbGFzc05hbWU9Imdyb3VwIGZsZXggc2hyaW5rLTAgaXRlbXMtY2VudGVyIGdhcC0zIiBhcmlhLWxhYmVsPSLnn6XooYwgQUkg5Lqy5a2Q5YWx5a2m6aaW6aG1Ij4KICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJncmlkIHNpemUtMTAgcGxhY2UtaXRlbXMtY2VudGVyIHJvdW5kZWQtZnVsbCBib3JkZXIgYm9yZGVyLVsjYjc5MjViXS81MCBiZy1bIzMzMjUxYl0gdGV4dC1bI2Y4ZTRiNV0gc2hhZG93LVswXzdweF8yMHB4X3JnYmEoNzEsNDgsMjUsLjE4KV0gdHJhbnNpdGlvbi10cmFuc2Zvcm0gZHVyYXRpb24tMjAwIGdyb3VwLWhvdmVyOi1yb3RhdGUtNiI+CiAgICAgICAgICAgICAgPFNwYXJrbGVzIGNsYXNzTmFtZT0ic2l6ZS1bMThweF0iIC8+CiAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJsZWFkaW5nLXRpZ2h0Ij4KICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImRpc3BsYXktc2VyaWYgYmxvY2sgdGV4dC1bMTlweF0gZm9udC1zZW1pYm9sZCB0cmFja2luZy1bMC4xM2VtXSB0ZXh0LVsjMzQyNTFiXSI+55+l6KGMPC9zcGFuPgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iYmxvY2sgdGV4dC1bOXB4XSBmb250LW1lZGl1bSB0cmFja2luZy1bMC4xOGVtXSB0ZXh0LVsjOTk3MzRhXSI+QUkgRkFNSUxZIExFQVJOSU5HPC9zcGFuPgogICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICA8L0xpbms+CgogICAgICAgICAgPG5hdiBjbGFzc05hbWU9ImhpZGRlbiBpdGVtcy1jZW50ZXIgZ2FwLTUgbGc6ZmxleCIgYXJpYS1sYWJlbD0i5Li75a+86IiqIj4KICAgICAgICAgICAge25hdmlnYXRpb24uc2xpY2UoMCwgNCkubWFwKGl0ZW0gPT4gKAogICAgICAgICAgICAgIDxMaW5rIGtleT17aXRlbS5ocmVmfSBocmVmPXtpdGVtLmhyZWZ9IGNsYXNzTmFtZT0idGV4dC1zbSB0ZXh0LVsjNjk1YTRjXSB0cmFuc2l0aW9uLWNvbG9ycyBob3Zlcjp0ZXh0LVsjM2IyYTFlXSI+CiAgICAgICAgICAgICAgICB7aXRlbS5sYWJlbH0KICAgICAgICAgICAgICA8L0xpbms+CiAgICAgICAgICAgICkpfQogICAgICAgICAgPC9uYXY+CgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImhpZGRlbiBpdGVtcy1jZW50ZXIgZ2FwLTMgc206ZmxleCI+CiAgICAgICAgICAgIHtsb2FkaW5nID8gbnVsbCA6IGlzQXV0aGVudGljYXRlZCA/ICgKICAgICAgICAgICAgICA8PgogICAgICAgICAgICAgICAge3VzZXI/LnJvbGUgPT09ICJhZG1pbiIgJiYgKAogICAgICAgICAgICAgICAgICA8TGluayBocmVmPSIvYWRtaW4iIGNsYXNzTmFtZT0iaW5saW5lLWZsZXggaXRlbXMtY2VudGVyIGdhcC0xLjUgdGV4dC14cyBmb250LW1lZGl1bSB0ZXh0LVsjODg2NDNkXSBob3Zlcjp0ZXh0LVsjNGQzNDIyXSI+CiAgICAgICAgICAgICAgICAgICAgPFNoaWVsZENoZWNrIGNsYXNzTmFtZT0ic2l6ZS0zLjUiIC8+IOeuoeeQhuWQjuWPsAogICAgICAgICAgICAgICAgICA8L0xpbms+CiAgICAgICAgICAgICAgICApfQogICAgICAgICAgICAgICAgPExpbmsgaHJlZj0iL21lbWJlcnNoaXAiIGNsYXNzTmFtZT0icm91bmRlZC1mdWxsIGJvcmRlciBib3JkZXItWyNjN2FlODddIHB4LTMuNSBweS0yIHRleHQteHMgZm9udC1zZW1pYm9sZCB0ZXh0LVsjNWE0MDJhXSB0cmFuc2l0aW9uLWNvbG9ycyBob3ZlcjpiZy1bI2Y0ZWFkOF0iPgogICAgICAgICAgICAgICAgICDmiJHnmoTkvJrlkZgKICAgICAgICAgICAgICAgIDwvTGluaz4KICAgICAgICAgICAgICAgIDxCdXR0b24gb25DbGljaz17KCkgPT4gdm9pZCBsb2dvdXQoKX0gdmFyaWFudD0iZ2hvc3QiIHNpemU9Imljb24iIGNsYXNzTmFtZT0ic2l6ZS05IHJvdW5kZWQtZnVsbCB0ZXh0LVsjODA2YjU5XSBob3ZlcjpiZy1bI2Y0ZWFkOF0gaG92ZXI6dGV4dC1bIzNiMmExZV0iIGFyaWEtbGFiZWw9IumAgOWHuueZu+W9lSI+CiAgICAgICAgICAgICAgICAgIDxMb2dPdXQgY2xhc3NOYW1lPSJzaXplLTQiIC8+CiAgICAgICAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICAgICAgICA8Lz4KICAgICAgICAgICAgKSA6ICgKICAgICAgICAgICAgICA8PgogICAgICAgICAgICAgICAgPEJ1dHRvbiBvbkNsaWNrPXtzdGFydExvZ2lufSB2YXJpYW50PSJnaG9zdCIgY2xhc3NOYW1lPSJ0ZXh0LXNtIHRleHQtWyM1YTQ3MzZdIGhvdmVyOmJnLVsjZjRlYWQ4XSBob3Zlcjp0ZXh0LVsjMzUyNzFkXSI+55m75b2VPC9CdXR0b24+CiAgICAgICAgICAgICAgICA8TGluayBocmVmPSIvbWVtYmVyc2hpcCIgY2xhc3NOYW1lPSJyb3VuZGVkLWZ1bGwgYmctWyMzYTI5MWVdIHB4LTQgcHktMiB0ZXh0LXNtIGZvbnQtc2VtaWJvbGQgdGV4dC1bI2ZmZjllZV0gc2hhZG93LVswXzhweF8xOHB4X3JnYmEoNTgsNDEsMzAsLjE2KV0gdHJhbnNpdGlvbi1hbGwgZHVyYXRpb24tMjAwIGhvdmVyOi10cmFuc2xhdGUteS0wLjUgaG92ZXI6YmctWyM0YzM0MjRdIGFjdGl2ZTpzY2FsZS1bLjk3XSI+CiAgICAgICAgICAgICAgICAgIOS6huino+S8muWRmAogICAgICAgICAgICAgICAgPC9MaW5rPgogICAgICAgICAgICAgIDwvPgogICAgICAgICAgICApfQogICAgICAgICAgPC9kaXY+CgogICAgICAgICAgPEJ1dHRvbiBvbkNsaWNrPXsoKSA9PiBzZXRNZW51T3BlbihvcGVuID0+ICFvcGVuKX0gdmFyaWFudD0iZ2hvc3QiIHNpemU9Imljb24iIGNsYXNzTmFtZT0ic206aGlkZGVuIiBhcmlhLWxhYmVsPSLlsZXlvIDlr7zoiKoiPgogICAgICAgICAgICA8TWVudSBjbGFzc05hbWU9InNpemUtNSIgLz4KICAgICAgICAgIDwvQnV0dG9uPgogICAgICAgIDwvZGl2PgogICAgICAgIHttZW51T3BlbiAmJiAoCiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iYm9yZGVyLXQgYm9yZGVyLVsjZTVkOWM2XSBiZy1bI2ZmZmNmNV0gcHgtNSBweS00IHNtOmhpZGRlbiI+CiAgICAgICAgICAgIDxuYXYgY2xhc3NOYW1lPSJncmlkIGdhcC0xIj4KICAgICAgICAgICAgICB7bmF2aWdhdGlvbi5tYXAoaXRlbSA9PiA8TGluayBrZXk9e2l0ZW0uaHJlZn0gaHJlZj17aXRlbS5ocmVmfSBvbkNsaWNrPXsoKSA9PiBzZXRNZW51T3BlbihmYWxzZSl9IGNsYXNzTmFtZT0icm91bmRlZC1sZyBweC0zIHB5LTIuNSB0ZXh0LXNtIHRleHQtWyM1ZTRiM2FdIGhvdmVyOmJnLVsjZjNlOGQ3XSI+e2l0ZW0ubGFiZWx9PC9MaW5rPil9CiAgICAgICAgICAgICAgPExpbmsgaHJlZj0iL21lbWJlcnNoaXAiIG9uQ2xpY2s9eygpID0+IHNldE1lbnVPcGVuKGZhbHNlKX0gY2xhc3NOYW1lPSJyb3VuZGVkLWxnIHB4LTMgcHktMi41IHRleHQtc20gZm9udC1zZW1pYm9sZCB0ZXh0LVsjNmY0ZDJlXSBob3ZlcjpiZy1bI2YzZThkN10iPuS8muWRmOadg+ebijwvTGluaz4KICAgICAgICAgICAgPC9uYXY+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICApfQogICAgICA8L2hlYWRlcj4KICAgICAge2NoaWxkcmVufQogICAgICA8Zm9vdGVyIGNsYXNzTmFtZT0iYm9yZGVyLXQgYm9yZGVyLVsjZGRjZmI4XSBiZy1bI2Y4ZjBlM10iPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJjb250YWluZXIgZmxleCBmbGV4LWNvbCBqdXN0aWZ5LWJldHdlZW4gZ2FwLTMgcHktOCB0ZXh0LXhzIHRleHQtWyM3YTY3NTVdIHNtOmZsZXgtcm93IHNtOml0ZW1zLWNlbnRlciI+CiAgICAgICAgICA8cD7nn6XooYwgQUkg5Lqy5a2Q5YWx5a2mIMK3IOmdouWQkeWwj+WtpuS4juS4reWtpueUn+WutuW6reeahOS8muWRmOWItuWtpuS5oOekvue+pDwvcD4KICAgICAgICAgIDxwIGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTEuNSI+PEJvb2tPcGVuIGNsYXNzTmFtZT0ic2l6ZS0zLjUiIC8+IOS7juW3peWFt+WIsOaWueazle+8jOS4juWtqeWtkOWFseWQjOaIkOmVv+OAgjwvcD4KICAgICAgICA8L2Rpdj4KICAgICAgPC9mb290ZXI+CiAgICA8L2Rpdj4KICApOwp9Cg==
+import { startLogin } from "@/const";
+import { useAuth } from "@/_core/hooks/useAuth";
+import { Button } from "@/components/ui/button";
+import { BookOpen, LogOut, Menu, ShieldCheck, Sparkles } from "lucide-react";
+import { useState, type ReactNode } from "react";
+import { Link } from "wouter";
+
+const navigation = [
+  { href: "/library", label: "内容库" },
+  { href: "/topics", label: "专题学习" },
+  { href: "/community", label: "会员问答" },
+  { href: "/checkin", label: "每日打卡" },
+  { href: "/events", label: "活动" },
+  { href: "/resources", label: "资源下载" },
+];
+
+export function SiteShell({ children }: { children: ReactNode }) {
+  const { user, isAuthenticated, loading, logout } = useAuth();
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  return (
+    <div className="page-shell">
+      <header className="sticky top-0 z-40 border-b border-[#ddcfb8]/80 bg-[#fffcf5]/88 backdrop-blur-xl">
+        <div className="container flex h-[74px] items-center justify-between gap-5">
+          <Link href="/" className="group flex shrink-0 items-center gap-3" aria-label="知行 AI 亲子共学首页">
+            <span className="grid size-10 place-items-center rounded-full border border-[#b7925b]/50 bg-[#33251b] text-[#f8e4b5] shadow-[0_7px_20px_rgba(71,48,25,.18)] transition-transform duration-200 group-hover:-rotate-6">
+              <Sparkles className="size-[18px]" />
+            </span>
+            <span className="leading-tight">
+              <span className="display-serif block text-[19px] font-semibold tracking-[0.13em] text-[#34251b]">知行</span>
+              <span className="block text-[9px] font-medium tracking-[0.18em] text-[#99734a]">AI FAMILY LEARNING</span>
+            </span>
+          </Link>
+
+          <nav className="hidden items-center gap-5 lg:flex" aria-label="主导航">
+            {navigation.slice(0, 4).map(item => (
+              <Link key={item.href} href={item.href} className="text-sm text-[#695a4c] transition-colors hover:text-[#3b2a1e]">
+                {item.label}
+              </Link>
+            ))}
+          </nav>
+
+          <div className="hidden items-center gap-3 sm:flex">
+            {loading ? null : isAuthenticated ? (
+              <>
+                {user?.role === "admin" && (
+                  <Link href="/admin" className="inline-flex items-center gap-1.5 text-xs font-medium text-[#88643d] hover:text-[#4d3422]">
+                    <ShieldCheck className="size-3.5" /> 管理后台
+                  </Link>
+                )}
+                <Link href="/membership" className="rounded-full border border-[#c7ae87] px-3.5 py-2 text-xs font-semibold text-[#5a402a] transition-colors hover:bg-[#f4ead8]">
+                  我的会员
+                </Link>
+                <Link href="/learn" className="rounded-full bg-[#3a291e] px-3.5 py-2 text-xs font-semibold text-[#fff9ee] transition-colors hover:bg-[#503826]">
+                  学习中心
+                </Link>
+                <Button onClick={() => void logout()} variant="ghost" size="icon" className="size-9 rounded-full text-[#806b59] hover:bg-[#f4ead8] hover:text-[#3b2a1e]" aria-label="退出登录">
+                  <LogOut className="size-4" />
+                </Button>
+              </>
+            ) : (
+              <>
+                <Button onClick={startLogin} variant="ghost" className="text-sm text-[#5a4736] hover:bg-[#f4ead8] hover:text-[#35271d]">登录</Button>
+                <Link href="/membership" className="rounded-full bg-[#3a291e] px-4 py-2 text-sm font-semibold text-[#fff9ee] shadow-[0_8px_18px_rgba(58,41,30,.16)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#4c3424] active:scale-[.97]">
+                  了解会员
+                </Link>
+              </>
+            )}
+          </div>
+
+          <Button onClick={() => setMenuOpen(open => !open)} variant="ghost" size="icon" className="sm:hidden" aria-label="展开导航">
+            <Menu className="size-5" />
+          </Button>
+        </div>
+        {menuOpen && (
+          <div className="border-t border-[#e5d9c6] bg-[#fffcf5] px-5 py-4 sm:hidden">
+            <nav className="grid gap-1">
+              {navigation.map(item => <Link key={item.href} href={item.href} onClick={() => setMenuOpen(false)} className="rounded-lg px-3 py-2.5 text-sm text-[#5e4b3a] hover:bg-[#f3e8d7]">{item.label}</Link>)}
+              <Link href="/membership" onClick={() => setMenuOpen(false)} className="rounded-lg px-3 py-2.5 text-sm font-semibold text-[#6f4d2e] hover:bg-[#f3e8d7]">会员权益</Link>
+              {isAuthenticated && <Link href="/learn" onClick={() => setMenuOpen(false)} className="rounded-lg px-3 py-2.5 text-sm font-semibold text-[#6f4d2e] hover:bg-[#f3e8d7]">学习中心</Link>}
+            </nav>
+          </div>
+        )}
+      </header>
+      {children}
+      <footer className="border-t border-[#ddcfb8] bg-[#f8f0e3]">
+        <div className="container flex flex-col justify-between gap-3 py-8 text-xs text-[#7a6755] sm:flex-row sm:items-center">
+          <p>知行 AI 亲子共学 · 面向小学与中学生家庭的会员制学习社群</p>
+          <p className="flex items-center gap-1.5"><BookOpen className="size-3.5" /> 从工具到方法，与孩子共同成长。</p>
+        </div>
+      </footer>
+    </div>
+  );
+}

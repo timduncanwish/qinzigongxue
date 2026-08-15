@@ -1,1 +1,48 @@
-aW1wb3J0IHR5cGUgeyBFeHByZXNzIH0gZnJvbSAiZXhwcmVzcyI7CmltcG9ydCB7IEVOViB9IGZyb20gIi4vZW52IjsKCmV4cG9ydCBmdW5jdGlvbiByZWdpc3RlclN0b3JhZ2VQcm94eShhcHA6IEV4cHJlc3MpIHsKICBhcHAuZ2V0KCIvbWFudXMtc3RvcmFnZS8qIiwgYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICBjb25zdCBrZXkgPSAocmVxLnBhcmFtcyBhcyBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+KVswXTsKICAgIGlmICgha2V5KSB7CiAgICAgIHJlcy5zdGF0dXMoNDAwKS5zZW5kKCJNaXNzaW5nIHN0b3JhZ2Uga2V5Iik7CiAgICAgIHJldHVybjsKICAgIH0KCiAgICBpZiAoIUVOVi5mb3JnZUFwaVVybCB8fCAhRU5WLmZvcmdlQXBpS2V5KSB7CiAgICAgIHJlcy5zdGF0dXMoNTAwKS5zZW5kKCJTdG9yYWdlIHByb3h5IG5vdCBjb25maWd1cmVkIik7CiAgICAgIHJldHVybjsKICAgIH0KCiAgICB0cnkgewogICAgICBjb25zdCBmb3JnZVVybCA9IG5ldyBVUkwoCiAgICAgICAgInYxL3N0b3JhZ2UvcHJlc2lnbi9nZXQiLAogICAgICAgIEVOVi5mb3JnZUFwaVVybC5yZXBsYWNlKC9cLyskLywgIiIpICsgIi8iLAogICAgICApOwogICAgICBmb3JnZVVybC5zZWFyY2hQYXJhbXMuc2V0KCJwYXRoIiwga2V5KTsKCiAgICAgIGNvbnN0IGZvcmdlUmVzcCA9IGF3YWl0IGZldGNoKGZvcmdlVXJsLCB7CiAgICAgICAgaGVhZGVyczogeyBBdXRob3JpemF0aW9uOiBgQmVhcmVyICR7RU5WLmZvcmdlQXBpS2V5fWAgfSwKICAgICAgfSk7CgogICAgICBpZiAoIWZvcmdlUmVzcC5vaykgewogICAgICAgIGNvbnN0IGJvZHkgPSBhd2FpdCBmb3JnZVJlc3AudGV4dCgpLmNhdGNoKCgpID0+ICIiKTsKICAgICAgICBjb25zb2xlLmVycm9yKGBbU3RvcmFnZVByb3h5XSBmb3JnZSBlcnJvcjogJHtmb3JnZVJlc3Auc3RhdHVzfSAke2JvZHl9YCk7CiAgICAgICAgcmVzLnN0YXR1cyg1MDIpLnNlbmQoIlN0b3JhZ2UgYmFja2VuZCBlcnJvciIpOwogICAgICAgIHJldHVybjsKICAgICAgfQoKICAgICAgY29uc3QgeyB1cmwgfSA9IChhd2FpdCBmb3JnZVJlc3AuanNvbigpKSBhcyB7IHVybDogc3RyaW5nIH07CiAgICAgIGlmICghdXJsKSB7CiAgICAgICAgcmVzLnN0YXR1cyg1MDIpLnNlbmQoIkVtcHR5IHNpZ25lZCBVUkwgZnJvbSBiYWNrZW5kIik7CiAgICAgICAgcmV0dXJuOwogICAgICB9CgogICAgICByZXMuc2V0KCJDYWNoZS1Db250cm9sIiwgIm5vLXN0b3JlIik7CiAgICAgIHJlcy5yZWRpcmVjdCgzMDcsIHVybCk7CiAgICB9IGNhdGNoIChlcnIpIHsKICAgICAgY29uc29sZS5lcnJvcigiW1N0b3JhZ2VQcm94eV0gZmFpbGVkOiIsIGVycik7CiAgICAgIHJlcy5zdGF0dXMoNTAyKS5zZW5kKCJTdG9yYWdlIHByb3h5IGVycm9yIik7CiAgICB9CiAgfSk7Cn0K
+import type { Express } from "express";
+import { ENV } from "./env";
+
+export function registerStorageProxy(app: Express) {
+  app.get("/manus-storage/*", async (req, res) => {
+    const key = (req.params as Record<string, string>)[0];
+    if (!key) {
+      res.status(400).send("Missing storage key");
+      return;
+    }
+
+    if (!ENV.forgeApiUrl || !ENV.forgeApiKey) {
+      res.status(500).send("Storage proxy not configured");
+      return;
+    }
+
+    try {
+      const forgeUrl = new URL(
+        "v1/storage/presign/get",
+        ENV.forgeApiUrl.replace(/\/+$/, "") + "/",
+      );
+      forgeUrl.searchParams.set("path", key);
+
+      const forgeResp = await fetch(forgeUrl, {
+        headers: { Authorization: `Bearer ${ENV.forgeApiKey}` },
+      });
+
+      if (!forgeResp.ok) {
+        const body = await forgeResp.text().catch(() => "");
+        console.error(`[StorageProxy] forge error: ${forgeResp.status} ${body}`);
+        res.status(502).send("Storage backend error");
+        return;
+      }
+
+      const { url } = (await forgeResp.json()) as { url: string };
+      if (!url) {
+        res.status(502).send("Empty signed URL from backend");
+        return;
+      }
+
+      res.set("Cache-Control", "no-store");
+      res.redirect(307, url);
+    } catch (err) {
+      console.error("[StorageProxy] failed:", err);
+      res.status(502).send("Storage proxy error");
+    }
+  });
+}

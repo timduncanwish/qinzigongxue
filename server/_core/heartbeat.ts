@@ -1,1 +1,213 @@
-aW1wb3J0IHsgVFJQQ0Vycm9yIH0gZnJvbSAiQHRycGMvc2VydmVyIjsKaW1wb3J0IHsgRU5WIH0gZnJvbSAiLi9lbnYiOwoKZXhwb3J0IHR5cGUgSGVhcnRiZWF0Sm9iID0gewogIG5hbWU6IHN0cmluZzsKICAvKioKICAgKiA2LWZpZWxkIGNyb24gd2l0aCBzZWNvbmRzIChgc2VjIG1pbiBob3VyIGRvbSBtb24gZG93YCksIFVUQywgbWluIGludGVydmFsIDYwcy4KICAgKiBVc2UgYDBgIGZvciB0aGUgc2Vjb25kcyBmaWVsZCDigJQgZS5nLiBgIjAgMCA5ICogKiAqImAgaXMgZGFpbHkgMDk6MDAgVVRDLgogICAqIFNlZSAvaG9tZS91YnVudHUvc2tpbGxzL3dlYmRldi1wZXJpb2RpYy11cGRhdGVzL1NLSUxMLm1kLgogICAqLwogIGNyb246IHN0cmluZzsKICAvKiogQ2FsbGJhY2sgcGF0aC4gTVVTVCBzdGFydCB3aXRoIGAvYXBpL3NjaGVkdWxlZC9gLiAqLwogIHBhdGg6IHN0cmluZzsKICBtZXRob2Q/OiAiUE9TVCIgfCAiUFVUIjsKICBwYXlsb2FkPzogdW5rbm93bjsKICBkZXNjcmlwdGlvbj86IHN0cmluZzsKfTsKCi8qKgogKiBVcGRhdGUgcGF0Y2guIEFsbCBmaWVsZHMgb3B0aW9uYWw7IHVuc2V0ID0gbGVhdmUgdW5jaGFuZ2VkLgogKiBgZW5hYmxlYDogdHJ1ZSA9IHJlc3VtZSwgZmFsc2UgPSBwYXVzZTsgb21pdCA9IHVuY2hhbmdlZC4KICogYG5hbWVgIGlzIHRoZSAocHJvamVjdCwgb3duZXIpLXNjb3BlIGtleSBhbmQgY2Fubm90IGJlIGNoYW5nZWQuCiAqLwpleHBvcnQgdHlwZSBIZWFydGJlYXRKb2JVcGRhdGUgPSBQYXJ0aWFsPE9taXQ8SGVhcnRiZWF0Sm9iLCAibmFtZSI+PiAmIHsKICBlbmFibGU/OiBib29sZWFuOwp9OwoKZXhwb3J0IHR5cGUgSGVhcnRiZWF0Sm9iSW5mbyA9IHsKICB0YXNrVWlkOiBzdHJpbmc7CiAgbmFtZTogc3RyaW5nOwogIHVzZXJJZDogc3RyaW5nOwogIGRlc2NyaXB0aW9uOiBzdHJpbmc7CiAgY3JvbkV4cHJlc3Npb246IHN0cmluZzsKICBjYWxsYmFja1BhdGg6IHN0cmluZzsKICBjYWxsYmFja01ldGhvZDogc3RyaW5nOwogIGNhbGxiYWNrUGF5bG9hZDogc3RyaW5nOwogIGlzRW5hYmxlOiBib29sZWFuOwogIGNyZWF0ZWRBdD86IHN0cmluZyB8IG51bGw7CiAgbGFzdEV4ZWN1dGVkQXQ/OiBzdHJpbmcgfCBudWxsOwogIG5leHRFeGVjdXRpb25BdD86IHN0cmluZyB8IG51bGw7Cn07Cgpjb25zdCBTRVJWSUNFID0gIndlYmRldnRva2VuLnYxLldlYkRldlNlcnZpY2UiOwoKY29uc3QgYnVpbGRFbmRwb2ludCA9IChycGM6IHN0cmluZyk6IHN0cmluZyA9PiB7CiAgaWYgKCFFTlYuZm9yZ2VBcGlVcmwpIHsKICAgIHRocm93IG5ldyBUUlBDRXJyb3IoewogICAgICBjb2RlOiAiSU5URVJOQUxfU0VSVkVSX0VSUk9SIiwKICAgICAgbWVzc2FnZTogIkhlYXJ0YmVhdCBzZXJ2aWNlIFVSTCBpcyBub3QgY29uZmlndXJlZCAoQlVJTFRfSU5fRk9SR0VfQVBJX1VSTCkuIiwKICAgIH0pOwogIH0KICBpZiAoIUVOVi5mb3JnZUFwaUtleSkgewogICAgdGhyb3cgbmV3IFRSUENFcnJvcih7CiAgICAgIGNvZGU6ICJJTlRFUk5BTF9TRVJWRVJfRVJST1IiLAogICAgICBtZXNzYWdlOiAiSGVhcnRiZWF0IHNlcnZpY2UgQVBJIGtleSBpcyBub3QgY29uZmlndXJlZCAoQlVJTFRfSU5fRk9SR0VfQVBJX0tFWSkuIiwKICAgIH0pOwogIH0KICBjb25zdCBiYXNlVXJsID0gRU5WLmZvcmdlQXBpVXJsOwogIGNvbnN0IG5vcm1hbGl6ZWRCYXNlID0gYmFzZVVybC5lbmRzV2l0aCgiLyIpID8gYmFzZVVybCA6IGAke2Jhc2VVcmx9L2A7CiAgcmV0dXJuIG5ldyBVUkwoYCR7U0VSVklDRX0vJHtycGN9YCwgbm9ybWFsaXplZEJhc2UpLnRvU3RyaW5nKCk7Cn07Cgpjb25zdCBjYWxsRm9yZ2UgPSBhc3luYyA8VD4oCiAgcnBjOiBzdHJpbmcsCiAgYm9keTogUmVjb3JkPHN0cmluZywgdW5rbm93bj4sCiAgdXNlclNlc3Npb246IHN0cmluZwopOiBQcm9taXNlPFQ+ID0+IHsKICBjb25zdCBlbmRwb2ludCA9IGJ1aWxkRW5kcG9pbnQocnBjKTsKICBjb25zdCBoZWFkZXJzOiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+ID0gewogICAgYWNjZXB0OiAiYXBwbGljYXRpb24vanNvbiIsCiAgICBhdXRob3JpemF0aW9uOiBgQmVhcmVyICR7RU5WLmZvcmdlQXBpS2V5fWAsCiAgICAiY29udGVudC10eXBlIjogImFwcGxpY2F0aW9uL2pzb24iLAogICAgImNvbm5lY3QtcHJvdG9jb2wtdmVyc2lvbiI6ICIxIiwKICB9OwogIC8vIHVzZXJTZXNzaW9uIGlzIHRoZSBkZWNvZGVkIGBhcHBfc2Vzc2lvbl9pZGAgY29va2llIHZhbHVlIChOT1QgdGhlIHJhdwogIC8vIENvb2tpZSBoZWFkZXIpLiBFbXB0eSBzdHJpbmcgZmFsbHMgYmFjayB0byB0aGUgcHJvamVjdCBvd25lciBpZGVudGl0eS4KICBpZiAodXNlclNlc3Npb24pIHsKICAgIGhlYWRlcnNbIngtbWFudXMtdXNlci1zZXNzaW9uIl0gPSB1c2VyU2Vzc2lvbjsKICB9CgogIGxldCByZXNwb25zZTogUmVzcG9uc2U7CiAgdHJ5IHsKICAgIHJlc3BvbnNlID0gYXdhaXQgZmV0Y2goZW5kcG9pbnQsIHsKICAgICAgbWV0aG9kOiAiUE9TVCIsCiAgICAgIGhlYWRlcnMsCiAgICAgIGJvZHk6IEpTT04uc3RyaW5naWZ5KGJvZHkpLAogICAgfSk7CiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIHRocm93IG5ldyBUUlBDRXJyb3IoewogICAgICBjb2RlOiAiSU5URVJOQUxfU0VSVkVSX0VSUk9SIiwKICAgICAgbWVzc2FnZTogYEhlYXJ0YmVhdCAke3JwY30gbmV0d29yayBlcnJvcjogJHtTdHJpbmcoZXJyb3IpfWAsCiAgICB9KTsKICB9CgogIGlmICghcmVzcG9uc2Uub2spIHsKICAgIGNvbnN0IGRldGFpbCA9IGF3YWl0IHJlc3BvbnNlLnRleHQoKS5jYXRjaCgoKSA9PiAiIik7CiAgICB0aHJvdyBtYXBGb3JnZUVycm9yKHJlc3BvbnNlLCBkZXRhaWwsIHJwYyk7CiAgfQogIHJldHVybiAoYXdhaXQgcmVzcG9uc2UuanNvbigpKSBhcyBUOwp9OwoKY29uc3QgbWFwRm9yZ2VFcnJvciA9ICgKICByZXNwb25zZTogUmVzcG9uc2UsCiAgZGV0YWlsOiBzdHJpbmcsCiAgcnBjOiBzdHJpbmcKKTogVFJQQ0Vycm9yID0+IHsKICBjb25zdCBzdGF0dXMgPSByZXNwb25zZS5zdGF0dXM7CiAgbGV0IGNvZGU6IFRSUENFcnJvclsiY29kZSJdID0gIklOVEVSTkFMX1NFUlZFUl9FUlJPUiI7CiAgaWYgKHN0YXR1cyA9PT0gNDAxKSBjb2RlID0gIlVOQVVUSE9SSVpFRCI7CiAgZWxzZSBpZiAoc3RhdHVzID09PSA0MDMpIGNvZGUgPSAiRk9SQklEREVOIjsKICBlbHNlIGlmIChzdGF0dXMgPT09IDQwNCkgY29kZSA9ICJOT1RfRk9VTkQiOwogIGVsc2UgaWYgKHN0YXR1cyA9PT0gNDAwIHx8IHN0YXR1cyA9PT0gNDIyKSBjb2RlID0gIkJBRF9SRVFVRVNUIjsKICBlbHNlIGlmIChzdGF0dXMgPT09IDQwOSkgY29kZSA9ICJDT05GTElDVCI7CiAgZWxzZSBpZiAoc3RhdHVzID09PSA0MjkpIGNvZGUgPSAiVE9PX01BTllfUkVRVUVTVFMiOwogIHJldHVybiBuZXcgVFJQQ0Vycm9yKHsKICAgIGNvZGUsCiAgICBtZXNzYWdlOiBgSGVhcnRiZWF0ICR7cnBjfSBmYWlsZWQgKCR7c3RhdHVzfSkke2RldGFpbCA/IGA6ICR7ZGV0YWlsfWAgOiAiIn1gLAogIH0pOwp9OwoKY29uc3Qgc3RyaW5naWZ5UGF5bG9hZCA9IChwYXlsb2FkOiB1bmtub3duKTogc3RyaW5nID0+IHsKICBpZiAocGF5bG9hZCA9PT0gdW5kZWZpbmVkIHx8IHBheWxvYWQgPT09IG51bGwpIHJldHVybiAie30iOwogIGlmICh0eXBlb2YgcGF5bG9hZCA9PT0gInN0cmluZyIpIHJldHVybiBwYXlsb2FkOwogIHJldHVybiBKU09OLnN0cmluZ2lmeShwYXlsb2FkKTsKfTsKCmNvbnN0IHZhbGlkYXRlQ2FsbGJhY2tQYXRoID0gKHBhdGg6IHN0cmluZyk6IHZvaWQgPT4gewogIGlmICghcGF0aCB8fCAhcGF0aC5zdGFydHNXaXRoKCIvYXBpL3NjaGVkdWxlZC8iKSkgewogICAgdGhyb3cgbmV3IFRSUENFcnJvcih7CiAgICAgIGNvZGU6ICJCQURfUkVRVUVTVCIsCiAgICAgIG1lc3NhZ2U6ICJjYWxsYmFjayBwYXRoIG11c3Qgc3RhcnQgd2l0aCAvYXBpL3NjaGVkdWxlZC8iLAogICAgfSk7CiAgfQp9OwoKLyoqCiAqIENyZWF0ZSBhIG5ldyBIVFRQIGNyb24gam9iLiBSZXR1cm5zIHRoZSBhc3NpZ25lZCBgdGFza1VpZGAgdG8gcGVyc2lzdCBvbgogKiB5b3VyIGJ1c2luZXNzIHJvdyBzbyBjYWxsYmFja3MgY2FuIGRlcmVmZXJlbmNlIGl0LgogKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGNyZWF0ZUhlYXJ0YmVhdEpvYigKICBqb2I6IEhlYXJ0YmVhdEpvYiwKICB1c2VyU2Vzc2lvbjogc3RyaW5nCik6IFByb21pc2U8eyB0YXNrVWlkOiBzdHJpbmc7IG5leHRFeGVjdXRpb25BdD86IHN0cmluZyB8IG51bGwgfT4gewogIHZhbGlkYXRlQ2FsbGJhY2tQYXRoKGpvYi5wYXRoKTsKICByZXR1cm4gY2FsbEZvcmdlPHsgdGFza1VpZDogc3RyaW5nOyBuZXh0RXhlY3V0aW9uQXQ/OiBzdHJpbmcgfCBudWxsIH0+KAogICAgIkNyZWF0ZUhlYXJ0YmVhdEpvYiIsCiAgICB7CiAgICAgIG5hbWU6IGpvYi5uYW1lLAogICAgICBjcm9uRXhwcmVzc2lvbjogam9iLmNyb24sCiAgICAgIGNhbGxiYWNrUGF0aDogam9iLnBhdGgsCiAgICAgIGNhbGxiYWNrTWV0aG9kOiBqb2IubWV0aG9kID8/ICJQT1NUIiwKICAgICAgY2FsbGJhY2tQYXlsb2FkOiBzdHJpbmdpZnlQYXlsb2FkKGpvYi5wYXlsb2FkKSwKICAgICAgZGVzY3JpcHRpb246IGpvYi5kZXNjcmlwdGlvbiA/PyAiIiwKICAgIH0sCiAgICB1c2VyU2Vzc2lvbgogICk7Cn0KCi8qKgogKiBVcGRhdGUgYW4gZXhpc3RpbmcgY3JvbiBsb2NhdGVkIGJ5IGB0YXNrVWlkYC4gT25seSBmaWVsZHMgeW91IHBhc3MgaW4KICogYHBhdGNoYCBhcmUgbXV0YXRlZC4gYGVuYWJsZWAgZmxpcHMgcmVzdW1lL3BhdXNlOyBvbWl0IHRvIGxlYXZlIGFsb25lLgogKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHVwZGF0ZUhlYXJ0YmVhdEpvYigKICB0YXNrVWlkOiBzdHJpbmcsCiAgcGF0Y2g6IEhlYXJ0YmVhdEpvYlVwZGF0ZSwKICB1c2VyU2Vzc2lvbjogc3RyaW5nCik6IFByb21pc2U8eyBuZXh0RXhlY3V0aW9uQXQ/OiBzdHJpbmcgfCBudWxsIH0+IHsKICBpZiAocGF0Y2gucGF0aCAhPT0gdW5kZWZpbmVkKSB2YWxpZGF0ZUNhbGxiYWNrUGF0aChwYXRjaC5wYXRoKTsKICBjb25zdCBib2R5OiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPiA9IHsgdGFza1VpZCB9OwogIGlmIChwYXRjaC5jcm9uICE9PSB1bmRlZmluZWQpIGJvZHkuY3JvbkV4cHJlc3Npb24gPSBwYXRjaC5jcm9uOwogIGlmIChwYXRjaC5wYXRoICE9PSB1bmRlZmluZWQpIGJvZHkuY2FsbGJhY2tQYXRoID0gcGF0Y2gucGF0aDsKICBpZiAocGF0Y2gubWV0aG9kICE9PSB1bmRlZmluZWQpIGJvZHkuY2FsbGJhY2tNZXRob2QgPSBwYXRjaC5tZXRob2Q7CiAgaWYgKHBhdGNoLnBheWxvYWQgIT09IHVuZGVmaW5lZCkgewogICAgYm9keS5jYWxsYmFja1BheWxvYWQgPSBzdHJpbmdpZnlQYXlsb2FkKHBhdGNoLnBheWxvYWQpOwogIH0KICBpZiAocGF0Y2guZGVzY3JpcHRpb24gIT09IHVuZGVmaW5lZCkgYm9keS5kZXNjcmlwdGlvbiA9IHBhdGNoLmRlc2NyaXB0aW9uOwogIGlmIChwYXRjaC5lbmFibGUgIT09IHVuZGVmaW5lZCkgYm9keS5lbmFibGUgPSBwYXRjaC5lbmFibGU7CiAgcmV0dXJuIGNhbGxGb3JnZTx7IG5leHRFeGVjdXRpb25BdD86IHN0cmluZyB8IG51bGwgfT4oCiAgICAiVXBkYXRlSGVhcnRiZWF0Sm9iIiwKICAgIGJvZHksCiAgICB1c2VyU2Vzc2lvbgogICk7Cn0KCi8qKiBEZWxldGUgYSBjcm9uIGxvY2F0ZWQgYnkgYHRhc2tVaWRgLiBJZGVtcG90ZW50IG9uIGNhbGxlciBzaWRlLiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZGVsZXRlSGVhcnRiZWF0Sm9iKAogIHRhc2tVaWQ6IHN0cmluZywKICB1c2VyU2Vzc2lvbjogc3RyaW5nCik6IFByb21pc2U8dm9pZD4gewogIGF3YWl0IGNhbGxGb3JnZSgiRGVsZXRlSGVhcnRiZWF0Sm9iIiwgeyB0YXNrVWlkIH0sIHVzZXJTZXNzaW9uKTsKfQoKLyoqCiAqIExpc3QgY3JvbiBqb2JzIG93bmVkIGJ5IHRoZSByZXNvbHZlZCBhY3RvciAoZW5kLXVzZXIgd2hlbiBgdXNlclNlc3Npb25gCiAqIGlzIHNldCwgcHJvamVjdCBvd25lciBvdGhlcndpc2UpIHdpdGhpbiB0aGUgY3VycmVudCBwcm9qZWN0LgogKgogKiBgYWN0b3JVc2VySWRgIGluIHRoZSByZXNwb25zZSBlY2hvZXMgd2hvc2UgY3JvbiBsaXN0IHlvdSBnb3QgYmFjay4gRW5kLXVzZXJzCiAqIGNhbm5vdCBsaXN0IG90aGVyIHVzZXJzJyBjcm9ucyB2aWEgdGhpcyBTREs7IGNyb3NzLXVzZXIgaW5zcGVjdGlvbiBpcwogKiBvd25lci1vbmx5IHZpYSB0aGUgc2FuZGJveCBDTEkgKGBtYW51cy1oZWFydGJlYXQgbGlzdCAtLXVzZXItaWQgPHVpZD5gKS4KICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBsaXN0SGVhcnRiZWF0Sm9icygKICB1c2VyU2Vzc2lvbjogc3RyaW5nLAogIHBhZ2luYXRpb24/OiB7IHBhZ2U/OiBudW1iZXI7IHBhZ2VTaXplPzogbnVtYmVyIH0KKTogUHJvbWlzZTx7IHRvdGFsOiBudW1iZXI7IGFjdG9yVXNlcklkOiBzdHJpbmc7IGpvYnM6IEhlYXJ0YmVhdEpvYkluZm9bXSB9PiB7CiAgY29uc3QgYm9keTogUmVjb3JkPHN0cmluZywgdW5rbm93bj4gPSB7fTsKICBpZiAocGFnaW5hdGlvbj8ucGFnZSAhPT0gdW5kZWZpbmVkKSBib2R5LnBhZ2UgPSBwYWdpbmF0aW9uLnBhZ2U7CiAgaWYgKHBhZ2luYXRpb24/LnBhZ2VTaXplICE9PSB1bmRlZmluZWQpIGJvZHkucGFnZVNpemUgPSBwYWdpbmF0aW9uLnBhZ2VTaXplOwogIHJldHVybiBjYWxsRm9yZ2U8ewogICAgdG90YWw6IG51bWJlcjsKICAgIGFjdG9yVXNlcklkOiBzdHJpbmc7CiAgICBqb2JzOiBIZWFydGJlYXRKb2JJbmZvW107CiAgfT4oIkxpc3RIZWFydGJlYXRKb2JzIiwgYm9keSwgdXNlclNlc3Npb24pOwp9Cg==
+import { TRPCError } from "@trpc/server";
+import { ENV } from "./env";
+
+export type HeartbeatJob = {
+  name: string;
+  /**
+   * 6-field cron with seconds (`sec min hour dom mon dow`), UTC, min interval 60s.
+   * Use `0` for the seconds field — e.g. `"0 0 9 * * *"` is daily 09:00 UTC.
+   * See /home/ubuntu/skills/webdev-periodic-updates/SKILL.md.
+   */
+  cron: string;
+  /** Callback path. MUST start with `/api/scheduled/`. */
+  path: string;
+  method?: "POST" | "PUT";
+  payload?: unknown;
+  description?: string;
+};
+
+/**
+ * Update patch. All fields optional; unset = leave unchanged.
+ * `enable`: true = resume, false = pause; omit = unchanged.
+ * `name` is the (project, owner)-scope key and cannot be changed.
+ */
+export type HeartbeatJobUpdate = Partial<Omit<HeartbeatJob, "name">> & {
+  enable?: boolean;
+};
+
+export type HeartbeatJobInfo = {
+  taskUid: string;
+  name: string;
+  userId: string;
+  description: string;
+  cronExpression: string;
+  callbackPath: string;
+  callbackMethod: string;
+  callbackPayload: string;
+  isEnable: boolean;
+  createdAt?: string | null;
+  lastExecutedAt?: string | null;
+  nextExecutionAt?: string | null;
+};
+
+const SERVICE = "webdevtoken.v1.WebDevService";
+
+const buildEndpoint = (rpc: string): string => {
+  if (!ENV.forgeApiUrl) {
+    throw new TRPCError({
+      code: "INTERNAL_SERVER_ERROR",
+      message: "Heartbeat service URL is not configured (BUILT_IN_FORGE_API_URL).",
+    });
+  }
+  if (!ENV.forgeApiKey) {
+    throw new TRPCError({
+      code: "INTERNAL_SERVER_ERROR",
+      message: "Heartbeat service API key is not configured (BUILT_IN_FORGE_API_KEY).",
+    });
+  }
+  const baseUrl = ENV.forgeApiUrl;
+  const normalizedBase = baseUrl.endsWith("/") ? baseUrl : `${baseUrl}/`;
+  return new URL(`${SERVICE}/${rpc}`, normalizedBase).toString();
+};
+
+const callForge = async <T>(
+  rpc: string,
+  body: Record<string, unknown>,
+  userSession: string
+): Promise<T> => {
+  const endpoint = buildEndpoint(rpc);
+  const headers: Record<string, string> = {
+    accept: "application/json",
+    authorization: `Bearer ${ENV.forgeApiKey}`,
+    "content-type": "application/json",
+    "connect-protocol-version": "1",
+  };
+  // userSession is the decoded `app_session_id` cookie value (NOT the raw
+  // Cookie header). Empty string falls back to the project owner identity.
+  if (userSession) {
+    headers["x-manus-user-session"] = userSession;
+  }
+
+  let response: Response;
+  try {
+    response = await fetch(endpoint, {
+      method: "POST",
+      headers,
+      body: JSON.stringify(body),
+    });
+  } catch (error) {
+    throw new TRPCError({
+      code: "INTERNAL_SERVER_ERROR",
+      message: `Heartbeat ${rpc} network error: ${String(error)}`,
+    });
+  }
+
+  if (!response.ok) {
+    const detail = await response.text().catch(() => "");
+    throw mapForgeError(response, detail, rpc);
+  }
+  return (await response.json()) as T;
+};
+
+const mapForgeError = (
+  response: Response,
+  detail: string,
+  rpc: string
+): TRPCError => {
+  const status = response.status;
+  let code: TRPCError["code"] = "INTERNAL_SERVER_ERROR";
+  if (status === 401) code = "UNAUTHORIZED";
+  else if (status === 403) code = "FORBIDDEN";
+  else if (status === 404) code = "NOT_FOUND";
+  else if (status === 400 || status === 422) code = "BAD_REQUEST";
+  else if (status === 409) code = "CONFLICT";
+  else if (status === 429) code = "TOO_MANY_REQUESTS";
+  return new TRPCError({
+    code,
+    message: `Heartbeat ${rpc} failed (${status})${detail ? `: ${detail}` : ""}`,
+  });
+};
+
+const stringifyPayload = (payload: unknown): string => {
+  if (payload === undefined || payload === null) return "{}";
+  if (typeof payload === "string") return payload;
+  return JSON.stringify(payload);
+};
+
+const validateCallbackPath = (path: string): void => {
+  if (!path || !path.startsWith("/api/scheduled/")) {
+    throw new TRPCError({
+      code: "BAD_REQUEST",
+      message: "callback path must start with /api/scheduled/",
+    });
+  }
+};
+
+/**
+ * Create a new HTTP cron job. Returns the assigned `taskUid` to persist on
+ * your business row so callbacks can dereference it.
+ */
+export async function createHeartbeatJob(
+  job: HeartbeatJob,
+  userSession: string
+): Promise<{ taskUid: string; nextExecutionAt?: string | null }> {
+  validateCallbackPath(job.path);
+  return callForge<{ taskUid: string; nextExecutionAt?: string | null }>(
+    "CreateHeartbeatJob",
+    {
+      name: job.name,
+      cronExpression: job.cron,
+      callbackPath: job.path,
+      callbackMethod: job.method ?? "POST",
+      callbackPayload: stringifyPayload(job.payload),
+      description: job.description ?? "",
+    },
+    userSession
+  );
+}
+
+/**
+ * Update an existing cron located by `taskUid`. Only fields you pass in
+ * `patch` are mutated. `enable` flips resume/pause; omit to leave alone.
+ */
+export async function updateHeartbeatJob(
+  taskUid: string,
+  patch: HeartbeatJobUpdate,
+  userSession: string
+): Promise<{ nextExecutionAt?: string | null }> {
+  if (patch.path !== undefined) validateCallbackPath(patch.path);
+  const body: Record<string, unknown> = { taskUid };
+  if (patch.cron !== undefined) body.cronExpression = patch.cron;
+  if (patch.path !== undefined) body.callbackPath = patch.path;
+  if (patch.method !== undefined) body.callbackMethod = patch.method;
+  if (patch.payload !== undefined) {
+    body.callbackPayload = stringifyPayload(patch.payload);
+  }
+  if (patch.description !== undefined) body.description = patch.description;
+  if (patch.enable !== undefined) body.enable = patch.enable;
+  return callForge<{ nextExecutionAt?: string | null }>(
+    "UpdateHeartbeatJob",
+    body,
+    userSession
+  );
+}
+
+/** Delete a cron located by `taskUid`. Idempotent on caller side. */
+export async function deleteHeartbeatJob(
+  taskUid: string,
+  userSession: string
+): Promise<void> {
+  await callForge("DeleteHeartbeatJob", { taskUid }, userSession);
+}
+
+/**
+ * List cron jobs owned by the resolved actor (end-user when `userSession`
+ * is set, project owner otherwise) within the current project.
+ *
+ * `actorUserId` in the response echoes whose cron list you got back. End-users
+ * cannot list other users' crons via this SDK; cross-user inspection is
+ * owner-only via the sandbox CLI (`manus-heartbeat list --user-id <uid>`).
+ */
+export async function listHeartbeatJobs(
+  userSession: string,
+  pagination?: { page?: number; pageSize?: number }
+): Promise<{ total: number; actorUserId: string; jobs: HeartbeatJobInfo[] }> {
+  const body: Record<string, unknown> = {};
+  if (pagination?.page !== undefined) body.page = pagination.page;
+  if (pagination?.pageSize !== undefined) body.pageSize = pagination.pageSize;
+  return callForge<{
+    total: number;
+    actorUserId: string;
+    jobs: HeartbeatJobInfo[];
+  }>("ListHeartbeatJobs", body, userSession);
+}

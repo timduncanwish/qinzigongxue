@@ -1,1 +1,31 @@
-aW1wb3J0IHsgT0FVVEhfU1RBVEVfQ09PS0lFLCBlbmNvZGVPQXV0aFN0YXRlIH0gZnJvbSAiQHNoYXJlZC9jb25zdCI7CgpleHBvcnQgeyBDT09LSUVfTkFNRSwgT05FX1lFQVJfTVMgfSBmcm9tICJAc2hhcmVkL2NvbnN0IjsKCi8vIFN0YXJ0IHRoZSBNYW51cyBPQXV0aCBsb2dpbi4gQ2FsbCB0aGlzIGZyb20gYW4gZXZlbnQgaGFuZGxlciBvciBlZmZlY3QgYXQgdGhlCi8vIG1vbWVudCB5b3Ugd2FudCB0byBuYXZpZ2F0ZSwgZS5nLiBgb25DbGljaz17KCkgPT4gc3RhcnRMb2dpbigpfWAuCi8vCi8vIEl0IGhhcyBTSURFIEVGRkVDVFMg4oCUIGl0IG1pbnRzIGEgb25lLXRpbWUgbm9uY2UsIHdyaXRlcyB0aGUgX19Ib3N0LSBzdGF0ZQovLyBjb29raWUsIGFuZCBuYXZpZ2F0ZXMgaW1tZWRpYXRlbHkg4oCUIHNvIHRoZSBjb29raWUgbm9uY2UgYWx3YXlzIG1hdGNoZXMgdGhlCi8vIGBzdGF0ZWAgaXQgc2VuZHMuIERvIE5PVCBjYWxsIGl0IGR1cmluZyByZW5kZXIgKG5vIGBocmVmPXtzdGFydExvZ2luKCl9YCAvCi8vIGBsb2dpblVybD17Li4ufWApOiBlYWNoIGNhbGwgb3ZlcndyaXRlcyB0aGUgY29va2llLCBzbyBhIHN0cmF5IHJlbmRlci1waGFzZQovLyBjYWxsIHdvdWxkIGRlc3luYyBpdCBmcm9tIGFuIGluLWZsaWdodCBsb2dpbiBhbmQgdGhlIGNhbGxiYWNrIHdvdWxkIHJlamVjdCBpdAovLyB3aXRoICJpbnZhbGlkIG9hdXRoIHN0YXRlIi4gSXQgcmV0dXJucyB2b2lkIGJ5IGRlc2lnbiwgc28gdGhlcmUgaXMgbm8gVVJMIHRvCi8vIHN0YXNoIGFjcm9zcyByZW5kZXJzLgpleHBvcnQgY29uc3Qgc3RhcnRMb2dpbiA9ICgpID0+IHsKICBjb25zdCBvYXV0aFBvcnRhbFVybCA9IGltcG9ydC5tZXRhLmVudi5WSVRFX09BVVRIX1BPUlRBTF9VUkw7CiAgY29uc3QgYXBwSWQgPSBpbXBvcnQubWV0YS5lbnYuVklURV9BUFBfSUQ7CiAgY29uc3QgcmVkaXJlY3RVcmkgPSBgJHt3aW5kb3cubG9jYXRpb24ub3JpZ2lufS9hcGkvb2F1dGgvY2FsbGJhY2tgOwoKICBjb25zdCBub25jZSA9IGNyeXB0by5yYW5kb21VVUlEKCk7CiAgZG9jdW1lbnQuY29va2llID0gYCR7T0FVVEhfU1RBVEVfQ09PS0lFfT0ke25vbmNlfTsgUGF0aD0vOyBNYXgtQWdlPTYwMDsgU2FtZVNpdGU9Tm9uZTsgU2VjdXJlYDsKICBjb25zdCBzdGF0ZSA9IGVuY29kZU9BdXRoU3RhdGUoeyByZWRpcmVjdFVyaSwgbm9uY2UgfSk7CgogIGNvbnN0IHVybCA9IG5ldyBVUkwoYCR7b2F1dGhQb3J0YWxVcmx9L2FwcC1hdXRoYCk7CiAgdXJsLnNlYXJjaFBhcmFtcy5zZXQoImFwcElkIiwgYXBwSWQpOwogIHVybC5zZWFyY2hQYXJhbXMuc2V0KCJyZWRpcmVjdFVyaSIsIHJlZGlyZWN0VXJpKTsKICB1cmwuc2VhcmNoUGFyYW1zLnNldCgic3RhdGUiLCBzdGF0ZSk7CiAgdXJsLnNlYXJjaFBhcmFtcy5zZXQoInR5cGUiLCAic2lnbkluIik7CgogIHdpbmRvdy5sb2NhdGlvbi5ocmVmID0gdXJsLnRvU3RyaW5nKCk7Cn07Cg==
+import { OAUTH_STATE_COOKIE, encodeOAuthState } from "@shared/const";
+
+export { COOKIE_NAME, ONE_YEAR_MS } from "@shared/const";
+
+// Start the Manus OAuth login. Call this from an event handler or effect at the
+// moment you want to navigate, e.g. `onClick={() => startLogin()}`.
+//
+// It has SIDE EFFECTS — it mints a one-time nonce, writes the __Host- state
+// cookie, and navigates immediately — so the cookie nonce always matches the
+// `state` it sends. Do NOT call it during render (no `href={startLogin()}` /
+// `loginUrl={...}`): each call overwrites the cookie, so a stray render-phase
+// call would desync it from an in-flight login and the callback would reject it
+// with "invalid oauth state". It returns void by design, so there is no URL to
+// stash across renders.
+export const startLogin = () => {
+  const oauthPortalUrl = import.meta.env.VITE_OAUTH_PORTAL_URL;
+  const appId = import.meta.env.VITE_APP_ID;
+  const redirectUri = `${window.location.origin}/api/oauth/callback`;
+
+  const nonce = crypto.randomUUID();
+  document.cookie = `${OAUTH_STATE_COOKIE}=${nonce}; Path=/; Max-Age=600; SameSite=None; Secure`;
+  const state = encodeOAuthState({ redirectUri, nonce });
+
+  const url = new URL(`${oauthPortalUrl}/app-auth`);
+  url.searchParams.set("appId", appId);
+  url.searchParams.set("redirectUri", redirectUri);
+  url.searchParams.set("state", state);
+  url.searchParams.set("type", "signIn");
+
+  window.location.href = url.toString();
+};

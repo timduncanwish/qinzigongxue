@@ -1,1 +1,97 @@
-Ly8gUHJlY29uZmlndXJlZCBzdG9yYWdlIGhlbHBlcnMgZm9yIE1hbnVzIFdlYkRldiB0ZW1wbGF0ZXMKLy8gVXBsb2FkcyB2aWEgRm9yZ2UgU2VydmVyIHByZXNpZ25lZCBVUkwgdG8gUzMgKFBVVCBkaXJlY3QpLgovLyBEb3dubG9hZHMgcmV0dXJuIC9tYW51cy1zdG9yYWdlL3trZXl9IHBhdGhzIHNlcnZlZCB2aWEgMzA3IHJlZGlyZWN0LgoKaW1wb3J0IHsgRU5WIH0gZnJvbSAiLi9fY29yZS9lbnYiOwoKZnVuY3Rpb24gZ2V0Rm9yZ2VDb25maWcoKSB7CiAgY29uc3QgZm9yZ2VVcmwgPSBFTlYuZm9yZ2VBcGlVcmw7CiAgY29uc3QgZm9yZ2VLZXkgPSBFTlYuZm9yZ2VBcGlLZXk7CgogIGlmICghZm9yZ2VVcmwgfHwgIWZvcmdlS2V5KSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoCiAgICAgICJTdG9yYWdlIGNvbmZpZyBtaXNzaW5nOiBzZXQgQlVJTFRfSU5fRk9SR0VfQVBJX1VSTCBhbmQgQlVJTFRfSU5fRk9SR0VfQVBJX0tFWSIsCiAgICApOwogIH0KCiAgcmV0dXJuIHsgZm9yZ2VVcmw6IGZvcmdlVXJsLnJlcGxhY2UoL1wvKyQvLCAiIiksIGZvcmdlS2V5IH07Cn0KCmZ1bmN0aW9uIG5vcm1hbGl6ZUtleShyZWxLZXk6IHN0cmluZyk6IHN0cmluZyB7CiAgcmV0dXJuIHJlbEtleS5yZXBsYWNlKC9eXC8rLywgIiIpOwp9CgpmdW5jdGlvbiBhcHBlbmRIYXNoU3VmZml4KHJlbEtleTogc3RyaW5nKTogc3RyaW5nIHsKICBjb25zdCBoYXNoID0gY3J5cHRvLnJhbmRvbVVVSUQoKS5yZXBsYWNlKC8tL2csICIiKS5zbGljZSgwLCA4KTsKICBjb25zdCBsYXN0RG90ID0gcmVsS2V5Lmxhc3RJbmRleE9mKCIuIik7CiAgaWYgKGxhc3REb3QgPT09IC0xKSByZXR1cm4gYCR7cmVsS2V5fV8ke2hhc2h9YDsKICByZXR1cm4gYCR7cmVsS2V5LnNsaWNlKDAsIGxhc3REb3QpfV8ke2hhc2h9JHtyZWxLZXkuc2xpY2UobGFzdERvdCl9YDsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHN0b3JhZ2VQdXQoCiAgcmVsS2V5OiBzdHJpbmcsCiAgZGF0YTogQnVmZmVyIHwgVWludDhBcnJheSB8IHN0cmluZywKICBjb250ZW50VHlwZSA9ICJhcHBsaWNhdGlvbi9vY3RldC1zdHJlYW0iLAopOiBQcm9taXNlPHsga2V5OiBzdHJpbmc7IHVybDogc3RyaW5nIH0+IHsKICBjb25zdCB7IGZvcmdlVXJsLCBmb3JnZUtleSB9ID0gZ2V0Rm9yZ2VDb25maWcoKTsKICBjb25zdCBrZXkgPSBhcHBlbmRIYXNoU3VmZml4KG5vcm1hbGl6ZUtleShyZWxLZXkpKTsKCiAgLy8gMS4gR2V0IHByZXNpZ25lZCBQVVQgVVJMIGZyb20gRm9yZ2UKICBjb25zdCBwcmVzaWduVXJsID0gbmV3IFVSTCgidjEvc3RvcmFnZS9wcmVzaWduL3B1dCIsIGZvcmdlVXJsICsgIi8iKTsKICBwcmVzaWduVXJsLnNlYXJjaFBhcmFtcy5zZXQoInBhdGgiLCBrZXkpOwoKICBjb25zdCBwcmVzaWduUmVzcCA9IGF3YWl0IGZldGNoKHByZXNpZ25VcmwsIHsKICAgIGhlYWRlcnM6IHsgQXV0aG9yaXphdGlvbjogYEJlYXJlciAke2ZvcmdlS2V5fWAgfSwKICB9KTsKCiAgaWYgKCFwcmVzaWduUmVzcC5vaykgewogICAgY29uc3QgbXNnID0gYXdhaXQgcHJlc2lnblJlc3AudGV4dCgpLmNhdGNoKCgpID0+IHByZXNpZ25SZXNwLnN0YXR1c1RleHQpOwogICAgdGhyb3cgbmV3IEVycm9yKGBTdG9yYWdlIHByZXNpZ24gZmFpbGVkICgke3ByZXNpZ25SZXNwLnN0YXR1c30pOiAke21zZ31gKTsKICB9CgogIGNvbnN0IHsgdXJsOiBzM1VybCB9ID0gKGF3YWl0IHByZXNpZ25SZXNwLmpzb24oKSkgYXMgeyB1cmw6IHN0cmluZyB9OwogIGlmICghczNVcmwpIHRocm93IG5ldyBFcnJvcigiRm9yZ2UgcmV0dXJuZWQgZW1wdHkgcHJlc2lnbiBVUkwiKTsKCiAgLy8gMi4gUFVUIGZpbGUgZGlyZWN0bHkgdG8gUzMKICBjb25zdCBibG9iID0KICAgIHR5cGVvZiBkYXRhID09PSAic3RyaW5nIgogICAgICA/IG5ldyBCbG9iKFtkYXRhXSwgeyB0eXBlOiBjb250ZW50VHlwZSB9KQogICAgICA6IG5ldyBCbG9iKFtkYXRhIGFzIGFueV0sIHsgdHlwZTogY29udGVudFR5cGUgfSk7CgogIGNvbnN0IHVwbG9hZFJlc3AgPSBhd2FpdCBmZXRjaChzM1VybCwgewogICAgbWV0aG9kOiAiUFVUIiwKICAgIGhlYWRlcnM6IHsgIkNvbnRlbnQtVHlwZSI6IGNvbnRlbnRUeXBlIH0sCiAgICBib2R5OiBibG9iLAogIH0pOwoKICBpZiAoIXVwbG9hZFJlc3Aub2spIHsKICAgIHRocm93IG5ldyBFcnJvcihgU3RvcmFnZSB1cGxvYWQgdG8gUzMgZmFpbGVkICgke3VwbG9hZFJlc3Auc3RhdHVzfSlgKTsKICB9CgogIHJldHVybiB7IGtleSwgdXJsOiBgL21hbnVzLXN0b3JhZ2UvJHtrZXl9YCB9Owp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gc3RvcmFnZUdldChyZWxLZXk6IHN0cmluZyk6IFByb21pc2U8eyBrZXk6IHN0cmluZzsgdXJsOiBzdHJpbmcgfT4gewogIGNvbnN0IGtleSA9IG5vcm1hbGl6ZUtleShyZWxLZXkpOwogIHJldHVybiB7IGtleSwgdXJsOiBgL21hbnVzLXN0b3JhZ2UvJHtrZXl9YCB9Owp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gc3RvcmFnZUdldFNpZ25lZFVybChyZWxLZXk6IHN0cmluZyk6IFByb21pc2U8c3RyaW5nPiB7CiAgY29uc3QgeyBmb3JnZVVybCwgZm9yZ2VLZXkgfSA9IGdldEZvcmdlQ29uZmlnKCk7CiAgY29uc3Qga2V5ID0gbm9ybWFsaXplS2V5KHJlbEtleSk7CgogIGNvbnN0IGdldFVybCA9IG5ldyBVUkwoInYxL3N0b3JhZ2UvcHJlc2lnbi9nZXQiLCBmb3JnZVVybCArICIvIik7CiAgZ2V0VXJsLnNlYXJjaFBhcmFtcy5zZXQoInBhdGgiLCBrZXkpOwoKICBjb25zdCByZXNwID0gYXdhaXQgZmV0Y2goZ2V0VXJsLCB7CiAgICBoZWFkZXJzOiB7IEF1dGhvcml6YXRpb246IGBCZWFyZXIgJHtmb3JnZUtleX1gIH0sCiAgfSk7CgogIGlmICghcmVzcC5vaykgewogICAgY29uc3QgbXNnID0gYXdhaXQgcmVzcC50ZXh0KCkuY2F0Y2goKCkgPT4gcmVzcC5zdGF0dXNUZXh0KTsKICAgIHRocm93IG5ldyBFcnJvcihgU3RvcmFnZSBzaWduZWQgVVJMIGZhaWxlZCAoJHtyZXNwLnN0YXR1c30pOiAke21zZ31gKTsKICB9CgogIGNvbnN0IHsgdXJsIH0gPSAoYXdhaXQgcmVzcC5qc29uKCkpIGFzIHsgdXJsOiBzdHJpbmcgfTsKICByZXR1cm4gdXJsOwp9Cg==
+// Preconfigured storage helpers for Manus WebDev templates
+// Uploads via Forge Server presigned URL to S3 (PUT direct).
+// Downloads return /manus-storage/{key} paths served via 307 redirect.
+
+import { ENV } from "./_core/env";
+
+function getForgeConfig() {
+  const forgeUrl = ENV.forgeApiUrl;
+  const forgeKey = ENV.forgeApiKey;
+
+  if (!forgeUrl || !forgeKey) {
+    throw new Error(
+      "Storage config missing: set BUILT_IN_FORGE_API_URL and BUILT_IN_FORGE_API_KEY",
+    );
+  }
+
+  return { forgeUrl: forgeUrl.replace(/\/+$/, ""), forgeKey };
+}
+
+function normalizeKey(relKey: string): string {
+  return relKey.replace(/^\/+/, "");
+}
+
+function appendHashSuffix(relKey: string): string {
+  const hash = crypto.randomUUID().replace(/-/g, "").slice(0, 8);
+  const lastDot = relKey.lastIndexOf(".");
+  if (lastDot === -1) return `${relKey}_${hash}`;
+  return `${relKey.slice(0, lastDot)}_${hash}${relKey.slice(lastDot)}`;
+}
+
+export async function storagePut(
+  relKey: string,
+  data: Buffer | Uint8Array | string,
+  contentType = "application/octet-stream",
+): Promise<{ key: string; url: string }> {
+  const { forgeUrl, forgeKey } = getForgeConfig();
+  const key = appendHashSuffix(normalizeKey(relKey));
+
+  // 1. Get presigned PUT URL from Forge
+  const presignUrl = new URL("v1/storage/presign/put", forgeUrl + "/");
+  presignUrl.searchParams.set("path", key);
+
+  const presignResp = await fetch(presignUrl, {
+    headers: { Authorization: `Bearer ${forgeKey}` },
+  });
+
+  if (!presignResp.ok) {
+    const msg = await presignResp.text().catch(() => presignResp.statusText);
+    throw new Error(`Storage presign failed (${presignResp.status}): ${msg}`);
+  }
+
+  const { url: s3Url } = (await presignResp.json()) as { url: string };
+  if (!s3Url) throw new Error("Forge returned empty presign URL");
+
+  // 2. PUT file directly to S3
+  const blob =
+    typeof data === "string"
+      ? new Blob([data], { type: contentType })
+      : new Blob([data as any], { type: contentType });
+
+  const uploadResp = await fetch(s3Url, {
+    method: "PUT",
+    headers: { "Content-Type": contentType },
+    body: blob,
+  });
+
+  if (!uploadResp.ok) {
+    throw new Error(`Storage upload to S3 failed (${uploadResp.status})`);
+  }
+
+  return { key, url: `/manus-storage/${key}` };
+}
+
+export async function storageGet(relKey: string): Promise<{ key: string; url: string }> {
+  const key = normalizeKey(relKey);
+  return { key, url: `/manus-storage/${key}` };
+}
+
+export async function storageGetSignedUrl(relKey: string): Promise<string> {
+  const { forgeUrl, forgeKey } = getForgeConfig();
+  const key = normalizeKey(relKey);
+
+  const getUrl = new URL("v1/storage/presign/get", forgeUrl + "/");
+  getUrl.searchParams.set("path", key);
+
+  const resp = await fetch(getUrl, {
+    headers: { Authorization: `Bearer ${forgeKey}` },
+  });
+
+  if (!resp.ok) {
+    const msg = await resp.text().catch(() => resp.statusText);
+    throw new Error(`Storage signed URL failed (${resp.status}): ${msg}`);
+  }
+
+  const { url } = (await resp.json()) as { url: string };
+  return url;
+}

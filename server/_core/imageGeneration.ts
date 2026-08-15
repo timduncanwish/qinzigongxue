@@ -1,1 +1,160 @@
-LyoqCiAqIEltYWdlIGdlbmVyYXRpb24gaGVscGVyIHVzaW5nIGludGVybmFsIEltYWdlU2VydmljZQogKgogKiBFeGFtcGxlIHVzYWdlOgogKiAgIGNvbnN0IHsgdXJsOiBpbWFnZVVybCB9ID0gYXdhaXQgZ2VuZXJhdGVJbWFnZSh7CiAqICAgICBwcm9tcHQ6ICJBIHNlcmVuZSBsYW5kc2NhcGUgd2l0aCBtb3VudGFpbnMiCiAqICAgfSk7CiAqCiAqIEZvciBlZGl0aW5nOgogKiAgIGNvbnN0IHsgdXJsOiBpbWFnZVVybCB9ID0gYXdhaXQgZ2VuZXJhdGVJbWFnZSh7CiAqICAgICBwcm9tcHQ6ICJBZGQgYSByYWluYm93IHRvIHRoaXMgbGFuZHNjYXBlIiwKICogICAgIG9yaWdpbmFsSW1hZ2VzOiBbewogKiAgICAgICB1cmw6ICJodHRwczovL2V4YW1wbGUuY29tL29yaWdpbmFsLmpwZyIsCiAqICAgICAgIG1pbWVUeXBlOiAiaW1hZ2UvanBlZyIKICogICAgIH1dCiAqICAgfSk7CiAqLwppbXBvcnQgeyBzdG9yYWdlUHV0IH0gZnJvbSAic2VydmVyL3N0b3JhZ2UiOwppbXBvcnQgeyBFTlYgfSBmcm9tICIuL2VudiI7CgovLyBEZWZhdWx0IG1vZGVsIGZvciBnZW5lcmF0ZWQgc2l0ZXMuICJNT0RFTF9HUFRfSU1BR0VfMiIgaXMgdGhlIGZvcmdlIGltYWdlcy52MQovLyBlbnVtIGZvciBHUFQgSW1hZ2UgMiAoaWQ6IGdwdC1pbWFnZS0yKS4gSWYgb21pdHRlZCwgZm9yZ2UgZmFsbHMgYmFjayB0byBHZW1pbmkgMi41IEZsYXNoLgpjb25zdCBERUZBVUxUX0lNQUdFX01PREVMID0gIk1PREVMX0dQVF9JTUFHRV8yIjsKY29uc3QgREVGQVVMVF9JTUFHRV9RVUFMSVRZID0gIm1lZGl1bSI7CgpleHBvcnQgdHlwZSBHZW5lcmF0ZUltYWdlT3B0aW9ucyA9IHsKICBwcm9tcHQ6IHN0cmluZzsKICBvcmlnaW5hbEltYWdlcz86IEFycmF5PHsKICAgIHVybD86IHN0cmluZzsKICAgIGI2NEpzb24/OiBzdHJpbmc7CiAgICBtaW1lVHlwZT86IHN0cmluZzsKICB9PjsKICAvKiogRm9yZ2UgaW1hZ2UgbW9kZWwgZW51bSwgZS5nLiAiTU9ERUxfR1BUX0lNQUdFXzIiLiBEZWZhdWx0cyB0byBHUFQgSW1hZ2UgMi4gKi8KICBtb2RlbD86IHN0cmluZzsKICAvKiogR2VuZXJhdGlvbiBxdWFsaXR5LCBlLmcuICJtZWRpdW0iIHwgImhpZ2giLiBEZWZhdWx0cyB0byAibWVkaXVtIiBmb3IgR1BUIEltYWdlIDIuICovCiAgcXVhbGl0eT86IHN0cmluZzsKfTsKCmV4cG9ydCB0eXBlIEdlbmVyYXRlSW1hZ2VSZXNwb25zZSA9IHsKICB1cmw/OiBzdHJpbmc7Cn07CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGVJbWFnZSgKICBvcHRpb25zOiBHZW5lcmF0ZUltYWdlT3B0aW9ucwopOiBQcm9taXNlPEdlbmVyYXRlSW1hZ2VSZXNwb25zZT4gewogIGlmICghRU5WLmZvcmdlQXBpVXJsKSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoIkJVSUxUX0lOX0ZPUkdFX0FQSV9VUkwgaXMgbm90IGNvbmZpZ3VyZWQiKTsKICB9CiAgaWYgKCFFTlYuZm9yZ2VBcGlLZXkpIHsKICAgIHRocm93IG5ldyBFcnJvcigiQlVJTFRfSU5fRk9SR0VfQVBJX0tFWSBpcyBub3QgY29uZmlndXJlZCIpOwogIH0KCiAgLy8gQnVpbGQgdGhlIGZ1bGwgVVJMIGJ5IGFwcGVuZGluZyB0aGUgc2VydmljZSBwYXRoIHRvIHRoZSBiYXNlIFVSTAogIGNvbnN0IGJhc2VVcmwgPSBFTlYuZm9yZ2VBcGlVcmwuZW5kc1dpdGgoIi8iKQogICAgPyBFTlYuZm9yZ2VBcGlVcmwKICAgIDogYCR7RU5WLmZvcmdlQXBpVXJsfS9gOwogIGNvbnN0IGZ1bGxVcmwgPSBuZXcgVVJMKAogICAgImltYWdlcy52MS5JbWFnZVNlcnZpY2UvR2VuZXJhdGVJbWFnZSIsCiAgICBiYXNlVXJsCiAgKS50b1N0cmluZygpOwoKICBjb25zdCBtb2RlbCA9IG9wdGlvbnMubW9kZWwgPz8gREVGQVVMVF9JTUFHRV9NT0RFTDsKICBjb25zdCBxdWFsaXR5ID0KICAgIG9wdGlvbnMucXVhbGl0eSA/PyAobW9kZWwgPT09IERFRkFVTFRfSU1BR0VfTU9ERUwgPyBERUZBVUxUX0lNQUdFX1FVQUxJVFkgOiB1bmRlZmluZWQpOwoKICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGZldGNoKGZ1bGxVcmwsIHsKICAgIG1ldGhvZDogIlBPU1QiLAogICAgaGVhZGVyczogewogICAgICBhY2NlcHQ6ICJhcHBsaWNhdGlvbi9qc29uIiwKICAgICAgImNvbnRlbnQtdHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiwKICAgICAgImNvbm5lY3QtcHJvdG9jb2wtdmVyc2lvbiI6ICIxIiwKICAgICAgYXV0aG9yaXphdGlvbjogYEJlYXJlciAke0VOVi5mb3JnZUFwaUtleX1gLAogICAgfSwKICAgIGJvZHk6IEpTT04uc3RyaW5naWZ5KHsKICAgICAgcHJvbXB0OiBvcHRpb25zLnByb21wdCwKICAgICAgb3JpZ2luYWxfaW1hZ2VzOiBvcHRpb25zLm9yaWdpbmFsSW1hZ2VzIHx8IFtdLAogICAgICBtb2RlbCwKICAgICAgLi4uKHF1YWxpdHkgPyB7IHF1YWxpdHkgfSA6IHt9KSwKICAgIH0pLAogIH0pOwoKICBpZiAoIXJlc3BvbnNlLm9rKSB7CiAgICBjb25zdCBkZXRhaWwgPSBhd2FpdCByZXNwb25zZS50ZXh0KCkuY2F0Y2goKCkgPT4gIiIpOwogICAgdGhyb3cgbmV3IEVycm9yKAogICAgICBgSW1hZ2UgZ2VuZXJhdGlvbiByZXF1ZXN0IGZhaWxlZCAoJHtyZXNwb25zZS5zdGF0dXN9ICR7cmVzcG9uc2Uuc3RhdHVzVGV4dH0pJHtkZXRhaWwgPyBgOiAke2RldGFpbH1gIDogIiJ9YAogICAgKTsKICB9CgogIGNvbnN0IHJlc3VsdCA9IChhd2FpdCByZXNwb25zZS5qc29uKCkpIGFzIHsKICAgIGltYWdlOiB7CiAgICAgIGI2NEpzb246IHN0cmluZzsKICAgICAgbWltZVR5cGU6IHN0cmluZzsKICAgIH07CiAgfTsKICBjb25zdCBiYXNlNjREYXRhID0gcmVzdWx0LmltYWdlLmI2NEpzb247CiAgY29uc3QgYnVmZmVyID0gQnVmZmVyLmZyb20oYmFzZTY0RGF0YSwgImJhc2U2NCIpOwoKICAvLyBTYXZlIHRvIFMzCiAgY29uc3QgeyB1cmwgfSA9IGF3YWl0IHN0b3JhZ2VQdXQoCiAgICBgZ2VuZXJhdGVkLyR7RGF0ZS5ub3coKX0ucG5nYCwKICAgIGJ1ZmZlciwKICAgIHJlc3VsdC5pbWFnZS5taW1lVHlwZQogICk7CiAgcmV0dXJuIHsKICAgIHVybCwKICB9Owp9CgpleHBvcnQgdHlwZSBJbWFnZU1vZGVsSW5mbyA9IHsKICAvKiogRm9yZ2UgbW9kZWwgZW51bSwgZS5nLiAiTU9ERUxfR1BUX0lNQUdFXzIiLiBQYXNzIGludG8gZ2VuZXJhdGVJbWFnZSh7IG1vZGVsIH0pLiAqLwogIG1vZGVsPzogc3RyaW5nOwogIC8qKiBTdGFibGUgbW9kZWwgaWQsIGUuZy4gImdwdC1pbWFnZS0yIi4gKi8KICBpZD86IHN0cmluZzsKfTsKCmV4cG9ydCB0eXBlIExpc3RJbWFnZU1vZGVsc1Jlc3BvbnNlID0gewogIG1vZGVsczogSW1hZ2VNb2RlbEluZm9bXTsKfTsKCi8qKgogKiBMaXN0IHRoZSBpbWFnZSBtb2RlbHMgdGhlIGludGVybmFsIEltYWdlU2VydmljZSBjdXJyZW50bHkgc3VwcG9ydHMuCiAqIEZlZWQgYSByZXR1cm5lZCBgbW9kZWxgIHZhbHVlIGludG8gZ2VuZXJhdGVJbWFnZSh7IG1vZGVsIH0pLgogKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGxpc3RJbWFnZU1vZGVscygpOiBQcm9taXNlPExpc3RJbWFnZU1vZGVsc1Jlc3BvbnNlPiB7CiAgaWYgKCFFTlYuZm9yZ2VBcGlVcmwpIHsKICAgIHRocm93IG5ldyBFcnJvcigiQlVJTFRfSU5fRk9SR0VfQVBJX1VSTCBpcyBub3QgY29uZmlndXJlZCIpOwogIH0KICBpZiAoIUVOVi5mb3JnZUFwaUtleSkgewogICAgdGhyb3cgbmV3IEVycm9yKCJCVUlMVF9JTl9GT1JHRV9BUElfS0VZIGlzIG5vdCBjb25maWd1cmVkIik7CiAgfQoKICBjb25zdCBiYXNlVXJsID0gRU5WLmZvcmdlQXBpVXJsLmVuZHNXaXRoKCIvIikKICAgID8gRU5WLmZvcmdlQXBpVXJsCiAgICA6IGAke0VOVi5mb3JnZUFwaVVybH0vYDsKICBjb25zdCBmdWxsVXJsID0gbmV3IFVSTCgKICAgICJpbWFnZXMudjEuSW1hZ2VTZXJ2aWNlL0xpc3RNb2RlbHMiLAogICAgYmFzZVVybAogICkudG9TdHJpbmcoKTsKCiAgY29uc3QgcmVzcG9uc2UgPSBhd2FpdCBmZXRjaChmdWxsVXJsLCB7CiAgICBtZXRob2Q6ICJQT1NUIiwKICAgIGhlYWRlcnM6IHsKICAgICAgYWNjZXB0OiAiYXBwbGljYXRpb24vanNvbiIsCiAgICAgICJjb250ZW50LXR5cGUiOiAiYXBwbGljYXRpb24vanNvbiIsCiAgICAgICJjb25uZWN0LXByb3RvY29sLXZlcnNpb24iOiAiMSIsCiAgICAgIGF1dGhvcml6YXRpb246IGBCZWFyZXIgJHtFTlYuZm9yZ2VBcGlLZXl9YCwKICAgIH0sCiAgICBib2R5OiAie30iLAogIH0pOwoKICBpZiAoIXJlc3BvbnNlLm9rKSB7CiAgICBjb25zdCBkZXRhaWwgPSBhd2FpdCByZXNwb25zZS50ZXh0KCkuY2F0Y2goKCkgPT4gIiIpOwogICAgdGhyb3cgbmV3IEVycm9yKAogICAgICBgTGlzdCBpbWFnZSBtb2RlbHMgZmFpbGVkICgke3Jlc3BvbnNlLnN0YXR1c30gJHtyZXNwb25zZS5zdGF0dXNUZXh0fSkke2RldGFpbCA/IGA6ICR7ZGV0YWlsfWAgOiAiIn1gCiAgICApOwogIH0KCiAgY29uc3QgcmVzdWx0ID0gKGF3YWl0IHJlc3BvbnNlLmpzb24oKSkgYXMgeyBtb2RlbHM/OiBJbWFnZU1vZGVsSW5mb1tdIH07CiAgcmV0dXJuIHsgbW9kZWxzOiByZXN1bHQubW9kZWxzID8/IFtdIH07Cn0K
+/**
+ * Image generation helper using internal ImageService
+ *
+ * Example usage:
+ *   const { url: imageUrl } = await generateImage({
+ *     prompt: "A serene landscape with mountains"
+ *   });
+ *
+ * For editing:
+ *   const { url: imageUrl } = await generateImage({
+ *     prompt: "Add a rainbow to this landscape",
+ *     originalImages: [{
+ *       url: "https://example.com/original.jpg",
+ *       mimeType: "image/jpeg"
+ *     }]
+ *   });
+ */
+import { storagePut } from "server/storage";
+import { ENV } from "./env";
+
+// Default model for generated sites. "MODEL_GPT_IMAGE_2" is the forge images.v1
+// enum for GPT Image 2 (id: gpt-image-2). If omitted, forge falls back to Gemini 2.5 Flash.
+const DEFAULT_IMAGE_MODEL = "MODEL_GPT_IMAGE_2";
+const DEFAULT_IMAGE_QUALITY = "medium";
+
+export type GenerateImageOptions = {
+  prompt: string;
+  originalImages?: Array<{
+    url?: string;
+    b64Json?: string;
+    mimeType?: string;
+  }>;
+  /** Forge image model enum, e.g. "MODEL_GPT_IMAGE_2". Defaults to GPT Image 2. */
+  model?: string;
+  /** Generation quality, e.g. "medium" | "high". Defaults to "medium" for GPT Image 2. */
+  quality?: string;
+};
+
+export type GenerateImageResponse = {
+  url?: string;
+};
+
+export async function generateImage(
+  options: GenerateImageOptions
+): Promise<GenerateImageResponse> {
+  if (!ENV.forgeApiUrl) {
+    throw new Error("BUILT_IN_FORGE_API_URL is not configured");
+  }
+  if (!ENV.forgeApiKey) {
+    throw new Error("BUILT_IN_FORGE_API_KEY is not configured");
+  }
+
+  // Build the full URL by appending the service path to the base URL
+  const baseUrl = ENV.forgeApiUrl.endsWith("/")
+    ? ENV.forgeApiUrl
+    : `${ENV.forgeApiUrl}/`;
+  const fullUrl = new URL(
+    "images.v1.ImageService/GenerateImage",
+    baseUrl
+  ).toString();
+
+  const model = options.model ?? DEFAULT_IMAGE_MODEL;
+  const quality =
+    options.quality ?? (model === DEFAULT_IMAGE_MODEL ? DEFAULT_IMAGE_QUALITY : undefined);
+
+  const response = await fetch(fullUrl, {
+    method: "POST",
+    headers: {
+      accept: "application/json",
+      "content-type": "application/json",
+      "connect-protocol-version": "1",
+      authorization: `Bearer ${ENV.forgeApiKey}`,
+    },
+    body: JSON.stringify({
+      prompt: options.prompt,
+      original_images: options.originalImages || [],
+      model,
+      ...(quality ? { quality } : {}),
+    }),
+  });
+
+  if (!response.ok) {
+    const detail = await response.text().catch(() => "");
+    throw new Error(
+      `Image generation request failed (${response.status} ${response.statusText})${detail ? `: ${detail}` : ""}`
+    );
+  }
+
+  const result = (await response.json()) as {
+    image: {
+      b64Json: string;
+      mimeType: string;
+    };
+  };
+  const base64Data = result.image.b64Json;
+  const buffer = Buffer.from(base64Data, "base64");
+
+  // Save to S3
+  const { url } = await storagePut(
+    `generated/${Date.now()}.png`,
+    buffer,
+    result.image.mimeType
+  );
+  return {
+    url,
+  };
+}
+
+export type ImageModelInfo = {
+  /** Forge model enum, e.g. "MODEL_GPT_IMAGE_2". Pass into generateImage({ model }). */
+  model?: string;
+  /** Stable model id, e.g. "gpt-image-2". */
+  id?: string;
+};
+
+export type ListImageModelsResponse = {
+  models: ImageModelInfo[];
+};
+
+/**
+ * List the image models the internal ImageService currently supports.
+ * Feed a returned `model` value into generateImage({ model }).
+ */
+export async function listImageModels(): Promise<ListImageModelsResponse> {
+  if (!ENV.forgeApiUrl) {
+    throw new Error("BUILT_IN_FORGE_API_URL is not configured");
+  }
+  if (!ENV.forgeApiKey) {
+    throw new Error("BUILT_IN_FORGE_API_KEY is not configured");
+  }
+
+  const baseUrl = ENV.forgeApiUrl.endsWith("/")
+    ? ENV.forgeApiUrl
+    : `${ENV.forgeApiUrl}/`;
+  const fullUrl = new URL(
+    "images.v1.ImageService/ListModels",
+    baseUrl
+  ).toString();
+
+  const response = await fetch(fullUrl, {
+    method: "POST",
+    headers: {
+      accept: "application/json",
+      "content-type": "application/json",
+      "connect-protocol-version": "1",
+      authorization: `Bearer ${ENV.forgeApiKey}`,
+    },
+    body: "{}",
+  });
+
+  if (!response.ok) {
+    const detail = await response.text().catch(() => "");
+    throw new Error(
+      `List image models failed (${response.status} ${response.statusText})${detail ? `: ${detail}` : ""}`
+    );
+  }
+
+  const result = (await response.json()) as { models?: ImageModelInfo[] };
+  return { models: result.models ?? [] };
+}

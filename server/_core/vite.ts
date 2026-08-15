@@ -1,1 +1,67 @@
-aW1wb3J0IGV4cHJlc3MsIHsgdHlwZSBFeHByZXNzIH0gZnJvbSAiZXhwcmVzcyI7CmltcG9ydCBmcyBmcm9tICJmcyI7CmltcG9ydCB7IHR5cGUgU2VydmVyIH0gZnJvbSAiaHR0cCI7CmltcG9ydCB7IG5hbm9pZCB9IGZyb20gIm5hbm9pZCI7CmltcG9ydCBwYXRoIGZyb20gInBhdGgiOwppbXBvcnQgeyBjcmVhdGVTZXJ2ZXIgYXMgY3JlYXRlVml0ZVNlcnZlciB9IGZyb20gInZpdGUiOwppbXBvcnQgdml0ZUNvbmZpZyBmcm9tICIuLi8uLi92aXRlLmNvbmZpZyI7CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gc2V0dXBWaXRlKGFwcDogRXhwcmVzcywgc2VydmVyOiBTZXJ2ZXIpIHsKICBjb25zdCBzZXJ2ZXJPcHRpb25zID0gewogICAgbWlkZGxld2FyZU1vZGU6IHRydWUsCiAgICBobXI6IHsgc2VydmVyIH0sCiAgICBhbGxvd2VkSG9zdHM6IHRydWUgYXMgY29uc3QsCiAgfTsKCiAgY29uc3Qgdml0ZSA9IGF3YWl0IGNyZWF0ZVZpdGVTZXJ2ZXIoewogICAgLi4udml0ZUNvbmZpZywKICAgIGNvbmZpZ0ZpbGU6IGZhbHNlLAogICAgc2VydmVyOiBzZXJ2ZXJPcHRpb25zLAogICAgYXBwVHlwZTogImN1c3RvbSIsCiAgfSk7CgogIGFwcC51c2Uodml0ZS5taWRkbGV3YXJlcyk7CiAgYXBwLnVzZSgiKiIsIGFzeW5jIChyZXEsIHJlcywgbmV4dCkgPT4gewogICAgY29uc3QgdXJsID0gcmVxLm9yaWdpbmFsVXJsOwoKICAgIHRyeSB7CiAgICAgIGNvbnN0IGNsaWVudFRlbXBsYXRlID0gcGF0aC5yZXNvbHZlKAogICAgICAgIGltcG9ydC5tZXRhLmRpcm5hbWUsCiAgICAgICAgIi4uLy4uIiwKICAgICAgICAiY2xpZW50IiwKICAgICAgICAiaW5kZXguaHRtbCIKICAgICAgKTsKCiAgICAgIC8vIGFsd2F5cyByZWxvYWQgdGhlIGluZGV4Lmh0bWwgZmlsZSBmcm9tIGRpc2sgaW5jYXNlIGl0IGNoYW5nZXMKICAgICAgbGV0IHRlbXBsYXRlID0gYXdhaXQgZnMucHJvbWlzZXMucmVhZEZpbGUoY2xpZW50VGVtcGxhdGUsICJ1dGYtOCIpOwogICAgICB0ZW1wbGF0ZSA9IHRlbXBsYXRlLnJlcGxhY2UoCiAgICAgICAgYHNyYz0iL3NyYy9tYWluLnRzeCJgLAogICAgICAgIGBzcmM9Ii9zcmMvbWFpbi50c3g/dj0ke25hbm9pZCgpfSJgCiAgICAgICk7CiAgICAgIGNvbnN0IHBhZ2UgPSBhd2FpdCB2aXRlLnRyYW5zZm9ybUluZGV4SHRtbCh1cmwsIHRlbXBsYXRlKTsKICAgICAgcmVzLnN0YXR1cygyMDApLnNldCh7ICJDb250ZW50LVR5cGUiOiAidGV4dC9odG1sIiB9KS5lbmQocGFnZSk7CiAgICB9IGNhdGNoIChlKSB7CiAgICAgIHZpdGUuc3NyRml4U3RhY2t0cmFjZShlIGFzIEVycm9yKTsKICAgICAgbmV4dChlKTsKICAgIH0KICB9KTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHNlcnZlU3RhdGljKGFwcDogRXhwcmVzcykgewogIGNvbnN0IGRpc3RQYXRoID0KICAgIHByb2Nlc3MuZW52Lk5PREVfRU5WID09PSAiZGV2ZWxvcG1lbnQiCiAgICAgID8gcGF0aC5yZXNvbHZlKGltcG9ydC5tZXRhLmRpcm5hbWUsICIuLi8uLiIsICJkaXN0IiwgInB1YmxpYyIpCiAgICAgIDogcGF0aC5yZXNvbHZlKGltcG9ydC5tZXRhLmRpcm5hbWUsICJwdWJsaWMiKTsKICBpZiAoIWZzLmV4aXN0c1N5bmMoZGlzdFBhdGgpKSB7CiAgICBjb25zb2xlLmVycm9yKAogICAgICBgQ291bGQgbm90IGZpbmQgdGhlIGJ1aWxkIGRpcmVjdG9yeTogJHtkaXN0UGF0aH0sIG1ha2Ugc3VyZSB0byBidWlsZCB0aGUgY2xpZW50IGZpcnN0YAogICAgKTsKICB9CgogIGFwcC51c2UoZXhwcmVzcy5zdGF0aWMoZGlzdFBhdGgpKTsKCiAgLy8gZmFsbCB0aHJvdWdoIHRvIGluZGV4Lmh0bWwgaWYgdGhlIGZpbGUgZG9lc24ndCBleGlzdAogIGFwcC51c2UoIioiLCAoX3JlcSwgcmVzKSA9PiB7CiAgICByZXMuc2VuZEZpbGUocGF0aC5yZXNvbHZlKGRpc3RQYXRoLCAiaW5kZXguaHRtbCIpKTsKICB9KTsKfQo=
+import express, { type Express } from "express";
+import fs from "fs";
+import { type Server } from "http";
+import { nanoid } from "nanoid";
+import path from "path";
+import { createServer as createViteServer } from "vite";
+import viteConfig from "../../vite.config";
+
+export async function setupVite(app: Express, server: Server) {
+  const serverOptions = {
+    middlewareMode: true,
+    hmr: { server },
+    allowedHosts: true as const,
+  };
+
+  const vite = await createViteServer({
+    ...viteConfig,
+    configFile: false,
+    server: serverOptions,
+    appType: "custom",
+  });
+
+  app.use(vite.middlewares);
+  app.use("*", async (req, res, next) => {
+    const url = req.originalUrl;
+
+    try {
+      const clientTemplate = path.resolve(
+        import.meta.dirname,
+        "../..",
+        "client",
+        "index.html"
+      );
+
+      // always reload the index.html file from disk incase it changes
+      let template = await fs.promises.readFile(clientTemplate, "utf-8");
+      template = template.replace(
+        `src="/src/main.tsx"`,
+        `src="/src/main.tsx?v=${nanoid()}"`
+      );
+      const page = await vite.transformIndexHtml(url, template);
+      res.status(200).set({ "Content-Type": "text/html" }).end(page);
+    } catch (e) {
+      vite.ssrFixStacktrace(e as Error);
+      next(e);
+    }
+  });
+}
+
+export function serveStatic(app: Express) {
+  const distPath =
+    process.env.NODE_ENV === "development"
+      ? path.resolve(import.meta.dirname, "../..", "dist", "public")
+      : path.resolve(import.meta.dirname, "public");
+  if (!fs.existsSync(distPath)) {
+    console.error(
+      `Could not find the build directory: ${distPath}, make sure to build the client first`
+    );
+  }
+
+  app.use(express.static(distPath));
+
+  // fall through to index.html if the file doesn't exist
+  app.use("*", (_req, res) => {
+    res.sendFile(path.resolve(distPath, "index.html"));
+  });
+}

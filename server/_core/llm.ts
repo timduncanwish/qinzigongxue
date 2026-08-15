@@ -1,1 +1,454 @@
-aW1wb3J0IHsgRU5WIH0gZnJvbSAiLi9lbnYiOwoKZXhwb3J0IHR5cGUgUm9sZSA9ICJzeXN0ZW0iIHwgInVzZXIiIHwgImFzc2lzdGFudCIgfCAidG9vbCIgfCAiZnVuY3Rpb24iOwoKZXhwb3J0IHR5cGUgVGV4dENvbnRlbnQgPSB7CiAgdHlwZTogInRleHQiOwogIHRleHQ6IHN0cmluZzsKfTsKCmV4cG9ydCB0eXBlIEltYWdlQ29udGVudCA9IHsKICB0eXBlOiAiaW1hZ2VfdXJsIjsKICBpbWFnZV91cmw6IHsKICAgIHVybDogc3RyaW5nOwogICAgZGV0YWlsPzogImF1dG8iIHwgImxvdyIgfCAiaGlnaCI7CiAgfTsKfTsKCmV4cG9ydCB0eXBlIEZpbGVDb250ZW50ID0gewogIHR5cGU6ICJmaWxlX3VybCI7CiAgZmlsZV91cmw6IHsKICAgIHVybDogc3RyaW5nOwogICAgbWltZV90eXBlPzogImF1ZGlvL21wZWciIHwgImF1ZGlvL3dhdiIgfCAiYXBwbGljYXRpb24vcGRmIiB8ICJhdWRpby9tcDQiIHwgInZpZGVvL21wNCIgOwogIH07Cn07CgpleHBvcnQgdHlwZSBNZXNzYWdlQ29udGVudCA9IHN0cmluZyB8IFRleHRDb250ZW50IHwgSW1hZ2VDb250ZW50IHwgRmlsZUNvbnRlbnQ7CgpleHBvcnQgdHlwZSBNZXNzYWdlID0gewogIHJvbGU6IFJvbGU7CiAgY29udGVudDogTWVzc2FnZUNvbnRlbnQgfCBNZXNzYWdlQ29udGVudFtdOwogIG5hbWU/OiBzdHJpbmc7CiAgdG9vbF9jYWxsX2lkPzogc3RyaW5nOwp9OwoKZXhwb3J0IHR5cGUgVG9vbCA9IHsKICB0eXBlOiAiZnVuY3Rpb24iOwogIGZ1bmN0aW9uOiB7CiAgICBuYW1lOiBzdHJpbmc7CiAgICBkZXNjcmlwdGlvbj86IHN0cmluZzsKICAgIHBhcmFtZXRlcnM/OiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPjsKICB9Owp9OwoKZXhwb3J0IHR5cGUgVG9vbENob2ljZVByaW1pdGl2ZSA9ICJub25lIiB8ICJhdXRvIiB8ICJyZXF1aXJlZCI7CmV4cG9ydCB0eXBlIFRvb2xDaG9pY2VCeU5hbWUgPSB7IG5hbWU6IHN0cmluZyB9OwpleHBvcnQgdHlwZSBUb29sQ2hvaWNlRXhwbGljaXQgPSB7CiAgdHlwZTogImZ1bmN0aW9uIjsKICBmdW5jdGlvbjogewogICAgbmFtZTogc3RyaW5nOwogIH07Cn07CgpleHBvcnQgdHlwZSBUb29sQ2hvaWNlID0KICB8IFRvb2xDaG9pY2VQcmltaXRpdmUKICB8IFRvb2xDaG9pY2VCeU5hbWUKICB8IFRvb2xDaG9pY2VFeHBsaWNpdDsKCmV4cG9ydCB0eXBlIEludm9rZVBhcmFtcyA9IHsKICBtZXNzYWdlczogTWVzc2FnZVtdOwogIHRvb2xzPzogVG9vbFtdOwogIHRvb2xDaG9pY2U/OiBUb29sQ2hvaWNlOwogIHRvb2xfY2hvaWNlPzogVG9vbENob2ljZTsKICBtYXhUb2tlbnM/OiBudW1iZXI7CiAgbWF4X3Rva2Vucz86IG51bWJlcjsKICBvdXRwdXRTY2hlbWE/OiBPdXRwdXRTY2hlbWE7CiAgb3V0cHV0X3NjaGVtYT86IE91dHB1dFNjaGVtYTsKICByZXNwb25zZUZvcm1hdD86IFJlc3BvbnNlRm9ybWF0OwogIHJlc3BvbnNlX2Zvcm1hdD86IFJlc3BvbnNlRm9ybWF0OwogIG1vZGVsPzogc3RyaW5nOwogIHRoaW5raW5nPzogUmVjb3JkPHN0cmluZywgdW5rbm93bj47CiAgcmVhc29uaW5nPzogUmVjb3JkPHN0cmluZywgdW5rbm93bj47Cn07CgpleHBvcnQgdHlwZSBUb29sQ2FsbCA9IHsKICBpZDogc3RyaW5nOwogIHR5cGU6ICJmdW5jdGlvbiI7CiAgZnVuY3Rpb246IHsKICAgIG5hbWU6IHN0cmluZzsKICAgIGFyZ3VtZW50czogc3RyaW5nOwogIH07Cn07CgpleHBvcnQgdHlwZSBJbnZva2VSZXN1bHQgPSB7CiAgaWQ6IHN0cmluZzsKICBjcmVhdGVkOiBudW1iZXI7CiAgbW9kZWw6IHN0cmluZzsKICBjaG9pY2VzOiBBcnJheTx7CiAgICBpbmRleDogbnVtYmVyOwogICAgbWVzc2FnZTogewogICAgICByb2xlOiBSb2xlOwogICAgICBjb250ZW50OiBzdHJpbmcgfCBBcnJheTxUZXh0Q29udGVudCB8IEltYWdlQ29udGVudCB8IEZpbGVDb250ZW50PjsKICAgICAgdG9vbF9jYWxscz86IFRvb2xDYWxsW107CiAgICB9OwogICAgZmluaXNoX3JlYXNvbjogc3RyaW5nIHwgbnVsbDsKICB9PjsKICB1c2FnZT86IHsKICAgIHByb21wdF90b2tlbnM6IG51bWJlcjsKICAgIGNvbXBsZXRpb25fdG9rZW5zOiBudW1iZXI7CiAgICB0b3RhbF90b2tlbnM6IG51bWJlcjsKICB9Owp9OwoKZXhwb3J0IHR5cGUgSnNvblNjaGVtYSA9IHsKICBuYW1lOiBzdHJpbmc7CiAgc2NoZW1hOiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPjsKICBzdHJpY3Q/OiBib29sZWFuOwp9OwoKZXhwb3J0IHR5cGUgT3V0cHV0U2NoZW1hID0gSnNvblNjaGVtYTsKCmV4cG9ydCB0eXBlIFJlc3BvbnNlRm9ybWF0ID0KICB8IHsgdHlwZTogInRleHQiIH0KICB8IHsgdHlwZTogImpzb25fb2JqZWN0IiB9CiAgfCB7IHR5cGU6ICJqc29uX3NjaGVtYSI7IGpzb25fc2NoZW1hOiBKc29uU2NoZW1hIH07Cgpjb25zdCBlbnN1cmVBcnJheSA9ICgKICB2YWx1ZTogTWVzc2FnZUNvbnRlbnQgfCBNZXNzYWdlQ29udGVudFtdCik6IE1lc3NhZ2VDb250ZW50W10gPT4gKEFycmF5LmlzQXJyYXkodmFsdWUpID8gdmFsdWUgOiBbdmFsdWVdKTsKCmNvbnN0IG5vcm1hbGl6ZUNvbnRlbnRQYXJ0ID0gKAogIHBhcnQ6IE1lc3NhZ2VDb250ZW50Cik6IFRleHRDb250ZW50IHwgSW1hZ2VDb250ZW50IHwgRmlsZUNvbnRlbnQgPT4gewogIGlmICh0eXBlb2YgcGFydCA9PT0gInN0cmluZyIpIHsKICAgIHJldHVybiB7IHR5cGU6ICJ0ZXh0IiwgdGV4dDogcGFydCB9OwogIH0KCiAgaWYgKHBhcnQudHlwZSA9PT0gInRleHQiKSB7CiAgICByZXR1cm4gcGFydDsKICB9CgogIGlmIChwYXJ0LnR5cGUgPT09ICJpbWFnZV91cmwiKSB7CiAgICByZXR1cm4gcGFydDsKICB9CgogIGlmIChwYXJ0LnR5cGUgPT09ICJmaWxlX3VybCIpIHsKICAgIHJldHVybiBwYXJ0OwogIH0KCiAgdGhyb3cgbmV3IEVycm9yKCJVbnN1cHBvcnRlZCBtZXNzYWdlIGNvbnRlbnQgcGFydCIpOwp9OwoKY29uc3Qgbm9ybWFsaXplTWVzc2FnZSA9IChtZXNzYWdlOiBNZXNzYWdlKSA9PiB7CiAgY29uc3QgeyByb2xlLCBuYW1lLCB0b29sX2NhbGxfaWQgfSA9IG1lc3NhZ2U7CgogIGlmIChyb2xlID09PSAidG9vbCIgfHwgcm9sZSA9PT0gImZ1bmN0aW9uIikgewogICAgY29uc3QgY29udGVudCA9IGVuc3VyZUFycmF5KG1lc3NhZ2UuY29udGVudCkKICAgICAgLm1hcChwYXJ0ID0+ICh0eXBlb2YgcGFydCA9PT0gInN0cmluZyIgPyBwYXJ0IDogSlNPTi5zdHJpbmdpZnkocGFydCkpKQogICAgICAuam9pbigiXG4iKTsKCiAgICByZXR1cm4gewogICAgICByb2xlLAogICAgICBuYW1lLAogICAgICB0b29sX2NhbGxfaWQsCiAgICAgIGNvbnRlbnQsCiAgICB9OwogIH0KCiAgY29uc3QgY29udGVudFBhcnRzID0gZW5zdXJlQXJyYXkobWVzc2FnZS5jb250ZW50KS5tYXAobm9ybWFsaXplQ29udGVudFBhcnQpOwoKICAvLyBJZiB0aGVyZSdzIG9ubHkgdGV4dCBjb250ZW50LCBjb2xsYXBzZSB0byBhIHNpbmdsZSBzdHJpbmcgZm9yIGNvbXBhdGliaWxpdHkKICBpZiAoY29udGVudFBhcnRzLmxlbmd0aCA9PT0gMSAmJiBjb250ZW50UGFydHNbMF0udHlwZSA9PT0gInRleHQiKSB7CiAgICByZXR1cm4gewogICAgICByb2xlLAogICAgICBuYW1lLAogICAgICBjb250ZW50OiBjb250ZW50UGFydHNbMF0udGV4dCwKICAgIH07CiAgfQoKICByZXR1cm4gewogICAgcm9sZSwKICAgIG5hbWUsCiAgICBjb250ZW50OiBjb250ZW50UGFydHMsCiAgfTsKfTsKCmNvbnN0IG5vcm1hbGl6ZVRvb2xDaG9pY2UgPSAoCiAgdG9vbENob2ljZTogVG9vbENob2ljZSB8IHVuZGVmaW5lZCwKICB0b29sczogVG9vbFtdIHwgdW5kZWZpbmVkCik6ICJub25lIiB8ICJhdXRvIiB8IFRvb2xDaG9pY2VFeHBsaWNpdCB8IHVuZGVmaW5lZCA9PiB7CiAgaWYgKCF0b29sQ2hvaWNlKSByZXR1cm4gdW5kZWZpbmVkOwoKICBpZiAodG9vbENob2ljZSA9PT0gIm5vbmUiIHx8IHRvb2xDaG9pY2UgPT09ICJhdXRvIikgewogICAgcmV0dXJuIHRvb2xDaG9pY2U7CiAgfQoKICBpZiAodG9vbENob2ljZSA9PT0gInJlcXVpcmVkIikgewogICAgaWYgKCF0b29scyB8fCB0b29scy5sZW5ndGggPT09IDApIHsKICAgICAgdGhyb3cgbmV3IEVycm9yKAogICAgICAgICJ0b29sX2Nob2ljZSAncmVxdWlyZWQnIHdhcyBwcm92aWRlZCBidXQgbm8gdG9vbHMgd2VyZSBjb25maWd1cmVkIgogICAgICApOwogICAgfQoKICAgIGlmICh0b29scy5sZW5ndGggPiAxKSB7CiAgICAgIHRocm93IG5ldyBFcnJvcigKICAgICAgICAidG9vbF9jaG9pY2UgJ3JlcXVpcmVkJyBuZWVkcyBhIHNpbmdsZSB0b29sIG9yIHNwZWNpZnkgdGhlIHRvb2wgbmFtZSBleHBsaWNpdGx5IgogICAgICApOwogICAgfQoKICAgIHJldHVybiB7CiAgICAgIHR5cGU6ICJmdW5jdGlvbiIsCiAgICAgIGZ1bmN0aW9uOiB7IG5hbWU6IHRvb2xzWzBdLmZ1bmN0aW9uLm5hbWUgfSwKICAgIH07CiAgfQoKICBpZiAoIm5hbWUiIGluIHRvb2xDaG9pY2UpIHsKICAgIHJldHVybiB7CiAgICAgIHR5cGU6ICJmdW5jdGlvbiIsCiAgICAgIGZ1bmN0aW9uOiB7IG5hbWU6IHRvb2xDaG9pY2UubmFtZSB9LAogICAgfTsKICB9CgogIHJldHVybiB0b29sQ2hvaWNlOwp9OwoKY29uc3QgcmVzb2x2ZUFwaVVybCA9ICgpID0+CiAgRU5WLmZvcmdlQXBpVXJsICYmIEVOVi5mb3JnZUFwaVVybC50cmltKCkubGVuZ3RoID4gMAogICAgPyBgJHtFTlYuZm9yZ2VBcGlVcmwucmVwbGFjZSgvXC8kLywgIiIpfS92MS9jaGF0L2NvbXBsZXRpb25zYAogICAgOiAiaHR0cHM6Ly9mb3JnZS5tYW51cy5pbS92MS9jaGF0L2NvbXBsZXRpb25zIjsKCmNvbnN0IGFzc2VydEFwaUtleSA9ICgpID0+IHsKICBpZiAoIUVOVi5mb3JnZUFwaUtleSkgewogICAgdGhyb3cgbmV3IEVycm9yKCJPUEVOQUlfQVBJX0tFWSBpcyBub3QgY29uZmlndXJlZCIpOwogIH0KfTsKCmNvbnN0IG5vcm1hbGl6ZVJlc3BvbnNlRm9ybWF0ID0gKHsKICByZXNwb25zZUZvcm1hdCwKICByZXNwb25zZV9mb3JtYXQsCiAgb3V0cHV0U2NoZW1hLAogIG91dHB1dF9zY2hlbWEsCn06IHsKICByZXNwb25zZUZvcm1hdD86IFJlc3BvbnNlRm9ybWF0OwogIHJlc3BvbnNlX2Zvcm1hdD86IFJlc3BvbnNlRm9ybWF0OwogIG91dHB1dFNjaGVtYT86IE91dHB1dFNjaGVtYTsKICBvdXRwdXRfc2NoZW1hPzogT3V0cHV0U2NoZW1hOwp9KToKICB8IHsgdHlwZTogImpzb25fc2NoZW1hIjsganNvbl9zY2hlbWE6IEpzb25TY2hlbWEgfQogIHwgeyB0eXBlOiAidGV4dCIgfQogIHwgeyB0eXBlOiAianNvbl9vYmplY3QiIH0KICB8IHVuZGVmaW5lZCA9PiB7CiAgY29uc3QgZXhwbGljaXRGb3JtYXQgPSByZXNwb25zZUZvcm1hdCB8fCByZXNwb25zZV9mb3JtYXQ7CiAgaWYgKGV4cGxpY2l0Rm9ybWF0KSB7CiAgICBpZiAoCiAgICAgIGV4cGxpY2l0Rm9ybWF0LnR5cGUgPT09ICJqc29uX3NjaGVtYSIgJiYKICAgICAgIWV4cGxpY2l0Rm9ybWF0Lmpzb25fc2NoZW1hPy5zY2hlbWEKICAgICkgewogICAgICB0aHJvdyBuZXcgRXJyb3IoCiAgICAgICAgInJlc3BvbnNlRm9ybWF0IGpzb25fc2NoZW1hIHJlcXVpcmVzIGEgZGVmaW5lZCBzY2hlbWEgb2JqZWN0IgogICAgICApOwogICAgfQogICAgcmV0dXJuIGV4cGxpY2l0Rm9ybWF0OwogIH0KCiAgY29uc3Qgc2NoZW1hID0gb3V0cHV0U2NoZW1hIHx8IG91dHB1dF9zY2hlbWE7CiAgaWYgKCFzY2hlbWEpIHJldHVybiB1bmRlZmluZWQ7CgogIGlmICghc2NoZW1hLm5hbWUgfHwgIXNjaGVtYS5zY2hlbWEpIHsKICAgIHRocm93IG5ldyBFcnJvcigib3V0cHV0U2NoZW1hIHJlcXVpcmVzIGJvdGggbmFtZSBhbmQgc2NoZW1hIik7CiAgfQoKICByZXR1cm4gewogICAgdHlwZTogImpzb25fc2NoZW1hIiwKICAgIGpzb25fc2NoZW1hOiB7CiAgICAgIG5hbWU6IHNjaGVtYS5uYW1lLAogICAgICBzY2hlbWE6IHNjaGVtYS5zY2hlbWEsCiAgICAgIC4uLih0eXBlb2Ygc2NoZW1hLnN0cmljdCA9PT0gImJvb2xlYW4iID8geyBzdHJpY3Q6IHNjaGVtYS5zdHJpY3QgfSA6IHt9KSwKICAgIH0sCiAgfTsKfTsKCmNvbnN0IFJFVFJZX01BWF9SRVRSSUVTID0gNDsKY29uc3QgUkVUUllfQkFTRV9ERUxBWV9NUyA9IDUwMDsKY29uc3QgUkVUUllfTUFYX0RFTEFZX01TID0gMzBfMDAwOwoKdHlwZSBGZXRjaEluaXQgPSBOb25OdWxsYWJsZTxQYXJhbWV0ZXJzPHR5cGVvZiBmZXRjaD5bMV0+OwoKY29uc3Qgc2xlZXAgPSAobXM6IG51bWJlcikgPT4KICBuZXcgUHJvbWlzZTx2b2lkPihyZXNvbHZlID0+IHNldFRpbWVvdXQocmVzb2x2ZSwgbXMpKTsKCmNvbnN0IHBhcnNlUmV0cnlBZnRlciA9ICh2YWx1ZTogc3RyaW5nIHwgbnVsbCk6IG51bWJlciB8IHVuZGVmaW5lZCA9PiB7CiAgaWYgKCF2YWx1ZSkgcmV0dXJuIHVuZGVmaW5lZDsKICBjb25zdCBzZWNvbmRzID0gTnVtYmVyKHZhbHVlKTsKICBpZiAoTnVtYmVyLmlzRmluaXRlKHNlY29uZHMpKSByZXR1cm4gTWF0aC5tYXgoMCwgc2Vjb25kcyAqIDEwMDApOwogIGNvbnN0IGF0ID0gRGF0ZS5wYXJzZSh2YWx1ZSk7CiAgcmV0dXJuIE51bWJlci5pc05hTihhdCkgPyB1bmRlZmluZWQgOiBNYXRoLm1heCgwLCBhdCAtIERhdGUubm93KCkpOwp9OwoKLy8gRXF1YWwtaml0dGVyIGV4cG9uZW50aWFsIGJhY2tvZmYuIFRoZSBjYXAvMiBmbG9vciBndWFyYW50ZWVzIGEgbWluaW11bQovLyBkZWxheSBzbyBhIG1pc2JlaGF2aW5nIGNhbGxlciBsb29wIHNsb3dzIGRvd24gaW5zdGVhZCBvZiBoYW1tZXJpbmcgdGhlCi8vIHVwc3RyZWFtIHdoaWxlIGl0IGtlZXBzIHJldHVybmluZyBlcnJvcnMuCmNvbnN0IGNvbXB1dGVCYWNrb2ZmRGVsYXkgPSAoCiAgYXR0ZW1wdDogbnVtYmVyLAogIHJldHJ5QWZ0ZXJNcz86IG51bWJlcgopOiBudW1iZXIgPT4gewogIGNvbnN0IGNhcCA9IE1hdGgubWluKFJFVFJZX0JBU0VfREVMQVlfTVMgKiAyICoqIGF0dGVtcHQsIFJFVFJZX01BWF9ERUxBWV9NUyk7CiAgY29uc3Qgaml0dGVyZWQgPSBjYXAgLyAyICsgTWF0aC5yYW5kb20oKSAqIChjYXAgLyAyKTsKICByZXR1cm4gTWF0aC5taW4oTWF0aC5tYXgoaml0dGVyZWQsIHJldHJ5QWZ0ZXJNcyA/PyAwKSwgUkVUUllfTUFYX0RFTEFZX01TKTsKfTsKCi8vIFJldHJpZXMgbm9uLTJ4eCByZXNwb25zZXMgYW5kIG5ldHdvcmsgZXJyb3JzIHdpdGggZXhwb25lbnRpYWwgYmFja29mZiwgdGhlbgovLyByZXR1cm5zIHRoZSBmaW5hbCBSZXNwb25zZSBzbyBjYWxsZXJzIGtlZXAgdGhlaXIgZXhpc3RpbmcgZXJyb3IgaGFuZGxpbmcuCmNvbnN0IGZldGNoV2l0aEJhY2tvZmYgPSBhc3luYyAoCiAgdXJsOiBzdHJpbmcsCiAgaW5pdDogRmV0Y2hJbml0Cik6IFByb21pc2U8UmVzcG9uc2U+ID0+IHsKICBsZXQgbGFzdEVycm9yOiB1bmtub3duOwoKICBmb3IgKGxldCBhdHRlbXB0ID0gMDsgYXR0ZW1wdCA8PSBSRVRSWV9NQVhfUkVUUklFUzsgYXR0ZW1wdCsrKSB7CiAgICB0cnkgewogICAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGZldGNoKHVybCwgaW5pdCk7CiAgICAgIGlmIChyZXNwb25zZS5vayB8fCBhdHRlbXB0ID09PSBSRVRSWV9NQVhfUkVUUklFUykgewogICAgICAgIHJldHVybiByZXNwb25zZTsKICAgICAgfQoKICAgICAgY29uc3QgcmV0cnlBZnRlck1zID0gcGFyc2VSZXRyeUFmdGVyKAogICAgICAgIHJlc3BvbnNlLmhlYWRlcnMuZ2V0KCJyZXRyeS1hZnRlciIpCiAgICAgICk7CiAgICAgIHRyeSB7CiAgICAgICAgYXdhaXQgcmVzcG9uc2UuYm9keT8uY2FuY2VsKCk7CiAgICAgIH0gY2F0Y2ggewogICAgICAgIC8vIEJvZHkgYWxyZWFkeSBzZXR0bGVkOyBub3RoaW5nIHRvIGNsZWFuIHVwLgogICAgICB9CiAgICAgIGNvbnNvbGUud2FybigKICAgICAgICBgTExNIHJlcXVlc3QgcmV0cnkgJHthdHRlbXB0ICsgMX0vJHtSRVRSWV9NQVhfUkVUUklFU30gYWZ0ZXIgc3RhdHVzICR7cmVzcG9uc2Uuc3RhdHVzfWAKICAgICAgKTsKICAgICAgYXdhaXQgc2xlZXAoY29tcHV0ZUJhY2tvZmZEZWxheShhdHRlbXB0LCByZXRyeUFmdGVyTXMpKTsKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIGxhc3RFcnJvciA9IGVycm9yOwogICAgICBpZiAoYXR0ZW1wdCA9PT0gUkVUUllfTUFYX1JFVFJJRVMpIHRocm93IGVycm9yOwogICAgICBjb25zb2xlLndhcm4oCiAgICAgICAgYExMTSByZXF1ZXN0IHJldHJ5ICR7YXR0ZW1wdCArIDF9LyR7UkVUUllfTUFYX1JFVFJJRVN9IGFmdGVyIG5ldHdvcmsgZXJyb3JgCiAgICAgICk7CiAgICAgIGF3YWl0IHNsZWVwKGNvbXB1dGVCYWNrb2ZmRGVsYXkoYXR0ZW1wdCkpOwogICAgfQogIH0KCiAgdGhyb3cgbGFzdEVycm9yIGluc3RhbmNlb2YgRXJyb3IKICAgID8gbGFzdEVycm9yCiAgICA6IG5ldyBFcnJvcigiTExNIHJlcXVlc3QgZmFpbGVkIGFmdGVyIGV4aGF1c3RpbmcgcmV0cmllcyIpOwp9OwoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGludm9rZUxMTShwYXJhbXM6IEludm9rZVBhcmFtcyk6IFByb21pc2U8SW52b2tlUmVzdWx0PiB7CiAgYXNzZXJ0QXBpS2V5KCk7CgogIGNvbnN0IHsKICAgIG1lc3NhZ2VzLAogICAgdG9vbHMsCiAgICB0b29sQ2hvaWNlLAogICAgdG9vbF9jaG9pY2UsCiAgICBvdXRwdXRTY2hlbWEsCiAgICBvdXRwdXRfc2NoZW1hLAogICAgcmVzcG9uc2VGb3JtYXQsCiAgICByZXNwb25zZV9mb3JtYXQsCiAgICBtb2RlbCwKICAgIHRoaW5raW5nLAogICAgcmVhc29uaW5nLAogICAgbWF4VG9rZW5zLAogICAgbWF4X3Rva2VucywKICB9ID0gcGFyYW1zOwoKICBjb25zdCBwYXlsb2FkOiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPiA9IHsKICAgIG1lc3NhZ2VzOiBtZXNzYWdlcy5tYXAobm9ybWFsaXplTWVzc2FnZSksCiAgfTsKCiAgaWYgKG1vZGVsKSB7CiAgICBwYXlsb2FkLm1vZGVsID0gbW9kZWw7CiAgfQoKICBpZiAodG9vbHMgJiYgdG9vbHMubGVuZ3RoID4gMCkgewogICAgcGF5bG9hZC50b29scyA9IHRvb2xzOwogIH0KCiAgY29uc3Qgbm9ybWFsaXplZFRvb2xDaG9pY2UgPSBub3JtYWxpemVUb29sQ2hvaWNlKAogICAgdG9vbENob2ljZSB8fCB0b29sX2Nob2ljZSwKICAgIHRvb2xzCiAgKTsKICBpZiAobm9ybWFsaXplZFRvb2xDaG9pY2UpIHsKICAgIHBheWxvYWQudG9vbF9jaG9pY2UgPSBub3JtYWxpemVkVG9vbENob2ljZTsKICB9CgogIGNvbnN0IHJlc29sdmVkTWF4VG9rZW5zID0gbWF4X3Rva2VucyA/PyBtYXhUb2tlbnM7CiAgaWYgKHR5cGVvZiByZXNvbHZlZE1heFRva2VucyA9PT0gIm51bWJlciIpIHsKICAgIHBheWxvYWQubWF4X3Rva2VucyA9IHJlc29sdmVkTWF4VG9rZW5zOwogIH0KCiAgaWYgKHRoaW5raW5nKSB7CiAgICBwYXlsb2FkLnRoaW5raW5nID0gdGhpbmtpbmc7CiAgfQogIGlmIChyZWFzb25pbmcpIHsKICAgIHBheWxvYWQucmVhc29uaW5nID0gcmVhc29uaW5nOwogIH0KCiAgY29uc3Qgbm9ybWFsaXplZFJlc3BvbnNlRm9ybWF0ID0gbm9ybWFsaXplUmVzcG9uc2VGb3JtYXQoewogICAgcmVzcG9uc2VGb3JtYXQsCiAgICByZXNwb25zZV9mb3JtYXQsCiAgICBvdXRwdXRTY2hlbWEsCiAgICBvdXRwdXRfc2NoZW1hLAogIH0pOwoKICBpZiAobm9ybWFsaXplZFJlc3BvbnNlRm9ybWF0KSB7CiAgICBwYXlsb2FkLnJlc3BvbnNlX2Zvcm1hdCA9IG5vcm1hbGl6ZWRSZXNwb25zZUZvcm1hdDsKICB9CgogIGNvbnN0IHJlc3BvbnNlID0gYXdhaXQgZmV0Y2hXaXRoQmFja29mZihyZXNvbHZlQXBpVXJsKCksIHsKICAgIG1ldGhvZDogIlBPU1QiLAogICAgaGVhZGVyczogewogICAgICAiY29udGVudC10eXBlIjogImFwcGxpY2F0aW9uL2pzb24iLAogICAgICBhdXRob3JpemF0aW9uOiBgQmVhcmVyICR7RU5WLmZvcmdlQXBpS2V5fWAsCiAgICB9LAogICAgYm9keTogSlNPTi5zdHJpbmdpZnkocGF5bG9hZCksCiAgfSk7CgogIGlmICghcmVzcG9uc2Uub2spIHsKICAgIGNvbnN0IGVycm9yVGV4dCA9IGF3YWl0IHJlc3BvbnNlLnRleHQoKTsKICAgIHRocm93IG5ldyBFcnJvcigKICAgICAgYExMTSBpbnZva2UgZmFpbGVkOiAke3Jlc3BvbnNlLnN0YXR1c30gJHtyZXNwb25zZS5zdGF0dXNUZXh0fSDigJMgJHtlcnJvclRleHR9YAogICAgKTsKICB9CgogIHJldHVybiAoYXdhaXQgcmVzcG9uc2UuanNvbigpKSBhcyBJbnZva2VSZXN1bHQ7Cn0KCmV4cG9ydCB0eXBlIE1vZGVsSW5mbyA9IHsKICBpZDogc3RyaW5nOwogIG9iamVjdDogc3RyaW5nOwogIGNyZWF0ZWQ6IG51bWJlcjsKICBvd25lZF9ieTogc3RyaW5nOwp9OwoKZXhwb3J0IHR5cGUgTW9kZWxzUmVzcG9uc2UgPSB7CiAgb2JqZWN0OiBzdHJpbmc7CiAgZGF0YTogTW9kZWxJbmZvW107Cn07CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gbGlzdExMTU1vZGVscygpOiBQcm9taXNlPE1vZGVsc1Jlc3BvbnNlPiB7CiAgYXNzZXJ0QXBpS2V5KCk7CgogIGNvbnN0IHVybCA9IEVOVi5mb3JnZUFwaVVybCAmJiBFTlYuZm9yZ2VBcGlVcmwudHJpbSgpLmxlbmd0aCA+IDAKICAgID8gYCR7RU5WLmZvcmdlQXBpVXJsLnJlcGxhY2UoL1wvJC8sICIiKX0vdjEvbW9kZWxzYAogICAgOiAiaHR0cHM6Ly9mb3JnZS5tYW51cy5pbS92MS9tb2RlbHMiOwoKICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGZldGNoV2l0aEJhY2tvZmYodXJsLCB7CiAgICBoZWFkZXJzOiB7IGF1dGhvcml6YXRpb246IGBCZWFyZXIgJHtFTlYuZm9yZ2VBcGlLZXl9YCB9LAogIH0pOwoKICBpZiAoIXJlc3BvbnNlLm9rKSB7CiAgICBjb25zdCBlcnJvclRleHQgPSBhd2FpdCByZXNwb25zZS50ZXh0KCk7CiAgICB0aHJvdyBuZXcgRXJyb3IoCiAgICAgIGBMaXN0IExMTSBtb2RlbHMgZmFpbGVkOiAke3Jlc3BvbnNlLnN0YXR1c30gJHtyZXNwb25zZS5zdGF0dXNUZXh0fSDigJMgJHtlcnJvclRleHR9YAogICAgKTsKICB9CgogIHJldHVybiAoYXdhaXQgcmVzcG9uc2UuanNvbigpKSBhcyBNb2RlbHNSZXNwb25zZTsKfQo=
+import { ENV } from "./env";
+
+export type Role = "system" | "user" | "assistant" | "tool" | "function";
+
+export type TextContent = {
+  type: "text";
+  text: string;
+};
+
+export type ImageContent = {
+  type: "image_url";
+  image_url: {
+    url: string;
+    detail?: "auto" | "low" | "high";
+  };
+};
+
+export type FileContent = {
+  type: "file_url";
+  file_url: {
+    url: string;
+    mime_type?: "audio/mpeg" | "audio/wav" | "application/pdf" | "audio/mp4" | "video/mp4" ;
+  };
+};
+
+export type MessageContent = string | TextContent | ImageContent | FileContent;
+
+export type Message = {
+  role: Role;
+  content: MessageContent | MessageContent[];
+  name?: string;
+  tool_call_id?: string;
+};
+
+export type Tool = {
+  type: "function";
+  function: {
+    name: string;
+    description?: string;
+    parameters?: Record<string, unknown>;
+  };
+};
+
+export type ToolChoicePrimitive = "none" | "auto" | "required";
+export type ToolChoiceByName = { name: string };
+export type ToolChoiceExplicit = {
+  type: "function";
+  function: {
+    name: string;
+  };
+};
+
+export type ToolChoice =
+  | ToolChoicePrimitive
+  | ToolChoiceByName
+  | ToolChoiceExplicit;
+
+export type InvokeParams = {
+  messages: Message[];
+  tools?: Tool[];
+  toolChoice?: ToolChoice;
+  tool_choice?: ToolChoice;
+  maxTokens?: number;
+  max_tokens?: number;
+  outputSchema?: OutputSchema;
+  output_schema?: OutputSchema;
+  responseFormat?: ResponseFormat;
+  response_format?: ResponseFormat;
+  model?: string;
+  thinking?: Record<string, unknown>;
+  reasoning?: Record<string, unknown>;
+};
+
+export type ToolCall = {
+  id: string;
+  type: "function";
+  function: {
+    name: string;
+    arguments: string;
+  };
+};
+
+export type InvokeResult = {
+  id: string;
+  created: number;
+  model: string;
+  choices: Array<{
+    index: number;
+    message: {
+      role: Role;
+      content: string | Array<TextContent | ImageContent | FileContent>;
+      tool_calls?: ToolCall[];
+    };
+    finish_reason: string | null;
+  }>;
+  usage?: {
+    prompt_tokens: number;
+    completion_tokens: number;
+    total_tokens: number;
+  };
+};
+
+export type JsonSchema = {
+  name: string;
+  schema: Record<string, unknown>;
+  strict?: boolean;
+};
+
+export type OutputSchema = JsonSchema;
+
+export type ResponseFormat =
+  | { type: "text" }
+  | { type: "json_object" }
+  | { type: "json_schema"; json_schema: JsonSchema };
+
+const ensureArray = (
+  value: MessageContent | MessageContent[]
+): MessageContent[] => (Array.isArray(value) ? value : [value]);
+
+const normalizeContentPart = (
+  part: MessageContent
+): TextContent | ImageContent | FileContent => {
+  if (typeof part === "string") {
+    return { type: "text", text: part };
+  }
+
+  if (part.type === "text") {
+    return part;
+  }
+
+  if (part.type === "image_url") {
+    return part;
+  }
+
+  if (part.type === "file_url") {
+    return part;
+  }
+
+  throw new Error("Unsupported message content part");
+};
+
+const normalizeMessage = (message: Message) => {
+  const { role, name, tool_call_id } = message;
+
+  if (role === "tool" || role === "function") {
+    const content = ensureArray(message.content)
+      .map(part => (typeof part === "string" ? part : JSON.stringify(part)))
+      .join("\n");
+
+    return {
+      role,
+      name,
+      tool_call_id,
+      content,
+    };
+  }
+
+  const contentParts = ensureArray(message.content).map(normalizeContentPart);
+
+  // If there's only text content, collapse to a single string for compatibility
+  if (contentParts.length === 1 && contentParts[0].type === "text") {
+    return {
+      role,
+      name,
+      content: contentParts[0].text,
+    };
+  }
+
+  return {
+    role,
+    name,
+    content: contentParts,
+  };
+};
+
+const normalizeToolChoice = (
+  toolChoice: ToolChoice | undefined,
+  tools: Tool[] | undefined
+): "none" | "auto" | ToolChoiceExplicit | undefined => {
+  if (!toolChoice) return undefined;
+
+  if (toolChoice === "none" || toolChoice === "auto") {
+    return toolChoice;
+  }
+
+  if (toolChoice === "required") {
+    if (!tools || tools.length === 0) {
+      throw new Error(
+        "tool_choice 'required' was provided but no tools were configured"
+      );
+    }
+
+    if (tools.length > 1) {
+      throw new Error(
+        "tool_choice 'required' needs a single tool or specify the tool name explicitly"
+      );
+    }
+
+    return {
+      type: "function",
+      function: { name: tools[0].function.name },
+    };
+  }
+
+  if ("name" in toolChoice) {
+    return {
+      type: "function",
+      function: { name: toolChoice.name },
+    };
+  }
+
+  return toolChoice;
+};
+
+const resolveApiUrl = () =>
+  ENV.forgeApiUrl && ENV.forgeApiUrl.trim().length > 0
+    ? `${ENV.forgeApiUrl.replace(/\/$/, "")}/v1/chat/completions`
+    : "https://forge.manus.im/v1/chat/completions";
+
+const assertApiKey = () => {
+  if (!ENV.forgeApiKey) {
+    throw new Error("OPENAI_API_KEY is not configured");
+  }
+};
+
+const normalizeResponseFormat = ({
+  responseFormat,
+  response_format,
+  outputSchema,
+  output_schema,
+}: {
+  responseFormat?: ResponseFormat;
+  response_format?: ResponseFormat;
+  outputSchema?: OutputSchema;
+  output_schema?: OutputSchema;
+}):
+  | { type: "json_schema"; json_schema: JsonSchema }
+  | { type: "text" }
+  | { type: "json_object" }
+  | undefined => {
+  const explicitFormat = responseFormat || response_format;
+  if (explicitFormat) {
+    if (
+      explicitFormat.type === "json_schema" &&
+      !explicitFormat.json_schema?.schema
+    ) {
+      throw new Error(
+        "responseFormat json_schema requires a defined schema object"
+      );
+    }
+    return explicitFormat;
+  }
+
+  const schema = outputSchema || output_schema;
+  if (!schema) return undefined;
+
+  if (!schema.name || !schema.schema) {
+    throw new Error("outputSchema requires both name and schema");
+  }
+
+  return {
+    type: "json_schema",
+    json_schema: {
+      name: schema.name,
+      schema: schema.schema,
+      ...(typeof schema.strict === "boolean" ? { strict: schema.strict } : {}),
+    },
+  };
+};
+
+const RETRY_MAX_RETRIES = 4;
+const RETRY_BASE_DELAY_MS = 500;
+const RETRY_MAX_DELAY_MS = 30_000;
+
+type FetchInit = NonNullable<Parameters<typeof fetch>[1]>;
+
+const sleep = (ms: number) =>
+  new Promise<void>(resolve => setTimeout(resolve, ms));
+
+const parseRetryAfter = (value: string | null): number | undefined => {
+  if (!value) return undefined;
+  const seconds = Number(value);
+  if (Number.isFinite(seconds)) return Math.max(0, seconds * 1000);
+  const at = Date.parse(value);
+  return Number.isNaN(at) ? undefined : Math.max(0, at - Date.now());
+};
+
+// Equal-jitter exponential backoff. The cap/2 floor guarantees a minimum
+// delay so a misbehaving caller loop slows down instead of hammering the
+// upstream while it keeps returning errors.
+const computeBackoffDelay = (
+  attempt: number,
+  retryAfterMs?: number
+): number => {
+  const cap = Math.min(RETRY_BASE_DELAY_MS * 2 ** attempt, RETRY_MAX_DELAY_MS);
+  const jittered = cap / 2 + Math.random() * (cap / 2);
+  return Math.min(Math.max(jittered, retryAfterMs ?? 0), RETRY_MAX_DELAY_MS);
+};
+
+// Retries non-2xx responses and network errors with exponential backoff, then
+// returns the final Response so callers keep their existing error handling.
+const fetchWithBackoff = async (
+  url: string,
+  init: FetchInit
+): Promise<Response> => {
+  let lastError: unknown;
+
+  for (let attempt = 0; attempt <= RETRY_MAX_RETRIES; attempt++) {
+    try {
+      const response = await fetch(url, init);
+      if (response.ok || attempt === RETRY_MAX_RETRIES) {
+        return response;
+      }
+
+      const retryAfterMs = parseRetryAfter(
+        response.headers.get("retry-after")
+      );
+      try {
+        await response.body?.cancel();
+      } catch {
+        // Body already settled; nothing to clean up.
+      }
+      console.warn(
+        `LLM request retry ${attempt + 1}/${RETRY_MAX_RETRIES} after status ${response.status}`
+      );
+      await sleep(computeBackoffDelay(attempt, retryAfterMs));
+    } catch (error) {
+      lastError = error;
+      if (attempt === RETRY_MAX_RETRIES) throw error;
+      console.warn(
+        `LLM request retry ${attempt + 1}/${RETRY_MAX_RETRIES} after network error`
+      );
+      await sleep(computeBackoffDelay(attempt));
+    }
+  }
+
+  throw lastError instanceof Error
+    ? lastError
+    : new Error("LLM request failed after exhausting retries");
+};
+
+export async function invokeLLM(params: InvokeParams): Promise<InvokeResult> {
+  assertApiKey();
+
+  const {
+    messages,
+    tools,
+    toolChoice,
+    tool_choice,
+    outputSchema,
+    output_schema,
+    responseFormat,
+    response_format,
+    model,
+    thinking,
+    reasoning,
+    maxTokens,
+    max_tokens,
+  } = params;
+
+  const payload: Record<string, unknown> = {
+    messages: messages.map(normalizeMessage),
+  };
+
+  if (model) {
+    payload.model = model;
+  }
+
+  if (tools && tools.length > 0) {
+    payload.tools = tools;
+  }
+
+  const normalizedToolChoice = normalizeToolChoice(
+    toolChoice || tool_choice,
+    tools
+  );
+  if (normalizedToolChoice) {
+    payload.tool_choice = normalizedToolChoice;
+  }
+
+  const resolvedMaxTokens = max_tokens ?? maxTokens;
+  if (typeof resolvedMaxTokens === "number") {
+    payload.max_tokens = resolvedMaxTokens;
+  }
+
+  if (thinking) {
+    payload.thinking = thinking;
+  }
+  if (reasoning) {
+    payload.reasoning = reasoning;
+  }
+
+  const normalizedResponseFormat = normalizeResponseFormat({
+    responseFormat,
+    response_format,
+    outputSchema,
+    output_schema,
+  });
+
+  if (normalizedResponseFormat) {
+    payload.response_format = normalizedResponseFormat;
+  }
+
+  const response = await fetchWithBackoff(resolveApiUrl(), {
+    method: "POST",
+    headers: {
+      "content-type": "application/json",
+      authorization: `Bearer ${ENV.forgeApiKey}`,
+    },
+    body: JSON.stringify(payload),
+  });
+
+  if (!response.ok) {
+    const errorText = await response.text();
+    throw new Error(
+      `LLM invoke failed: ${response.status} ${response.statusText} – ${errorText}`
+    );
+  }
+
+  return (await response.json()) as InvokeResult;
+}
+
+export type ModelInfo = {
+  id: string;
+  object: string;
+  created: number;
+  owned_by: string;
+};
+
+export type ModelsResponse = {
+  object: string;
+  data: ModelInfo[];
+};
+
+export async function listLLMModels(): Promise<ModelsResponse> {
+  assertApiKey();
+
+  const url = ENV.forgeApiUrl && ENV.forgeApiUrl.trim().length > 0
+    ? `${ENV.forgeApiUrl.replace(/\/$/, "")}/v1/models`
+    : "https://forge.manus.im/v1/models";
+
+  const response = await fetchWithBackoff(url, {
+    headers: { authorization: `Bearer ${ENV.forgeApiKey}` },
+  });
+
+  if (!response.ok) {
+    const errorText = await response.text();
+    throw new Error(
+      `List LLM models failed: ${response.status} ${response.statusText} – ${errorText}`
+    );
+  }
+
+  return (await response.json()) as ModelsResponse;
+}

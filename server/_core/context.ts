@@ -1,1 +1,28 @@
-aW1wb3J0IHR5cGUgeyBDcmVhdGVFeHByZXNzQ29udGV4dE9wdGlvbnMgfSBmcm9tICJAdHJwYy9zZXJ2ZXIvYWRhcHRlcnMvZXhwcmVzcyI7CmltcG9ydCB0eXBlIHsgVXNlciB9IGZyb20gIi4uLy4uL2RyaXp6bGUvc2NoZW1hIjsKaW1wb3J0IHsgc2RrIH0gZnJvbSAiLi9zZGsiOwoKZXhwb3J0IHR5cGUgVHJwY0NvbnRleHQgPSB7CiAgcmVxOiBDcmVhdGVFeHByZXNzQ29udGV4dE9wdGlvbnNbInJlcSJdOwogIHJlczogQ3JlYXRlRXhwcmVzc0NvbnRleHRPcHRpb25zWyJyZXMiXTsKICB1c2VyOiBVc2VyIHwgbnVsbDsKfTsKCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBjcmVhdGVDb250ZXh0KAogIG9wdHM6IENyZWF0ZUV4cHJlc3NDb250ZXh0T3B0aW9ucwopOiBQcm9taXNlPFRycGNDb250ZXh0PiB7CiAgbGV0IHVzZXI6IFVzZXIgfCBudWxsID0gbnVsbDsKCiAgdHJ5IHsKICAgIHVzZXIgPSBhd2FpdCBzZGsuYXV0aGVudGljYXRlUmVxdWVzdChvcHRzLnJlcSk7CiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIC8vIEF1dGhlbnRpY2F0aW9uIGlzIG9wdGlvbmFsIGZvciBwdWJsaWMgcHJvY2VkdXJlcy4KICAgIHVzZXIgPSBudWxsOwogIH0KCiAgcmV0dXJuIHsKICAgIHJlcTogb3B0cy5yZXEsCiAgICByZXM6IG9wdHMucmVzLAogICAgdXNlciwKICB9Owp9Cg==
+import type { CreateExpressContextOptions } from "@trpc/server/adapters/express";
+import type { User } from "../../drizzle/schema";
+import { sdk } from "./sdk";
+
+export type TrpcContext = {
+  req: CreateExpressContextOptions["req"];
+  res: CreateExpressContextOptions["res"];
+  user: User | null;
+};
+
+export async function createContext(
+  opts: CreateExpressContextOptions
+): Promise<TrpcContext> {
+  let user: User | null = null;
+
+  try {
+    user = await sdk.authenticateRequest(opts.req);
+  } catch (error) {
+    // Authentication is optional for public procedures.
+    user = null;
+  }
+
+  return {
+    req: opts.req,
+    res: opts.res,
+    user,
+  };
+}

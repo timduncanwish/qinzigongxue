@@ -1,1 +1,284 @@
-LyoqCiAqIFZvaWNlIHRyYW5zY3JpcHRpb24gaGVscGVyIHVzaW5nIGludGVybmFsIFNwZWVjaC10by1UZXh0IHNlcnZpY2UKICoKICogRnJvbnRlbmQgaW1wbGVtZW50YXRpb24gZ3VpZGU6CiAqIDEuIENhcHR1cmUgYXVkaW8gdXNpbmcgTWVkaWFSZWNvcmRlciBBUEkKICogMi4gVXBsb2FkIGF1ZGlvIHRvIHN0b3JhZ2UgKGUuZy4sIFMzKSB0byBnZXQgVVJMCiAqIDMuIENhbGwgdHJhbnNjcmlwdGlvbiB3aXRoIHRoZSBVUkwKICogCiAqIEV4YW1wbGUgdXNhZ2U6CiAqIGBgYHRzeAogKiAvLyBGcm9udGVuZCBjb21wb25lbnQKICogY29uc3QgdHJhbnNjcmliZU11dGF0aW9uID0gdHJwYy52b2ljZS50cmFuc2NyaWJlLnVzZU11dGF0aW9uKHsKICogICBvblN1Y2Nlc3M6IChkYXRhKSA9PiB7CiAqICAgICBjb25zb2xlLmxvZyhkYXRhLnRleHQpOyAvLyBGdWxsIHRyYW5zY3JpcHRpb24KICogICAgIGNvbnNvbGUubG9nKGRhdGEubGFuZ3VhZ2UpOyAvLyBEZXRlY3RlZCBsYW5ndWFnZQogKiAgICAgY29uc29sZS5sb2coZGF0YS5zZWdtZW50cyk7IC8vIFRpbWVzdGFtcGVkIHNlZ21lbnRzCiAqICAgfQogKiB9KTsKICogCiAqIC8vIEFmdGVyIHVwbG9hZGluZyBhdWRpbyB0byBzdG9yYWdlCiAqIHRyYW5zY3JpYmVNdXRhdGlvbi5tdXRhdGUoewogKiAgIGF1ZGlvVXJsOiB1cGxvYWRlZEF1ZGlvVXJsLAogKiAgIGxhbmd1YWdlOiAnZW4nLCAvLyBvcHRpb25hbAogKiAgIHByb21wdDogJ1RyYW5zY3JpYmUgdGhlIG1lZXRpbmcnIC8vIG9wdGlvbmFsCiAqIH0pOwogKiBgYGAKICovCmltcG9ydCB7IEVOViB9IGZyb20gIi4vZW52IjsKCmV4cG9ydCB0eXBlIFRyYW5zY3JpYmVPcHRpb25zID0gewogIGF1ZGlvVXJsOiBzdHJpbmc7IC8vIFVSTCB0byB0aGUgYXVkaW8gZmlsZSAoZS5nLiwgUzMgVVJMKQogIGxhbmd1YWdlPzogc3RyaW5nOyAvLyBPcHRpb25hbDogc3BlY2lmeSBsYW5ndWFnZSBjb2RlIChlLmcuLCAiZW4iLCAiZXMiLCAiemgiKQogIHByb21wdD86IHN0cmluZzsgLy8gT3B0aW9uYWw6IGN1c3RvbSBwcm9tcHQgZm9yIHRoZSB0cmFuc2NyaXB0aW9uCn07CgovLyBOYXRpdmUgV2hpc3BlciBBUEkgc2VnbWVudCBmb3JtYXQKZXhwb3J0IHR5cGUgV2hpc3BlclNlZ21lbnQgPSB7CiAgaWQ6IG51bWJlcjsKICBzZWVrOiBudW1iZXI7CiAgc3RhcnQ6IG51bWJlcjsKICBlbmQ6IG51bWJlcjsKICB0ZXh0OiBzdHJpbmc7CiAgdG9rZW5zOiBudW1iZXJbXTsKICB0ZW1wZXJhdHVyZTogbnVtYmVyOwogIGF2Z19sb2dwcm9iOiBudW1iZXI7CiAgY29tcHJlc3Npb25fcmF0aW86IG51bWJlcjsKICBub19zcGVlY2hfcHJvYjogbnVtYmVyOwp9OwoKLy8gTmF0aXZlIFdoaXNwZXIgQVBJIHJlc3BvbnNlIGZvcm1hdApleHBvcnQgdHlwZSBXaGlzcGVyUmVzcG9uc2UgPSB7CiAgdGFzazogInRyYW5zY3JpYmUiOwogIGxhbmd1YWdlOiBzdHJpbmc7CiAgZHVyYXRpb246IG51bWJlcjsKICB0ZXh0OiBzdHJpbmc7CiAgc2VnbWVudHM6IFdoaXNwZXJTZWdtZW50W107Cn07CgpleHBvcnQgdHlwZSBUcmFuc2NyaXB0aW9uUmVzcG9uc2UgPSBXaGlzcGVyUmVzcG9uc2U7IC8vIFJldHVybiBuYXRpdmUgV2hpc3BlciBBUEkgcmVzcG9uc2UgZGlyZWN0bHkKCmV4cG9ydCB0eXBlIFRyYW5zY3JpcHRpb25FcnJvciA9IHsKICBlcnJvcjogc3RyaW5nOwogIGNvZGU6ICJGSUxFX1RPT19MQVJHRSIgfCAiSU5WQUxJRF9GT1JNQVQiIHwgIlRSQU5TQ1JJUFRJT05fRkFJTEVEIiB8ICJVUExPQURfRkFJTEVEIiB8ICJTRVJWSUNFX0VSUk9SIjsKICBkZXRhaWxzPzogc3RyaW5nOwp9OwoKLyoqCiAqIFRyYW5zY3JpYmUgYXVkaW8gdG8gdGV4dCB1c2luZyB0aGUgaW50ZXJuYWwgU3BlZWNoLXRvLVRleHQgc2VydmljZQogKiAKICogQHBhcmFtIG9wdGlvbnMgLSBBdWRpbyBkYXRhIGFuZCBtZXRhZGF0YQogKiBAcmV0dXJucyBUcmFuc2NyaXB0aW9uIHJlc3VsdCBvciBlcnJvcgogKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHRyYW5zY3JpYmVBdWRpbygKICBvcHRpb25zOiBUcmFuc2NyaWJlT3B0aW9ucwopOiBQcm9taXNlPFRyYW5zY3JpcHRpb25SZXNwb25zZSB8IFRyYW5zY3JpcHRpb25FcnJvcj4gewogIHRyeSB7CiAgICAvLyBTdGVwIDE6IFZhbGlkYXRlIGVudmlyb25tZW50IGNvbmZpZ3VyYXRpb24KICAgIGlmICghRU5WLmZvcmdlQXBpVXJsKSB7CiAgICAgIHJldHVybiB7CiAgICAgICAgZXJyb3I6ICJWb2ljZSB0cmFuc2NyaXB0aW9uIHNlcnZpY2UgaXMgbm90IGNvbmZpZ3VyZWQiLAogICAgICAgIGNvZGU6ICJTRVJWSUNFX0VSUk9SIiwKICAgICAgICBkZXRhaWxzOiAiQlVJTFRfSU5fRk9SR0VfQVBJX1VSTCBpcyBub3Qgc2V0IgogICAgICB9OwogICAgfQogICAgaWYgKCFFTlYuZm9yZ2VBcGlLZXkpIHsKICAgICAgcmV0dXJuIHsKICAgICAgICBlcnJvcjogIlZvaWNlIHRyYW5zY3JpcHRpb24gc2VydmljZSBhdXRoZW50aWNhdGlvbiBpcyBtaXNzaW5nIiwKICAgICAgICBjb2RlOiAiU0VSVklDRV9FUlJPUiIsCiAgICAgICAgZGV0YWlsczogIkJVSUxUX0lOX0ZPUkdFX0FQSV9LRVkgaXMgbm90IHNldCIKICAgICAgfTsKICAgIH0KCiAgICAvLyBTdGVwIDI6IERvd25sb2FkIGF1ZGlvIGZyb20gVVJMCiAgICBsZXQgYXVkaW9CdWZmZXI6IEJ1ZmZlcjsKICAgIGxldCBtaW1lVHlwZTogc3RyaW5nOwogICAgdHJ5IHsKICAgICAgY29uc3QgcmVzcG9uc2UgPSBhd2FpdCBmZXRjaChvcHRpb25zLmF1ZGlvVXJsKTsKICAgICAgaWYgKCFyZXNwb25zZS5vaykgewogICAgICAgIHJldHVybiB7CiAgICAgICAgICBlcnJvcjogIkZhaWxlZCB0byBkb3dubG9hZCBhdWRpbyBmaWxlIiwKICAgICAgICAgIGNvZGU6ICJJTlZBTElEX0ZPUk1BVCIsCiAgICAgICAgICBkZXRhaWxzOiBgSFRUUCAke3Jlc3BvbnNlLnN0YXR1c306ICR7cmVzcG9uc2Uuc3RhdHVzVGV4dH1gCiAgICAgICAgfTsKICAgICAgfQogICAgICAKICAgICAgYXVkaW9CdWZmZXIgPSBCdWZmZXIuZnJvbShhd2FpdCByZXNwb25zZS5hcnJheUJ1ZmZlcigpKTsKICAgICAgbWltZVR5cGUgPSByZXNwb25zZS5oZWFkZXJzLmdldCgnY29udGVudC10eXBlJykgfHwgJ2F1ZGlvL21wZWcnOwogICAgICAKICAgICAgLy8gQ2hlY2sgZmlsZSBzaXplICgxNk1CIGxpbWl0KQogICAgICBjb25zdCBzaXplTUIgPSBhdWRpb0J1ZmZlci5sZW5ndGggLyAoMTAyNCAqIDEwMjQpOwogICAgICBpZiAoc2l6ZU1CID4gMTYpIHsKICAgICAgICByZXR1cm4gewogICAgICAgICAgZXJyb3I6ICJBdWRpbyBmaWxlIGV4Y2VlZHMgbWF4aW11bSBzaXplIGxpbWl0IiwKICAgICAgICAgIGNvZGU6ICJGSUxFX1RPT19MQVJHRSIsCiAgICAgICAgICBkZXRhaWxzOiBgRmlsZSBzaXplIGlzICR7c2l6ZU1CLnRvRml4ZWQoMil9TUIsIG1heGltdW0gYWxsb3dlZCBpcyAxNk1CYAogICAgICAgIH07CiAgICAgIH0KICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIHJldHVybiB7CiAgICAgICAgZXJyb3I6ICJGYWlsZWQgdG8gZmV0Y2ggYXVkaW8gZmlsZSIsCiAgICAgICAgY29kZTogIlNFUlZJQ0VfRVJST1IiLAogICAgICAgIGRldGFpbHM6IGVycm9yIGluc3RhbmNlb2YgRXJyb3IgPyBlcnJvci5tZXNzYWdlIDogIlVua25vd24gZXJyb3IiCiAgICAgIH07CiAgICB9CgogICAgLy8gU3RlcCAzOiBDcmVhdGUgRm9ybURhdGEgZm9yIG11bHRpcGFydCB1cGxvYWQgdG8gV2hpc3BlciBBUEkKICAgIGNvbnN0IGZvcm1EYXRhID0gbmV3IEZvcm1EYXRhKCk7CiAgICAKICAgIC8vIENyZWF0ZSBhIEJsb2IgZnJvbSB0aGUgYnVmZmVyIGFuZCBhcHBlbmQgdG8gZm9ybQogICAgY29uc3QgZmlsZW5hbWUgPSBgYXVkaW8uJHtnZXRGaWxlRXh0ZW5zaW9uKG1pbWVUeXBlKX1gOwogICAgY29uc3QgYXVkaW9CbG9iID0gbmV3IEJsb2IoW25ldyBVaW50OEFycmF5KGF1ZGlvQnVmZmVyKV0sIHsgdHlwZTogbWltZVR5cGUgfSk7CiAgICBmb3JtRGF0YS5hcHBlbmQoImZpbGUiLCBhdWRpb0Jsb2IsIGZpbGVuYW1lKTsKICAgIAogICAgZm9ybURhdGEuYXBwZW5kKCJtb2RlbCIsICJ3aGlzcGVyLTEiKTsKICAgIGZvcm1EYXRhLmFwcGVuZCgicmVzcG9uc2VfZm9ybWF0IiwgInZlcmJvc2VfanNvbiIpOwogICAgCiAgICAvLyBBZGQgcHJvbXB0IC0gdXNlIGN1c3RvbSBwcm9tcHQgaWYgcHJvdmlkZWQsIG90aGVyd2lzZSBnZW5lcmF0ZSBiYXNlZCBvbiBsYW5ndWFnZQogICAgY29uc3QgcHJvbXB0ID0gb3B0aW9ucy5wcm9tcHQgfHwgKAogICAgICBvcHRpb25zLmxhbmd1YWdlIAogICAgICAgID8gYFRyYW5zY3JpYmUgdGhlIHVzZXIncyB2b2ljZSB0byB0ZXh0LCB0aGUgdXNlcidzIHdvcmtpbmcgbGFuZ3VhZ2UgaXMgJHtnZXRMYW5ndWFnZU5hbWUob3B0aW9ucy5sYW5ndWFnZSl9YAogICAgICAgIDogIlRyYW5zY3JpYmUgdGhlIHVzZXIncyB2b2ljZSB0byB0ZXh0IgogICAgKTsKICAgIGZvcm1EYXRhLmFwcGVuZCgicHJvbXB0IiwgcHJvbXB0KTsKCiAgICAvLyBTdGVwIDQ6IENhbGwgdGhlIHRyYW5zY3JpcHRpb24gc2VydmljZQogICAgY29uc3QgYmFzZVVybCA9IEVOVi5mb3JnZUFwaVVybC5lbmRzV2l0aCgiLyIpCiAgICAgID8gRU5WLmZvcmdlQXBpVXJsCiAgICAgIDogYCR7RU5WLmZvcmdlQXBpVXJsfS9gOwogICAgCiAgICBjb25zdCBmdWxsVXJsID0gbmV3IFVSTCgKICAgICAgInYxL2F1ZGlvL3RyYW5zY3JpcHRpb25zIiwKICAgICAgYmFzZVVybAogICAgKS50b1N0cmluZygpOwoKICAgIGNvbnN0IHJlc3BvbnNlID0gYXdhaXQgZmV0Y2goZnVsbFVybCwgewogICAgICBtZXRob2Q6ICJQT1NUIiwKICAgICAgaGVhZGVyczogewogICAgICAgIGF1dGhvcml6YXRpb246IGBCZWFyZXIgJHtFTlYuZm9yZ2VBcGlLZXl9YCwKICAgICAgICAiQWNjZXB0LUVuY29kaW5nIjogImlkZW50aXR5IiwKICAgICAgfSwKICAgICAgYm9keTogZm9ybURhdGEsCiAgICB9KTsKCiAgICBpZiAoIXJlc3BvbnNlLm9rKSB7CiAgICAgIGNvbnN0IGVycm9yVGV4dCA9IGF3YWl0IHJlc3BvbnNlLnRleHQoKS5jYXRjaCgoKSA9PiAiIik7CiAgICAgIHJldHVybiB7CiAgICAgICAgZXJyb3I6ICJUcmFuc2NyaXB0aW9uIHNlcnZpY2UgcmVxdWVzdCBmYWlsZWQiLAogICAgICAgIGNvZGU6ICJUUkFOU0NSSVBUSU9OX0ZBSUxFRCIsCiAgICAgICAgZGV0YWlsczogYCR7cmVzcG9uc2Uuc3RhdHVzfSAke3Jlc3BvbnNlLnN0YXR1c1RleHR9JHtlcnJvclRleHQgPyBgOiAke2Vycm9yVGV4dH1gIDogIiJ9YAogICAgICB9OwogICAgfQoKICAgIC8vIFN0ZXAgNTogUGFyc2UgYW5kIHJldHVybiB0aGUgdHJhbnNjcmlwdGlvbiByZXN1bHQKICAgIGNvbnN0IHdoaXNwZXJSZXNwb25zZSA9IGF3YWl0IHJlc3BvbnNlLmpzb24oKSBhcyBXaGlzcGVyUmVzcG9uc2U7CiAgICAKICAgIC8vIFZhbGlkYXRlIHJlc3BvbnNlIHN0cnVjdHVyZQogICAgaWYgKCF3aGlzcGVyUmVzcG9uc2UudGV4dCB8fCB0eXBlb2Ygd2hpc3BlclJlc3BvbnNlLnRleHQgIT09ICdzdHJpbmcnKSB7CiAgICAgIHJldHVybiB7CiAgICAgICAgZXJyb3I6ICJJbnZhbGlkIHRyYW5zY3JpcHRpb24gcmVzcG9uc2UiLAogICAgICAgIGNvZGU6ICJTRVJWSUNFX0VSUk9SIiwKICAgICAgICBkZXRhaWxzOiAiVHJhbnNjcmlwdGlvbiBzZXJ2aWNlIHJldHVybmVkIGFuIGludmFsaWQgcmVzcG9uc2UgZm9ybWF0IgogICAgICB9OwogICAgfQoKICAgIHJldHVybiB3aGlzcGVyUmVzcG9uc2U7IC8vIFJldHVybiBuYXRpdmUgV2hpc3BlciBBUEkgcmVzcG9uc2UgZGlyZWN0bHkKCiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIC8vIEhhbmRsZSB1bmV4cGVjdGVkIGVycm9ycwogICAgcmV0dXJuIHsKICAgICAgZXJyb3I6ICJWb2ljZSB0cmFuc2NyaXB0aW9uIGZhaWxlZCIsCiAgICAgIGNvZGU6ICJTRVJWSUNFX0VSUk9SIiwKICAgICAgZGV0YWlsczogZXJyb3IgaW5zdGFuY2VvZiBFcnJvciA/IGVycm9yLm1lc3NhZ2UgOiAiQW4gdW5leHBlY3RlZCBlcnJvciBvY2N1cnJlZCIKICAgIH07CiAgfQp9CgovKioKICogSGVscGVyIGZ1bmN0aW9uIHRvIGdldCBmaWxlIGV4dGVuc2lvbiBmcm9tIE1JTUUgdHlwZQogKi8KZnVuY3Rpb24gZ2V0RmlsZUV4dGVuc2lvbihtaW1lVHlwZTogc3RyaW5nKTogc3RyaW5nIHsKICBjb25zdCBtaW1lVG9FeHQ6IFJlY29yZDxzdHJpbmcsIHN0cmluZz4gPSB7CiAgICAnYXVkaW8vd2VibSc6ICd3ZWJtJywKICAgICdhdWRpby9tcDMnOiAnbXAzJywKICAgICdhdWRpby9tcGVnJzogJ21wMycsCiAgICAnYXVkaW8vd2F2JzogJ3dhdicsCiAgICAnYXVkaW8vd2F2ZSc6ICd3YXYnLAogICAgJ2F1ZGlvL29nZyc6ICdvZ2cnLAogICAgJ2F1ZGlvL200YSc6ICdtNGEnLAogICAgJ2F1ZGlvL21wNCc6ICdtNGEnLAogIH07CiAgCiAgcmV0dXJuIG1pbWVUb0V4dFttaW1lVHlwZV0gfHwgJ2F1ZGlvJzsKfQoKLyoqCiAqIEhlbHBlciBmdW5jdGlvbiB0byBnZXQgZnVsbCBsYW5ndWFnZSBuYW1lIGZyb20gSVNPIGNvZGUKICovCmZ1bmN0aW9uIGdldExhbmd1YWdlTmFtZShsYW5nQ29kZTogc3RyaW5nKTogc3RyaW5nIHsKICBjb25zdCBsYW5nTWFwOiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+ID0gewogICAgJ2VuJzogJ0VuZ2xpc2gnLAogICAgJ2VzJzogJ1NwYW5pc2gnLAogICAgJ2ZyJzogJ0ZyZW5jaCcsCiAgICAnZGUnOiAnR2VybWFuJywKICAgICdpdCc6ICdJdGFsaWFuJywKICAgICdwdCc6ICdQb3J0dWd1ZXNlJywKICAgICdydSc6ICdSdXNzaWFuJywKICAgICdqYSc6ICdKYXBhbmVzZScsCiAgICAna28nOiAnS29yZWFuJywKICAgICd6aCc6ICdDaGluZXNlJywKICAgICdhcic6ICdBcmFiaWMnLAogICAgJ2hpJzogJ0hpbmRpJywKICAgICdubCc6ICdEdXRjaCcsCiAgICAncGwnOiAnUG9saXNoJywKICAgICd0cic6ICdUdXJraXNoJywKICAgICdzdic6ICdTd2VkaXNoJywKICAgICdkYSc6ICdEYW5pc2gnLAogICAgJ25vJzogJ05vcndlZ2lhbicsCiAgICAnZmknOiAnRmlubmlzaCcsCiAgfTsKICAKICByZXR1cm4gbGFuZ01hcFtsYW5nQ29kZV0gfHwgbGFuZ0NvZGU7Cn0KCi8qKgogKiBFeGFtcGxlIHRSUEMgcHJvY2VkdXJlIGltcGxlbWVudGF0aW9uOgogKiAKICogYGBgdHMKICogLy8gSW4gc2VydmVyL3JvdXRlcnMudHMKICogaW1wb3J0IHsgdHJhbnNjcmliZUF1ZGlvIH0gZnJvbSAiLi9fY29yZS92b2ljZVRyYW5zY3JpcHRpb24iOwogKiAKICogZXhwb3J0IGNvbnN0IHZvaWNlUm91dGVyID0gcm91dGVyKHsKICogICB0cmFuc2NyaWJlOiBwcm90ZWN0ZWRQcm9jZWR1cmUKICogICAgIC5pbnB1dCh6Lm9iamVjdCh7CiAqICAgICAgIGF1ZGlvVXJsOiB6LnN0cmluZygpLAogKiAgICAgICBsYW5ndWFnZTogei5zdHJpbmcoKS5vcHRpb25hbCgpLAogKiAgICAgICBwcm9tcHQ6IHouc3RyaW5nKCkub3B0aW9uYWwoKSwKICogICAgIH0pKQogKiAgICAgLm11dGF0aW9uKGFzeW5jICh7IGlucHV0LCBjdHggfSkgPT4gewogKiAgICAgICBjb25zdCByZXN1bHQgPSBhd2FpdCB0cmFuc2NyaWJlQXVkaW8oaW5wdXQpOwogKiAgICAgICAKICogICAgICAgLy8gQ2hlY2sgaWYgaXQncyBhbiBlcnJvcgogKiAgICAgICBpZiAoJ2Vycm9yJyBpbiByZXN1bHQpIHsKICogICAgICAgICB0aHJvdyBuZXcgVFJQQ0Vycm9yKHsKICogICAgICAgICAgIGNvZGU6ICdCQURfUkVRVUVTVCcsCiAqICAgICAgICAgICBtZXNzYWdlOiByZXN1bHQuZXJyb3IsCiAqICAgICAgICAgICBjYXVzZTogcmVzdWx0LAogKiAgICAgICAgIH0pOwogKiAgICAgICB9CiAqICAgICAgIAogKiAgICAgICAvLyBPcHRpb25hbGx5IHNhdmUgdHJhbnNjcmlwdGlvbiB0byBkYXRhYmFzZQogKiAgICAgICBhd2FpdCBkYi5pbnNlcnQodHJhbnNjcmlwdGlvbnMpLnZhbHVlcyh7CiAqICAgICAgICAgdXNlcklkOiBjdHgudXNlci5pZCwKICogICAgICAgICB0ZXh0OiByZXN1bHQudGV4dCwKICogICAgICAgICBkdXJhdGlvbjogcmVzdWx0LmR1cmF0aW9uLAogKiAgICAgICAgIGxhbmd1YWdlOiByZXN1bHQubGFuZ3VhZ2UsCiAqICAgICAgICAgYXVkaW9Vcmw6IGlucHV0LmF1ZGlvVXJsLAogKiAgICAgICAgIGNyZWF0ZWRBdDogbmV3IERhdGUoKSwKICogICAgICAgfSk7CiAqICAgICAgIAogKiAgICAgICByZXR1cm4gcmVzdWx0OwogKiAgICAgfSksCiAqIH0pOwogKiBgYGAKICovCg==
+/**
+ * Voice transcription helper using internal Speech-to-Text service
+ *
+ * Frontend implementation guide:
+ * 1. Capture audio using MediaRecorder API
+ * 2. Upload audio to storage (e.g., S3) to get URL
+ * 3. Call transcription with the URL
+ * 
+ * Example usage:
+ * ```tsx
+ * // Frontend component
+ * const transcribeMutation = trpc.voice.transcribe.useMutation({
+ *   onSuccess: (data) => {
+ *     console.log(data.text); // Full transcription
+ *     console.log(data.language); // Detected language
+ *     console.log(data.segments); // Timestamped segments
+ *   }
+ * });
+ * 
+ * // After uploading audio to storage
+ * transcribeMutation.mutate({
+ *   audioUrl: uploadedAudioUrl,
+ *   language: 'en', // optional
+ *   prompt: 'Transcribe the meeting' // optional
+ * });
+ * ```
+ */
+import { ENV } from "./env";
+
+export type TranscribeOptions = {
+  audioUrl: string; // URL to the audio file (e.g., S3 URL)
+  language?: string; // Optional: specify language code (e.g., "en", "es", "zh")
+  prompt?: string; // Optional: custom prompt for the transcription
+};
+
+// Native Whisper API segment format
+export type WhisperSegment = {
+  id: number;
+  seek: number;
+  start: number;
+  end: number;
+  text: string;
+  tokens: number[];
+  temperature: number;
+  avg_logprob: number;
+  compression_ratio: number;
+  no_speech_prob: number;
+};
+
+// Native Whisper API response format
+export type WhisperResponse = {
+  task: "transcribe";
+  language: string;
+  duration: number;
+  text: string;
+  segments: WhisperSegment[];
+};
+
+export type TranscriptionResponse = WhisperResponse; // Return native Whisper API response directly
+
+export type TranscriptionError = {
+  error: string;
+  code: "FILE_TOO_LARGE" | "INVALID_FORMAT" | "TRANSCRIPTION_FAILED" | "UPLOAD_FAILED" | "SERVICE_ERROR";
+  details?: string;
+};
+
+/**
+ * Transcribe audio to text using the internal Speech-to-Text service
+ * 
+ * @param options - Audio data and metadata
+ * @returns Transcription result or error
+ */
+export async function transcribeAudio(
+  options: TranscribeOptions
+): Promise<TranscriptionResponse | TranscriptionError> {
+  try {
+    // Step 1: Validate environment configuration
+    if (!ENV.forgeApiUrl) {
+      return {
+        error: "Voice transcription service is not configured",
+        code: "SERVICE_ERROR",
+        details: "BUILT_IN_FORGE_API_URL is not set"
+      };
+    }
+    if (!ENV.forgeApiKey) {
+      return {
+        error: "Voice transcription service authentication is missing",
+        code: "SERVICE_ERROR",
+        details: "BUILT_IN_FORGE_API_KEY is not set"
+      };
+    }
+
+    // Step 2: Download audio from URL
+    let audioBuffer: Buffer;
+    let mimeType: string;
+    try {
+      const response = await fetch(options.audioUrl);
+      if (!response.ok) {
+        return {
+          error: "Failed to download audio file",
+          code: "INVALID_FORMAT",
+          details: `HTTP ${response.status}: ${response.statusText}`
+        };
+      }
+      
+      audioBuffer = Buffer.from(await response.arrayBuffer());
+      mimeType = response.headers.get('content-type') || 'audio/mpeg';
+      
+      // Check file size (16MB limit)
+      const sizeMB = audioBuffer.length / (1024 * 1024);
+      if (sizeMB > 16) {
+        return {
+          error: "Audio file exceeds maximum size limit",
+          code: "FILE_TOO_LARGE",
+          details: `File size is ${sizeMB.toFixed(2)}MB, maximum allowed is 16MB`
+        };
+      }
+    } catch (error) {
+      return {
+        error: "Failed to fetch audio file",
+        code: "SERVICE_ERROR",
+        details: error instanceof Error ? error.message : "Unknown error"
+      };
+    }
+
+    // Step 3: Create FormData for multipart upload to Whisper API
+    const formData = new FormData();
+    
+    // Create a Blob from the buffer and append to form
+    const filename = `audio.${getFileExtension(mimeType)}`;
+    const audioBlob = new Blob([new Uint8Array(audioBuffer)], { type: mimeType });
+    formData.append("file", audioBlob, filename);
+    
+    formData.append("model", "whisper-1");
+    formData.append("response_format", "verbose_json");
+    
+    // Add prompt - use custom prompt if provided, otherwise generate based on language
+    const prompt = options.prompt || (
+      options.language 
+        ? `Transcribe the user's voice to text, the user's working language is ${getLanguageName(options.language)}`
+        : "Transcribe the user's voice to text"
+    );
+    formData.append("prompt", prompt);
+
+    // Step 4: Call the transcription service
+    const baseUrl = ENV.forgeApiUrl.endsWith("/")
+      ? ENV.forgeApiUrl
+      : `${ENV.forgeApiUrl}/`;
+    
+    const fullUrl = new URL(
+      "v1/audio/transcriptions",
+      baseUrl
+    ).toString();
+
+    const response = await fetch(fullUrl, {
+      method: "POST",
+      headers: {
+        authorization: `Bearer ${ENV.forgeApiKey}`,
+        "Accept-Encoding": "identity",
+      },
+      body: formData,
+    });
+
+    if (!response.ok) {
+      const errorText = await response.text().catch(() => "");
+      return {
+        error: "Transcription service request failed",
+        code: "TRANSCRIPTION_FAILED",
+        details: `${response.status} ${response.statusText}${errorText ? `: ${errorText}` : ""}`
+      };
+    }
+
+    // Step 5: Parse and return the transcription result
+    const whisperResponse = await response.json() as WhisperResponse;
+    
+    // Validate response structure
+    if (!whisperResponse.text || typeof whisperResponse.text !== 'string') {
+      return {
+        error: "Invalid transcription response",
+        code: "SERVICE_ERROR",
+        details: "Transcription service returned an invalid response format"
+      };
+    }
+
+    return whisperResponse; // Return native Whisper API response directly
+
+  } catch (error) {
+    // Handle unexpected errors
+    return {
+      error: "Voice transcription failed",
+      code: "SERVICE_ERROR",
+      details: error instanceof Error ? error.message : "An unexpected error occurred"
+    };
+  }
+}
+
+/**
+ * Helper function to get file extension from MIME type
+ */
+function getFileExtension(mimeType: string): string {
+  const mimeToExt: Record<string, string> = {
+    'audio/webm': 'webm',
+    'audio/mp3': 'mp3',
+    'audio/mpeg': 'mp3',
+    'audio/wav': 'wav',
+    'audio/wave': 'wav',
+    'audio/ogg': 'ogg',
+    'audio/m4a': 'm4a',
+    'audio/mp4': 'm4a',
+  };
+  
+  return mimeToExt[mimeType] || 'audio';
+}
+
+/**
+ * Helper function to get full language name from ISO code
+ */
+function getLanguageName(langCode: string): string {
+  const langMap: Record<string, string> = {
+    'en': 'English',
+    'es': 'Spanish',
+    'fr': 'French',
+    'de': 'German',
+    'it': 'Italian',
+    'pt': 'Portuguese',
+    'ru': 'Russian',
+    'ja': 'Japanese',
+    'ko': 'Korean',
+    'zh': 'Chinese',
+    'ar': 'Arabic',
+    'hi': 'Hindi',
+    'nl': 'Dutch',
+    'pl': 'Polish',
+    'tr': 'Turkish',
+    'sv': 'Swedish',
+    'da': 'Danish',
+    'no': 'Norwegian',
+    'fi': 'Finnish',
+  };
+  
+  return langMap[langCode] || langCode;
+}
+
+/**
+ * Example tRPC procedure implementation:
+ * 
+ * ```ts
+ * // In server/routers.ts
+ * import { transcribeAudio } from "./_core/voiceTranscription";
+ * 
+ * export const voiceRouter = router({
+ *   transcribe: protectedProcedure
+ *     .input(z.object({
+ *       audioUrl: z.string(),
+ *       language: z.string().optional(),
+ *       prompt: z.string().optional(),
+ *     }))
+ *     .mutation(async ({ input, ctx }) => {
+ *       const result = await transcribeAudio(input);
+ *       
+ *       // Check if it's an error
+ *       if ('error' in result) {
+ *         throw new TRPCError({
+ *           code: 'BAD_REQUEST',
+ *           message: result.error,
+ *           cause: result,
+ *         });
+ *       }
+ *       
+ *       // Optionally save transcription to database
+ *       await db.insert(transcriptions).values({
+ *         userId: ctx.user.id,
+ *         text: result.text,
+ *         duration: result.duration,
+ *         language: result.language,
+ *         audioUrl: input.audioUrl,
+ *         createdAt: new Date(),
+ *       });
+ *       
+ *       return result;
+ *     }),
+ * });
+ * ```
+ */

@@ -1,1 +1,22 @@
-ZXhwb3J0IHR5cGUgTWVtYmVyc2hpcEFjY2Vzc1NuYXBzaG90ID0gewogIHN0YXR1czogImFjdGl2ZSIgfCAiaW5hY3RpdmUiIHwgImV4cGlyZWQiIHwgImNhbmNlbGVkIjsKICBwbGFuOiAiYW5udWFsIiB8ICJsaWZldGltZSI7CiAgZXhwaXJlc0F0OiBEYXRlIHwgbnVsbDsKfTsKCmV4cG9ydCBmdW5jdGlvbiBoYXNNZW1iZXJBY2Nlc3MobWVtYmVyc2hpcDogTWVtYmVyc2hpcEFjY2Vzc1NuYXBzaG90IHwgdW5kZWZpbmVkLCBub3cgPSBuZXcgRGF0ZSgpKSB7CiAgaWYgKCFtZW1iZXJzaGlwIHx8IG1lbWJlcnNoaXAuc3RhdHVzICE9PSAiYWN0aXZlIikgcmV0dXJuIGZhbHNlOwogIHJldHVybiBtZW1iZXJzaGlwLnBsYW4gPT09ICJsaWZldGltZSIgfHwgIW1lbWJlcnNoaXAuZXhwaXJlc0F0IHx8IG1lbWJlcnNoaXAuZXhwaXJlc0F0ID4gbm93Owp9CgpleHBvcnQgZnVuY3Rpb24gY2FsY3VsYXRlTmV4dFN0cmVhayhwcmV2aW91c0RhdGU6IHN0cmluZyB8IHVuZGVmaW5lZCwgcHJldmlvdXNTdHJlYWs6IG51bWJlciB8IHVuZGVmaW5lZCwgdG9kYXk6IHN0cmluZykgewogIGlmICghcHJldmlvdXNEYXRlIHx8ICFwcmV2aW91c1N0cmVhaykgcmV0dXJuIDE7CiAgY29uc3QgcHJldmlvdXMgPSBuZXcgRGF0ZShgJHtwcmV2aW91c0RhdGV9VDAwOjAwOjAwLjAwMFpgKS5nZXRUaW1lKCk7CiAgY29uc3QgY3VycmVudCA9IG5ldyBEYXRlKGAke3RvZGF5fVQwMDowMDowMC4wMDBaYCkuZ2V0VGltZSgpOwogIHJldHVybiBjdXJyZW50IC0gcHJldmlvdXMgPT09IDg2XzQwMF8wMDAgPyBwcmV2aW91c1N0cmVhayArIDEgOiAxOwp9CgpleHBvcnQgZnVuY3Rpb24gY2FuQWNjZXB0RXZlbnRSZWdpc3RyYXRpb24oaW5wdXQ6IHsgY2FwYWNpdHk6IG51bWJlcjsgcmVnaXN0ZXJlZENvdW50OiBudW1iZXI7IGFscmVhZHlSZWdpc3RlcmVkOiBib29sZWFuIH0pIHsKICBpZiAoaW5wdXQuYWxyZWFkeVJlZ2lzdGVyZWQpIHJldHVybiBmYWxzZTsKICByZXR1cm4gaW5wdXQuY2FwYWNpdHkgPT09IDAgfHwgaW5wdXQucmVnaXN0ZXJlZENvdW50IDwgaW5wdXQuY2FwYWNpdHk7Cn0K
+export type MembershipAccessSnapshot = {
+  status: "active" | "inactive" | "expired" | "canceled";
+  plan: "annual" | "lifetime";
+  expiresAt: Date | null;
+};
+
+export function hasMemberAccess(membership: MembershipAccessSnapshot | undefined, now = new Date()) {
+  if (!membership || membership.status !== "active") return false;
+  return membership.plan === "lifetime" || !membership.expiresAt || membership.expiresAt > now;
+}
+
+export function calculateNextStreak(previousDate: string | undefined, previousStreak: number | undefined, today: string) {
+  if (!previousDate || !previousStreak) return 1;
+  const previous = new Date(`${previousDate}T00:00:00.000Z`).getTime();
+  const current = new Date(`${today}T00:00:00.000Z`).getTime();
+  return current - previous === 86_400_000 ? previousStreak + 1 : 1;
+}
+
+export function canAcceptEventRegistration(input: { capacity: number; registeredCount: number; alreadyRegistered: boolean }) {
+  if (input.alreadyRegistered) return false;
+  return input.capacity === 0 || input.registeredCount < input.capacity;
+}

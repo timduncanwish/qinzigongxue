@@ -1,1 +1,19 @@
-aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAidml0ZXN0L2NvbmZpZyI7CmltcG9ydCBwYXRoIGZyb20gInBhdGgiOwoKY29uc3QgdGVtcGxhdGVSb290ID0gcGF0aC5yZXNvbHZlKGltcG9ydC5tZXRhLmRpcm5hbWUpOwoKZXhwb3J0IGRlZmF1bHQgZGVmaW5lQ29uZmlnKHsKICByb290OiB0ZW1wbGF0ZVJvb3QsCiAgcmVzb2x2ZTogewogICAgYWxpYXM6IHsKICAgICAgIkAiOiBwYXRoLnJlc29sdmUodGVtcGxhdGVSb290LCAiY2xpZW50IiwgInNyYyIpLAogICAgICAiQHNoYXJlZCI6IHBhdGgucmVzb2x2ZSh0ZW1wbGF0ZVJvb3QsICJzaGFyZWQiKSwKICAgICAgIkBhc3NldHMiOiBwYXRoLnJlc29sdmUodGVtcGxhdGVSb290LCAiYXR0YWNoZWRfYXNzZXRzIiksCiAgICB9LAogIH0sCiAgdGVzdDogewogICAgZW52aXJvbm1lbnQ6ICJub2RlIiwKICAgIGluY2x1ZGU6IFsic2VydmVyLyoqLyoudGVzdC50cyIsICJzZXJ2ZXIvKiovKi5zcGVjLnRzIl0sCiAgfSwKfSk7Cg==
+import { defineConfig } from "vitest/config";
+import path from "path";
+
+const templateRoot = path.resolve(import.meta.dirname);
+
+export default defineConfig({
+  root: templateRoot,
+  resolve: {
+    alias: {
+      "@": path.resolve(templateRoot, "client", "src"),
+      "@shared": path.resolve(templateRoot, "shared"),
+      "@assets": path.resolve(templateRoot, "attached_assets"),
+    },
+  },
+  test: {
+    environment: "node",
+    include: ["server/**/*.test.ts", "server/**/*.spec.ts"],
+  },
+});

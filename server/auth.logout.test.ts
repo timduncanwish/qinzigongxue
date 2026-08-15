@@ -1,1 +1,62 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICJ2aXRlc3QiOwppbXBvcnQgeyBhcHBSb3V0ZXIgfSBmcm9tICIuL3JvdXRlcnMiOwppbXBvcnQgeyBDT09LSUVfTkFNRSB9IGZyb20gIi4uL3NoYXJlZC9jb25zdCI7CmltcG9ydCB0eXBlIHsgVHJwY0NvbnRleHQgfSBmcm9tICIuL19jb3JlL2NvbnRleHQiOwoKdHlwZSBDb29raWVDYWxsID0gewogIG5hbWU6IHN0cmluZzsKICBvcHRpb25zOiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPjsKfTsKCnR5cGUgQXV0aGVudGljYXRlZFVzZXIgPSBOb25OdWxsYWJsZTxUcnBjQ29udGV4dFsidXNlciJdPjsKCmZ1bmN0aW9uIGNyZWF0ZUF1dGhDb250ZXh0KCk6IHsgY3R4OiBUcnBjQ29udGV4dDsgY2xlYXJlZENvb2tpZXM6IENvb2tpZUNhbGxbXSB9IHsKICBjb25zdCBjbGVhcmVkQ29va2llczogQ29va2llQ2FsbFtdID0gW107CgogIGNvbnN0IHVzZXI6IEF1dGhlbnRpY2F0ZWRVc2VyID0gewogICAgaWQ6IDEsCiAgICBvcGVuSWQ6ICJzYW1wbGUtdXNlciIsCiAgICBlbWFpbDogInNhbXBsZUBleGFtcGxlLmNvbSIsCiAgICBuYW1lOiAiU2FtcGxlIFVzZXIiLAogICAgbG9naW5NZXRob2Q6ICJtYW51cyIsCiAgICByb2xlOiAidXNlciIsCiAgICBjcmVhdGVkQXQ6IG5ldyBEYXRlKCksCiAgICB1cGRhdGVkQXQ6IG5ldyBEYXRlKCksCiAgICBsYXN0U2lnbmVkSW46IG5ldyBEYXRlKCksCiAgfTsKCiAgY29uc3QgY3R4OiBUcnBjQ29udGV4dCA9IHsKICAgIHVzZXIsCiAgICByZXE6IHsKICAgICAgcHJvdG9jb2w6ICJodHRwcyIsCiAgICAgIGhlYWRlcnM6IHt9LAogICAgfSBhcyBUcnBjQ29udGV4dFsicmVxIl0sCiAgICByZXM6IHsKICAgICAgY2xlYXJDb29raWU6IChuYW1lOiBzdHJpbmcsIG9wdGlvbnM6IFJlY29yZDxzdHJpbmcsIHVua25vd24+KSA9PiB7CiAgICAgICAgY2xlYXJlZENvb2tpZXMucHVzaCh7IG5hbWUsIG9wdGlvbnMgfSk7CiAgICAgIH0sCiAgICB9IGFzIFRycGNDb250ZXh0WyJyZXMiXSwKICB9OwoKICByZXR1cm4geyBjdHgsIGNsZWFyZWRDb29raWVzIH07Cn0KCmRlc2NyaWJlKCJhdXRoLmxvZ291dCIsICgpID0+IHsKICBpdCgiY2xlYXJzIHRoZSBzZXNzaW9uIGNvb2tpZSBhbmQgcmVwb3J0cyBzdWNjZXNzIiwgYXN5bmMgKCkgPT4gewogICAgY29uc3QgeyBjdHgsIGNsZWFyZWRDb29raWVzIH0gPSBjcmVhdGVBdXRoQ29udGV4dCgpOwogICAgY29uc3QgY2FsbGVyID0gYXBwUm91dGVyLmNyZWF0ZUNhbGxlcihjdHgpOwoKICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IGNhbGxlci5hdXRoLmxvZ291dCgpOwoKICAgIGV4cGVjdChyZXN1bHQpLnRvRXF1YWwoeyBzdWNjZXNzOiB0cnVlIH0pOwogICAgZXhwZWN0KGNsZWFyZWRDb29raWVzKS50b0hhdmVMZW5ndGgoMSk7CiAgICBleHBlY3QoY2xlYXJlZENvb2tpZXNbMF0/Lm5hbWUpLnRvQmUoQ09PS0lFX05BTUUpOwogICAgZXhwZWN0KGNsZWFyZWRDb29raWVzWzBdPy5vcHRpb25zKS50b01hdGNoT2JqZWN0KHsKICAgICAgbWF4QWdlOiAtMSwKICAgICAgc2VjdXJlOiB0cnVlLAogICAgICBzYW1lU2l0ZTogIm5vbmUiLAogICAgICBodHRwT25seTogdHJ1ZSwKICAgICAgcGF0aDogIi8iLAogICAgfSk7CiAgfSk7Cn0pOwo=
+import { describe, expect, it } from "vitest";
+import { appRouter } from "./routers";
+import { COOKIE_NAME } from "../shared/const";
+import type { TrpcContext } from "./_core/context";
+
+type CookieCall = {
+  name: string;
+  options: Record<string, unknown>;
+};
+
+type AuthenticatedUser = NonNullable<TrpcContext["user"]>;
+
+function createAuthContext(): { ctx: TrpcContext; clearedCookies: CookieCall[] } {
+  const clearedCookies: CookieCall[] = [];
+
+  const user: AuthenticatedUser = {
+    id: 1,
+    openId: "sample-user",
+    email: "sample@example.com",
+    name: "Sample User",
+    loginMethod: "manus",
+    role: "user",
+    createdAt: new Date(),
+    updatedAt: new Date(),
+    lastSignedIn: new Date(),
+  };
+
+  const ctx: TrpcContext = {
+    user,
+    req: {
+      protocol: "https",
+      headers: {},
+    } as TrpcContext["req"],
+    res: {
+      clearCookie: (name: string, options: Record<string, unknown>) => {
+        clearedCookies.push({ name, options });
+      },
+    } as TrpcContext["res"],
+  };
+
+  return { ctx, clearedCookies };
+}
+
+describe("auth.logout", () => {
+  it("clears the session cookie and reports success", async () => {
+    const { ctx, clearedCookies } = createAuthContext();
+    const caller = appRouter.createCaller(ctx);
+
+    const result = await caller.auth.logout();
+
+    expect(result).toEqual({ success: true });
+    expect(clearedCookies).toHaveLength(1);
+    expect(clearedCookies[0]?.name).toBe(COOKIE_NAME);
+    expect(clearedCookies[0]?.options).toMatchObject({
+      maxAge: -1,
+      secure: true,
+      sameSite: "none",
+      httpOnly: true,
+      path: "/",
+    });
+  });
+});

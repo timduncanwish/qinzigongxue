@@ -1,1 +1,46 @@
-aW1wb3J0IHsgU2tlbGV0b24gfSBmcm9tICcuL3VpL3NrZWxldG9uJzsKCmV4cG9ydCBmdW5jdGlvbiBEYXNoYm9hcmRMYXlvdXRTa2VsZXRvbigpIHsKICByZXR1cm4gKAogICAgPGRpdiBjbGFzc05hbWU9ImZsZXggbWluLWgtc2NyZWVuIGJnLWJhY2tncm91bmQiPgogICAgICB7LyogU2lkZWJhciBza2VsZXRvbiAqL30KICAgICAgPGRpdiBjbGFzc05hbWU9InctWzI4MHB4XSBib3JkZXItciBib3JkZXItYm9yZGVyIGJnLWJhY2tncm91bmQgcC00IHNwYWNlLXktNiI+CiAgICAgICAgey8qIExvZ28gYXJlYSAqL30KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTMgcHgtMiI+CiAgICAgICAgICA8U2tlbGV0b24gY2xhc3NOYW1lPSJoLTggdy04IHJvdW5kZWQtbWQiIC8+CiAgICAgICAgICA8U2tlbGV0b24gY2xhc3NOYW1lPSJoLTQgdy0yNCIgLz4KICAgICAgICA8L2Rpdj4KCiAgICAgICAgey8qIE1lbnUgaXRlbXMgKi99CiAgICAgICAgPGRpdiBjbGFzc05hbWU9InNwYWNlLXktMiBweC0yIj4KICAgICAgICAgIDxTa2VsZXRvbiBjbGFzc05hbWU9ImgtMTAgdy1mdWxsIHJvdW5kZWQtbGciIC8+CiAgICAgICAgICA8U2tlbGV0b24gY2xhc3NOYW1lPSJoLTEwIHctZnVsbCByb3VuZGVkLWxnIiAvPgogICAgICAgICAgPFNrZWxldG9uIGNsYXNzTmFtZT0iaC0xMCB3LWZ1bGwgcm91bmRlZC1sZyIgLz4KICAgICAgICA8L2Rpdj4KCiAgICAgICAgey8qIFVzZXIgcHJvZmlsZSBhcmVhIGF0IGJvdHRvbSAqL30KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iYWJzb2x1dGUgYm90dG9tLTQgbGVmdC00IHJpZ2h0LTQiPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGdhcC0zIHB4LTEiPgogICAgICAgICAgICA8U2tlbGV0b24gY2xhc3NOYW1lPSJoLTkgdy05IHJvdW5kZWQtZnVsbCIgLz4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXgtMSBzcGFjZS15LTIiPgogICAgICAgICAgICAgIDxTa2VsZXRvbiBjbGFzc05hbWU9ImgtMyB3LTIwIiAvPgogICAgICAgICAgICAgIDxTa2VsZXRvbiBjbGFzc05hbWU9ImgtMiB3LTMyIiAvPgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KCiAgICAgIHsvKiBNYWluIGNvbnRlbnQgc2tlbGV0b24gKi99CiAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4LTEgcC00IHNwYWNlLXktNCI+CiAgICAgICAgey8qIENvbnRlbnQgYmxvY2tzICovfQogICAgICAgIDxTa2VsZXRvbiBjbGFzc05hbWU9ImgtMTIgdy00OCByb3VuZGVkLWxnIiAvPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJncmlkIGdhcC00IG1kOmdyaWQtY29scy0yIGxnOmdyaWQtY29scy0zIj4KICAgICAgICAgIDxTa2VsZXRvbiBjbGFzc05hbWU9ImgtMzIgcm91bmRlZC14bCIgLz4KICAgICAgICAgIDxTa2VsZXRvbiBjbGFzc05hbWU9ImgtMzIgcm91bmRlZC14bCIgLz4KICAgICAgICAgIDxTa2VsZXRvbiBjbGFzc05hbWU9ImgtMzIgcm91bmRlZC14bCIgLz4KICAgICAgICA8L2Rpdj4KICAgICAgICA8U2tlbGV0b24gY2xhc3NOYW1lPSJoLTY0IHJvdW5kZWQteGwiIC8+CiAgICAgIDwvZGl2PgogICAgPC9kaXY+CiAgKTsKfQo=
+import { Skeleton } from './ui/skeleton';
+
+export function DashboardLayoutSkeleton() {
+  return (
+    <div className="flex min-h-screen bg-background">
+      {/* Sidebar skeleton */}
+      <div className="w-[280px] border-r border-border bg-background p-4 space-y-6">
+        {/* Logo area */}
+        <div className="flex items-center gap-3 px-2">
+          <Skeleton className="h-8 w-8 rounded-md" />
+          <Skeleton className="h-4 w-24" />
+        </div>
+
+        {/* Menu items */}
+        <div className="space-y-2 px-2">
+          <Skeleton className="h-10 w-full rounded-lg" />
+          <Skeleton className="h-10 w-full rounded-lg" />
+          <Skeleton className="h-10 w-full rounded-lg" />
+        </div>
+
+        {/* User profile area at bottom */}
+        <div className="absolute bottom-4 left-4 right-4">
+          <div className="flex items-center gap-3 px-1">
+            <Skeleton className="h-9 w-9 rounded-full" />
+            <div className="flex-1 space-y-2">
+              <Skeleton className="h-3 w-20" />
+              <Skeleton className="h-2 w-32" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Main content skeleton */}
+      <div className="flex-1 p-4 space-y-4">
+        {/* Content blocks */}
+        <Skeleton className="h-12 w-48 rounded-lg" />
+        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          <Skeleton className="h-32 rounded-xl" />
+          <Skeleton className="h-32 rounded-xl" />
+          <Skeleton className="h-32 rounded-xl" />
+        </div>
+        <Skeleton className="h-64 rounded-xl" />
+      </div>
+    </div>
+  );
+}

@@ -1,1 +1,37 @@
-ZXhwb3J0IGNvbnN0IENPT0tJRV9OQU1FID0gImFwcF9zZXNzaW9uX2lkIjsKZXhwb3J0IGNvbnN0IE9ORV9ZRUFSX01TID0gMTAwMCAqIDYwICogNjAgKiAyNCAqIDM2NTsKZXhwb3J0IGNvbnN0IEFYSU9TX1RJTUVPVVRfTVMgPSAzMF8wMDA7CmV4cG9ydCBjb25zdCBVTkFVVEhFRF9FUlJfTVNHID0gJ1BsZWFzZSBsb2dpbiAoMTAwMDEpJzsKZXhwb3J0IGNvbnN0IE5PVF9BRE1JTl9FUlJfTVNHID0gJ1lvdSBkbyBub3QgaGF2ZSByZXF1aXJlZCBwZXJtaXNzaW9uICgxMDAwMiknOwoKLy8gT25lLXRpbWUgbm9uY2UgY29va2llIHRoYXQgYmluZHMgYW4gT0F1dGggbG9naW4gdG8gdGhlIGJyb3dzZXIgdGhhdCBzdGFydGVkCi8vIGl0LiBUaGUgYF9fSG9zdC1gIHByZWZpeCBmb3JjZXMgdGhlIGNvb2tpZSBob3N0LW9ubHkgKFNlY3VyZSwgUGF0aD0vLCBubwovLyBEb21haW4pLCBzbyBhIHNpYmxpbmcgKi5tYW51cy5zcGFjZSBzaXRlIGNhbm5vdCBwbGFudCBhIG1hdGNoaW5nIHZhbHVlIGluIGEKLy8gdmljdGltJ3MgYnJvd3Nlci4KZXhwb3J0IGNvbnN0IE9BVVRIX1NUQVRFX0NPT0tJRSA9ICJfX0hvc3Qtb2F1dGhfc3RhdGUiOwoKLy8gYHN0YXRlYCBjYXJyaWVzIHRoZSBjYWxsYmFjayByZWRpcmVjdCBVUkkgKHVzZWQgYXQgdG9rZW4gZXhjaGFuZ2UpIHBsdXMgdGhlCi8vIENTUkYgbm9uY2UuIERlZmluZWQgaGVyZSBzbyB0aGUgY2xpZW50IGVuY29kZXIgYW5kIHNlcnZlciBkZWNvZGVyIG5ldmVyIGRyaWZ0LgpleHBvcnQgdHlwZSBPQXV0aFN0YXRlID0geyByZWRpcmVjdFVyaTogc3RyaW5nOyBub25jZT86IHN0cmluZyB9OwoKZXhwb3J0IGNvbnN0IGVuY29kZU9BdXRoU3RhdGUgPSAoc3RhdGU6IE9BdXRoU3RhdGUpOiBzdHJpbmcgPT4KICBidG9hKEpTT04uc3RyaW5naWZ5KHN0YXRlKSk7CgpleHBvcnQgY29uc3QgZGVjb2RlT0F1dGhTdGF0ZSA9IChzdGF0ZTogc3RyaW5nKTogT0F1dGhTdGF0ZSA9PiB7CiAgbGV0IGRlY29kZWQ6IHN0cmluZzsKICB0cnkgewogICAgZGVjb2RlZCA9IGF0b2Ioc3RhdGUpOwogIH0gY2F0Y2ggewogICAgLy8gTWFsZm9ybWVkIGJhc2U2NCAoZS5nLiBhdHRhY2tlci1zdXBwbGllZCBnYXJiYWdlKS4gUmV0dXJuIG5vIG5vbmNlIHNvIHRoZQogICAgLy8gY2FsbGJhY2sncyBDU1JGIGd1YXJkIHJlamVjdHMgaXQgd2l0aCA0MDMg4oCUIG5ldmVyIHRocm93LCBzaW5jZSB0aGUgY2FsbGVyCiAgICAvLyBydW5zIG91dHNpZGUgdGhlIHJlcXVlc3QgaGFuZGxlcidzIHRyeS9jYXRjaC4KICAgIHJldHVybiB7IHJlZGlyZWN0VXJpOiAiIiB9OwogIH0KICB0cnkgewogICAgY29uc3QgcGFyc2VkID0gSlNPTi5wYXJzZShkZWNvZGVkKTsKICAgIGlmIChwYXJzZWQgJiYgdHlwZW9mIHBhcnNlZC5yZWRpcmVjdFVyaSA9PT0gInN0cmluZyIpIHJldHVybiBwYXJzZWQ7CiAgfSBjYXRjaCB7CiAgICAvLyBMZWdhY3kgbGlua3M6IGBzdGF0ZWAgd2FzIGEgYmFyZSBiYXNlNjQocmVkaXJlY3RVcmkpIHdpdGggbm8gbm9uY2UuCiAgfQogIHJldHVybiB7IHJlZGlyZWN0VXJpOiBkZWNvZGVkIH07Cn07Cg==
+export const COOKIE_NAME = "app_session_id";
+export const ONE_YEAR_MS = 1000 * 60 * 60 * 24 * 365;
+export const AXIOS_TIMEOUT_MS = 30_000;
+export const UNAUTHED_ERR_MSG = 'Please login (10001)';
+export const NOT_ADMIN_ERR_MSG = 'You do not have required permission (10002)';
+
+// One-time nonce cookie that binds an OAuth login to the browser that started
+// it. The `__Host-` prefix forces the cookie host-only (Secure, Path=/, no
+// Domain), so a sibling *.manus.space site cannot plant a matching value in a
+// victim's browser.
+export const OAUTH_STATE_COOKIE = "__Host-oauth_state";
+
+// `state` carries the callback redirect URI (used at token exchange) plus the
+// CSRF nonce. Defined here so the client encoder and server decoder never drift.
+export type OAuthState = { redirectUri: string; nonce?: string };
+
+export const encodeOAuthState = (state: OAuthState): string =>
+  btoa(JSON.stringify(state));
+
+export const decodeOAuthState = (state: string): OAuthState => {
+  let decoded: string;
+  try {
+    decoded = atob(state);
+  } catch {
+    // Malformed base64 (e.g. attacker-supplied garbage). Return no nonce so the
+    // callback's CSRF guard rejects it with 403 — never throw, since the caller
+    // runs outside the request handler's try/catch.
+    return { redirectUri: "" };
+  }
+  try {
+    const parsed = JSON.parse(decoded);
+    if (parsed && typeof parsed.redirectUri === "string") return parsed;
+  } catch {
+    // Legacy links: `state` was a bare base64(redirectUri) with no nonce.
+  }
+  return { redirectUri: decoded };
+};

@@ -1,1 +1,4 @@
-aW1wb3J0IHsgY3JlYXRlVFJQQ1JlYWN0IH0gZnJvbSAiQHRycGMvcmVhY3QtcXVlcnkiOwppbXBvcnQgdHlwZSB7IEFwcFJvdXRlciB9IGZyb20gIi4uLy4uLy4uL3NlcnZlci9yb3V0ZXJzIjsKCmV4cG9ydCBjb25zdCB0cnBjID0gY3JlYXRlVFJQQ1JlYWN0PEFwcFJvdXRlcj4oKTsK
+import { createTRPCReact } from "@trpc/react-query";
+import type { AppRouter } from "../../../server/routers";
+
+export const trpc = createTRPCReact<AppRouter>();

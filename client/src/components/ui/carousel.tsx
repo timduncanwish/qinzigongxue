@@ -1,1 +1,239 @@
-aW1wb3J0ICogYXMgUmVhY3QgZnJvbSAicmVhY3QiOwppbXBvcnQgdXNlRW1ibGFDYXJvdXNlbCwgewogIHR5cGUgVXNlRW1ibGFDYXJvdXNlbFR5cGUsCn0gZnJvbSAiZW1ibGEtY2Fyb3VzZWwtcmVhY3QiOwppbXBvcnQgeyBBcnJvd0xlZnQsIEFycm93UmlnaHQgfSBmcm9tICJsdWNpZGUtcmVhY3QiOwoKaW1wb3J0IHsgY24gfSBmcm9tICJAL2xpYi91dGlscyI7CmltcG9ydCB7IEJ1dHRvbiB9IGZyb20gIkAvY29tcG9uZW50cy91aS9idXR0b24iOwoKdHlwZSBDYXJvdXNlbEFwaSA9IFVzZUVtYmxhQ2Fyb3VzZWxUeXBlWzFdOwp0eXBlIFVzZUNhcm91c2VsUGFyYW1ldGVycyA9IFBhcmFtZXRlcnM8dHlwZW9mIHVzZUVtYmxhQ2Fyb3VzZWw+Owp0eXBlIENhcm91c2VsT3B0aW9ucyA9IFVzZUNhcm91c2VsUGFyYW1ldGVyc1swXTsKdHlwZSBDYXJvdXNlbFBsdWdpbiA9IFVzZUNhcm91c2VsUGFyYW1ldGVyc1sxXTsKCnR5cGUgQ2Fyb3VzZWxQcm9wcyA9IHsKICBvcHRzPzogQ2Fyb3VzZWxPcHRpb25zOwogIHBsdWdpbnM/OiBDYXJvdXNlbFBsdWdpbjsKICBvcmllbnRhdGlvbj86ICJob3Jpem9udGFsIiB8ICJ2ZXJ0aWNhbCI7CiAgc2V0QXBpPzogKGFwaTogQ2Fyb3VzZWxBcGkpID0+IHZvaWQ7Cn07Cgp0eXBlIENhcm91c2VsQ29udGV4dFByb3BzID0gewogIGNhcm91c2VsUmVmOiBSZXR1cm5UeXBlPHR5cGVvZiB1c2VFbWJsYUNhcm91c2VsPlswXTsKICBhcGk6IFJldHVyblR5cGU8dHlwZW9mIHVzZUVtYmxhQ2Fyb3VzZWw+WzFdOwogIHNjcm9sbFByZXY6ICgpID0+IHZvaWQ7CiAgc2Nyb2xsTmV4dDogKCkgPT4gdm9pZDsKICBjYW5TY3JvbGxQcmV2OiBib29sZWFuOwogIGNhblNjcm9sbE5leHQ6IGJvb2xlYW47Cn0gJiBDYXJvdXNlbFByb3BzOwoKY29uc3QgQ2Fyb3VzZWxDb250ZXh0ID0gUmVhY3QuY3JlYXRlQ29udGV4dDxDYXJvdXNlbENvbnRleHRQcm9wcyB8IG51bGw+KG51bGwpOwoKZnVuY3Rpb24gdXNlQ2Fyb3VzZWwoKSB7CiAgY29uc3QgY29udGV4dCA9IFJlYWN0LnVzZUNvbnRleHQoQ2Fyb3VzZWxDb250ZXh0KTsKCiAgaWYgKCFjb250ZXh0KSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoInVzZUNhcm91c2VsIG11c3QgYmUgdXNlZCB3aXRoaW4gYSA8Q2Fyb3VzZWwgLz4iKTsKICB9CgogIHJldHVybiBjb250ZXh0Owp9CgpmdW5jdGlvbiBDYXJvdXNlbCh7CiAgb3JpZW50YXRpb24gPSAiaG9yaXpvbnRhbCIsCiAgb3B0cywKICBzZXRBcGksCiAgcGx1Z2lucywKICBjbGFzc05hbWUsCiAgY2hpbGRyZW4sCiAgLi4ucHJvcHMKfTogUmVhY3QuQ29tcG9uZW50UHJvcHM8ImRpdiI+ICYgQ2Fyb3VzZWxQcm9wcykgewogIGNvbnN0IFtjYXJvdXNlbFJlZiwgYXBpXSA9IHVzZUVtYmxhQ2Fyb3VzZWwoCiAgICB7CiAgICAgIC4uLm9wdHMsCiAgICAgIGF4aXM6IG9yaWVudGF0aW9uID09PSAiaG9yaXpvbnRhbCIgPyAieCIgOiAieSIsCiAgICB9LAogICAgcGx1Z2lucwogICk7CiAgY29uc3QgW2NhblNjcm9sbFByZXYsIHNldENhblNjcm9sbFByZXZdID0gUmVhY3QudXNlU3RhdGUoZmFsc2UpOwogIGNvbnN0IFtjYW5TY3JvbGxOZXh0LCBzZXRDYW5TY3JvbGxOZXh0XSA9IFJlYWN0LnVzZVN0YXRlKGZhbHNlKTsKCiAgY29uc3Qgb25TZWxlY3QgPSBSZWFjdC51c2VDYWxsYmFjaygoYXBpOiBDYXJvdXNlbEFwaSkgPT4gewogICAgaWYgKCFhcGkpIHJldHVybjsKICAgIHNldENhblNjcm9sbFByZXYoYXBpLmNhblNjcm9sbFByZXYoKSk7CiAgICBzZXRDYW5TY3JvbGxOZXh0KGFwaS5jYW5TY3JvbGxOZXh0KCkpOwogIH0sIFtdKTsKCiAgY29uc3Qgc2Nyb2xsUHJldiA9IFJlYWN0LnVzZUNhbGxiYWNrKCgpID0+IHsKICAgIGFwaT8uc2Nyb2xsUHJldigpOwogIH0sIFthcGldKTsKCiAgY29uc3Qgc2Nyb2xsTmV4dCA9IFJlYWN0LnVzZUNhbGxiYWNrKCgpID0+IHsKICAgIGFwaT8uc2Nyb2xsTmV4dCgpOwogIH0sIFthcGldKTsKCiAgY29uc3QgaGFuZGxlS2V5RG93biA9IFJlYWN0LnVzZUNhbGxiYWNrKAogICAgKGV2ZW50OiBSZWFjdC5LZXlib2FyZEV2ZW50PEhUTUxEaXZFbGVtZW50PikgPT4gewogICAgICBpZiAoZXZlbnQua2V5ID09PSAiQXJyb3dMZWZ0IikgewogICAgICAgIGV2ZW50LnByZXZlbnREZWZhdWx0KCk7CiAgICAgICAgc2Nyb2xsUHJldigpOwogICAgICB9IGVsc2UgaWYgKGV2ZW50LmtleSA9PT0gIkFycm93UmlnaHQiKSB7CiAgICAgICAgZXZlbnQucHJldmVudERlZmF1bHQoKTsKICAgICAgICBzY3JvbGxOZXh0KCk7CiAgICAgIH0KICAgIH0sCiAgICBbc2Nyb2xsUHJldiwgc2Nyb2xsTmV4dF0KICApOwoKICBSZWFjdC51c2VFZmZlY3QoKCkgPT4gewogICAgaWYgKCFhcGkgfHwgIXNldEFwaSkgcmV0dXJuOwogICAgc2V0QXBpKGFwaSk7CiAgfSwgW2FwaSwgc2V0QXBpXSk7CgogIFJlYWN0LnVzZUVmZmVjdCgoKSA9PiB7CiAgICBpZiAoIWFwaSkgcmV0dXJuOwogICAgb25TZWxlY3QoYXBpKTsKICAgIGFwaS5vbigicmVJbml0Iiwgb25TZWxlY3QpOwogICAgYXBpLm9uKCJzZWxlY3QiLCBvblNlbGVjdCk7CgogICAgcmV0dXJuICgpID0+IHsKICAgICAgYXBpPy5vZmYoInNlbGVjdCIsIG9uU2VsZWN0KTsKICAgIH07CiAgfSwgW2FwaSwgb25TZWxlY3RdKTsKCiAgcmV0dXJuICgKICAgIDxDYXJvdXNlbENvbnRleHQuUHJvdmlkZXIKICAgICAgdmFsdWU9e3sKICAgICAgICBjYXJvdXNlbFJlZiwKICAgICAgICBhcGk6IGFwaSwKICAgICAgICBvcHRzLAogICAgICAgIG9yaWVudGF0aW9uOgogICAgICAgICAgb3JpZW50YXRpb24gfHwgKG9wdHM/LmF4aXMgPT09ICJ5IiA/ICJ2ZXJ0aWNhbCIgOiAiaG9yaXpvbnRhbCIpLAogICAgICAgIHNjcm9sbFByZXYsCiAgICAgICAgc2Nyb2xsTmV4dCwKICAgICAgICBjYW5TY3JvbGxQcmV2LAogICAgICAgIGNhblNjcm9sbE5leHQsCiAgICAgIH19CiAgICA+CiAgICAgIDxkaXYKICAgICAgICBvbktleURvd25DYXB0dXJlPXtoYW5kbGVLZXlEb3dufQogICAgICAgIGNsYXNzTmFtZT17Y24oInJlbGF0aXZlIiwgY2xhc3NOYW1lKX0KICAgICAgICByb2xlPSJyZWdpb24iCiAgICAgICAgYXJpYS1yb2xlZGVzY3JpcHRpb249ImNhcm91c2VsIgogICAgICAgIGRhdGEtc2xvdD0iY2Fyb3VzZWwiCiAgICAgICAgey4uLnByb3BzfQogICAgICA+CiAgICAgICAge2NoaWxkcmVufQogICAgICA8L2Rpdj4KICAgIDwvQ2Fyb3VzZWxDb250ZXh0LlByb3ZpZGVyPgogICk7Cn0KCmZ1bmN0aW9uIENhcm91c2VsQ29udGVudCh7IGNsYXNzTmFtZSwgLi4ucHJvcHMgfTogUmVhY3QuQ29tcG9uZW50UHJvcHM8ImRpdiI+KSB7CiAgY29uc3QgeyBjYXJvdXNlbFJlZiwgb3JpZW50YXRpb24gfSA9IHVzZUNhcm91c2VsKCk7CgogIHJldHVybiAoCiAgICA8ZGl2CiAgICAgIHJlZj17Y2Fyb3VzZWxSZWZ9CiAgICAgIGNsYXNzTmFtZT0ib3ZlcmZsb3ctaGlkZGVuIgogICAgICBkYXRhLXNsb3Q9ImNhcm91c2VsLWNvbnRlbnQiCiAgICA+CiAgICAgIDxkaXYKICAgICAgICBjbGFzc05hbWU9e2NuKAogICAgICAgICAgImZsZXgiLAogICAgICAgICAgb3JpZW50YXRpb24gPT09ICJob3Jpem9udGFsIiA/ICItbWwtNCIgOiAiLW10LTQgZmxleC1jb2wiLAogICAgICAgICAgY2xhc3NOYW1lCiAgICAgICAgKX0KICAgICAgICB7Li4ucHJvcHN9CiAgICAgIC8+CiAgICA8L2Rpdj4KICApOwp9CgpmdW5jdGlvbiBDYXJvdXNlbEl0ZW0oeyBjbGFzc05hbWUsIC4uLnByb3BzIH06IFJlYWN0LkNvbXBvbmVudFByb3BzPCJkaXYiPikgewogIGNvbnN0IHsgb3JpZW50YXRpb24gfSA9IHVzZUNhcm91c2VsKCk7CgogIHJldHVybiAoCiAgICA8ZGl2CiAgICAgIHJvbGU9Imdyb3VwIgogICAgICBhcmlhLXJvbGVkZXNjcmlwdGlvbj0ic2xpZGUiCiAgICAgIGRhdGEtc2xvdD0iY2Fyb3VzZWwtaXRlbSIKICAgICAgY2xhc3NOYW1lPXtjbigKICAgICAgICAibWluLXctMCBzaHJpbmstMCBncm93LTAgYmFzaXMtZnVsbCIsCiAgICAgICAgb3JpZW50YXRpb24gPT09ICJob3Jpem9udGFsIiA/ICJwbC00IiA6ICJwdC00IiwKICAgICAgICBjbGFzc05hbWUKICAgICAgKX0KICAgICAgey4uLnByb3BzfQogICAgLz4KICApOwp9CgpmdW5jdGlvbiBDYXJvdXNlbFByZXZpb3VzKHsKICBjbGFzc05hbWUsCiAgdmFyaWFudCA9ICJvdXRsaW5lIiwKICBzaXplID0gImljb24iLAogIC4uLnByb3BzCn06IFJlYWN0LkNvbXBvbmVudFByb3BzPHR5cGVvZiBCdXR0b24+KSB7CiAgY29uc3QgeyBvcmllbnRhdGlvbiwgc2Nyb2xsUHJldiwgY2FuU2Nyb2xsUHJldiB9ID0gdXNlQ2Fyb3VzZWwoKTsKCiAgcmV0dXJuICgKICAgIDxCdXR0b24KICAgICAgZGF0YS1zbG90PSJjYXJvdXNlbC1wcmV2aW91cyIKICAgICAgdmFyaWFudD17dmFyaWFudH0KICAgICAgc2l6ZT17c2l6ZX0KICAgICAgY2xhc3NOYW1lPXtjbigKICAgICAgICAiYWJzb2x1dGUgc2l6ZS04IHJvdW5kZWQtZnVsbCIsCiAgICAgICAgb3JpZW50YXRpb24gPT09ICJob3Jpem9udGFsIgogICAgICAgICAgPyAidG9wLTEvMiAtbGVmdC0xMiAtdHJhbnNsYXRlLXktMS8yIgogICAgICAgICAgOiAiLXRvcC0xMiBsZWZ0LTEvMiAtdHJhbnNsYXRlLXgtMS8yIHJvdGF0ZS05MCIsCiAgICAgICAgY2xhc3NOYW1lCiAgICAgICl9CiAgICAgIGRpc2FibGVkPXshY2FuU2Nyb2xsUHJldn0KICAgICAgb25DbGljaz17c2Nyb2xsUHJldn0KICAgICAgey4uLnByb3BzfQogICAgPgogICAgICA8QXJyb3dMZWZ0IC8+CiAgICAgIDxzcGFuIGNsYXNzTmFtZT0ic3Itb25seSI+UHJldmlvdXMgc2xpZGU8L3NwYW4+CiAgICA8L0J1dHRvbj4KICApOwp9CgpmdW5jdGlvbiBDYXJvdXNlbE5leHQoewogIGNsYXNzTmFtZSwKICB2YXJpYW50ID0gIm91dGxpbmUiLAogIHNpemUgPSAiaWNvbiIsCiAgLi4ucHJvcHMKfTogUmVhY3QuQ29tcG9uZW50UHJvcHM8dHlwZW9mIEJ1dHRvbj4pIHsKICBjb25zdCB7IG9yaWVudGF0aW9uLCBzY3JvbGxOZXh0LCBjYW5TY3JvbGxOZXh0IH0gPSB1c2VDYXJvdXNlbCgpOwoKICByZXR1cm4gKAogICAgPEJ1dHRvbgogICAgICBkYXRhLXNsb3Q9ImNhcm91c2VsLW5leHQiCiAgICAgIHZhcmlhbnQ9e3ZhcmlhbnR9CiAgICAgIHNpemU9e3NpemV9CiAgICAgIGNsYXNzTmFtZT17Y24oCiAgICAgICAgImFic29sdXRlIHNpemUtOCByb3VuZGVkLWZ1bGwiLAogICAgICAgIG9yaWVudGF0aW9uID09PSAiaG9yaXpvbnRhbCIKICAgICAgICAgID8gInRvcC0xLzIgLXJpZ2h0LTEyIC10cmFuc2xhdGUteS0xLzIiCiAgICAgICAgICA6ICItYm90dG9tLTEyIGxlZnQtMS8yIC10cmFuc2xhdGUteC0xLzIgcm90YXRlLTkwIiwKICAgICAgICBjbGFzc05hbWUKICAgICAgKX0KICAgICAgZGlzYWJsZWQ9eyFjYW5TY3JvbGxOZXh0fQogICAgICBvbkNsaWNrPXtzY3JvbGxOZXh0fQogICAgICB7Li4ucHJvcHN9CiAgICA+CiAgICAgIDxBcnJvd1JpZ2h0IC8+CiAgICAgIDxzcGFuIGNsYXNzTmFtZT0ic3Itb25seSI+TmV4dCBzbGlkZTwvc3Bhbj4KICAgIDwvQnV0dG9uPgogICk7Cn0KCmV4cG9ydCB7CiAgdHlwZSBDYXJvdXNlbEFwaSwKICBDYXJvdXNlbCwKICBDYXJvdXNlbENvbnRlbnQsCiAgQ2Fyb3VzZWxJdGVtLAogIENhcm91c2VsUHJldmlvdXMsCiAgQ2Fyb3VzZWxOZXh0LAp9Owo=
+import * as React from "react";
+import useEmblaCarousel, {
+  type UseEmblaCarouselType,
+} from "embla-carousel-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+
+import { cn } from "@/lib/utils";
+import { Button } from "@/components/ui/button";
+
+type CarouselApi = UseEmblaCarouselType[1];
+type UseCarouselParameters = Parameters<typeof useEmblaCarousel>;
+type CarouselOptions = UseCarouselParameters[0];
+type CarouselPlugin = UseCarouselParameters[1];
+
+type CarouselProps = {
+  opts?: CarouselOptions;
+  plugins?: CarouselPlugin;
+  orientation?: "horizontal" | "vertical";
+  setApi?: (api: CarouselApi) => void;
+};
+
+type CarouselContextProps = {
+  carouselRef: ReturnType<typeof useEmblaCarousel>[0];
+  api: ReturnType<typeof useEmblaCarousel>[1];
+  scrollPrev: () => void;
+  scrollNext: () => void;
+  canScrollPrev: boolean;
+  canScrollNext: boolean;
+} & CarouselProps;
+
+const CarouselContext = React.createContext<CarouselContextProps | null>(null);
+
+function useCarousel() {
+  const context = React.useContext(CarouselContext);
+
+  if (!context) {
+    throw new Error("useCarousel must be used within a <Carousel />");
+  }
+
+  return context;
+}
+
+function Carousel({
+  orientation = "horizontal",
+  opts,
+  setApi,
+  plugins,
+  className,
+  children,
+  ...props
+}: React.ComponentProps<"div"> & CarouselProps) {
+  const [carouselRef, api] = useEmblaCarousel(
+    {
+      ...opts,
+      axis: orientation === "horizontal" ? "x" : "y",
+    },
+    plugins
+  );
+  const [canScrollPrev, setCanScrollPrev] = React.useState(false);
+  const [canScrollNext, setCanScrollNext] = React.useState(false);
+
+  const onSelect = React.useCallback((api: CarouselApi) => {
+    if (!api) return;
+    setCanScrollPrev(api.canScrollPrev());
+    setCanScrollNext(api.canScrollNext());
+  }, []);
+
+  const scrollPrev = React.useCallback(() => {
+    api?.scrollPrev();
+  }, [api]);
+
+  const scrollNext = React.useCallback(() => {
+    api?.scrollNext();
+  }, [api]);
+
+  const handleKeyDown = React.useCallback(
+    (event: React.KeyboardEvent<HTMLDivElement>) => {
+      if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        scrollPrev();
+      } else if (event.key === "ArrowRight") {
+        event.preventDefault();
+        scrollNext();
+      }
+    },
+    [scrollPrev, scrollNext]
+  );
+
+  React.useEffect(() => {
+    if (!api || !setApi) return;
+    setApi(api);
+  }, [api, setApi]);
+
+  React.useEffect(() => {
+    if (!api) return;
+    onSelect(api);
+    api.on("reInit", onSelect);
+    api.on("select", onSelect);
+
+    return () => {
+      api?.off("select", onSelect);
+    };
+  }, [api, onSelect]);
+
+  return (
+    <CarouselContext.Provider
+      value={{
+        carouselRef,
+        api: api,
+        opts,
+        orientation:
+          orientation || (opts?.axis === "y" ? "vertical" : "horizontal"),
+        scrollPrev,
+        scrollNext,
+        canScrollPrev,
+        canScrollNext,
+      }}
+    >
+      <div
+        onKeyDownCapture={handleKeyDown}
+        className={cn("relative", className)}
+        role="region"
+        aria-roledescription="carousel"
+        data-slot="carousel"
+        {...props}
+      >
+        {children}
+      </div>
+    </CarouselContext.Provider>
+  );
+}
+
+function CarouselContent({ className, ...props }: React.ComponentProps<"div">) {
+  const { carouselRef, orientation } = useCarousel();
+
+  return (
+    <div
+      ref={carouselRef}
+      className="overflow-hidden"
+      data-slot="carousel-content"
+    >
+      <div
+        className={cn(
+          "flex",
+          orientation === "horizontal" ? "-ml-4" : "-mt-4 flex-col",
+          className
+        )}
+        {...props}
+      />
+    </div>
+  );
+}
+
+function CarouselItem({ className, ...props }: React.ComponentProps<"div">) {
+  const { orientation } = useCarousel();
+
+  return (
+    <div
+      role="group"
+      aria-roledescription="slide"
+      data-slot="carousel-item"
+      className={cn(
+        "min-w-0 shrink-0 grow-0 basis-full",
+        orientation === "horizontal" ? "pl-4" : "pt-4",
+        className
+      )}
+      {...props}
+    />
+  );
+}
+
+function CarouselPrevious({
+  className,
+  variant = "outline",
+  size = "icon",
+  ...props
+}: React.ComponentProps<typeof Button>) {
+  const { orientation, scrollPrev, canScrollPrev } = useCarousel();
+
+  return (
+    <Button
+      data-slot="carousel-previous"
+      variant={variant}
+      size={size}
+      className={cn(
+        "absolute size-8 rounded-full",
+        orientation === "horizontal"
+          ? "top-1/2 -left-12 -translate-y-1/2"
+          : "-top-12 left-1/2 -translate-x-1/2 rotate-90",
+        className
+      )}
+      disabled={!canScrollPrev}
+      onClick={scrollPrev}
+      {...props}
+    >
+      <ArrowLeft />
+      <span className="sr-only">Previous slide</span>
+    </Button>
+  );
+}
+
+function CarouselNext({
+  className,
+  variant = "outline",
+  size = "icon",
+  ...props
+}: React.ComponentProps<typeof Button>) {
+  const { orientation, scrollNext, canScrollNext } = useCarousel();
+
+  return (
+    <Button
+      data-slot="carousel-next"
+      variant={variant}
+      size={size}
+      className={cn(
+        "absolute size-8 rounded-full",
+        orientation === "horizontal"
+          ? "top-1/2 -right-12 -translate-y-1/2"
+          : "-bottom-12 left-1/2 -translate-x-1/2 rotate-90",
+        className
+      )}
+      disabled={!canScrollNext}
+      onClick={scrollNext}
+      {...props}
+    >
+      <ArrowRight />
+      <span className="sr-only">Next slide</span>
+    </Button>
+  );
+}
+
+export {
+  type CarouselApi,
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselPrevious,
+  CarouselNext,
+};

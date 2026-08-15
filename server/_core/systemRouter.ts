@@ -1,1 +1,29 @@
-aW1wb3J0IHsgeiB9IGZyb20gInpvZCI7CmltcG9ydCB7IG5vdGlmeU93bmVyIH0gZnJvbSAiLi9ub3RpZmljYXRpb24iOwppbXBvcnQgeyBhZG1pblByb2NlZHVyZSwgcHVibGljUHJvY2VkdXJlLCByb3V0ZXIgfSBmcm9tICIuL3RycGMiOwoKZXhwb3J0IGNvbnN0IHN5c3RlbVJvdXRlciA9IHJvdXRlcih7CiAgaGVhbHRoOiBwdWJsaWNQcm9jZWR1cmUKICAgIC5pbnB1dCgKICAgICAgei5vYmplY3QoewogICAgICAgIHRpbWVzdGFtcDogei5udW1iZXIoKS5taW4oMCwgInRpbWVzdGFtcCBjYW5ub3QgYmUgbmVnYXRpdmUiKSwKICAgICAgfSkKICAgICkKICAgIC5xdWVyeSgoKSA9PiAoewogICAgICBvazogdHJ1ZSwKICAgIH0pKSwKCiAgbm90aWZ5T3duZXI6IGFkbWluUHJvY2VkdXJlCiAgICAuaW5wdXQoCiAgICAgIHoub2JqZWN0KHsKICAgICAgICB0aXRsZTogei5zdHJpbmcoKS5taW4oMSwgInRpdGxlIGlzIHJlcXVpcmVkIiksCiAgICAgICAgY29udGVudDogei5zdHJpbmcoKS5taW4oMSwgImNvbnRlbnQgaXMgcmVxdWlyZWQiKSwKICAgICAgfSkKICAgICkKICAgIC5tdXRhdGlvbihhc3luYyAoeyBpbnB1dCB9KSA9PiB7CiAgICAgIGNvbnN0IGRlbGl2ZXJlZCA9IGF3YWl0IG5vdGlmeU93bmVyKGlucHV0KTsKICAgICAgcmV0dXJuIHsKICAgICAgICBzdWNjZXNzOiBkZWxpdmVyZWQsCiAgICAgIH0gYXMgY29uc3Q7CiAgICB9KSwKfSk7Cg==
+import { z } from "zod";
+import { notifyOwner } from "./notification";
+import { adminProcedure, publicProcedure, router } from "./trpc";
+
+export const systemRouter = router({
+  health: publicProcedure
+    .input(
+      z.object({
+        timestamp: z.number().min(0, "timestamp cannot be negative"),
+      })
+    )
+    .query(() => ({
+      ok: true,
+    })),
+
+  notifyOwner: adminProcedure
+    .input(
+      z.object({
+        title: z.string().min(1, "title is required"),
+        content: z.string().min(1, "content is required"),
+      })
+    )
+    .mutation(async ({ input }) => {
+      const delivered = await notifyOwner(input);
+      return {
+        success: delivered,
+      } as const;
+    }),
+});

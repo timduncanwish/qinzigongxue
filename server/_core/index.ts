@@ -1,1 +1,68 @@
-aW1wb3J0ICJkb3RlbnYvY29uZmlnIjsKaW1wb3J0IGV4cHJlc3MgZnJvbSAiZXhwcmVzcyI7CmltcG9ydCB7IGNyZWF0ZVNlcnZlciB9IGZyb20gImh0dHAiOwppbXBvcnQgbmV0IGZyb20gIm5ldCI7CmltcG9ydCB7IGNyZWF0ZUV4cHJlc3NNaWRkbGV3YXJlIH0gZnJvbSAiQHRycGMvc2VydmVyL2FkYXB0ZXJzL2V4cHJlc3MiOwppbXBvcnQgeyByZWdpc3Rlck9BdXRoUm91dGVzIH0gZnJvbSAiLi9vYXV0aCI7CmltcG9ydCB7IHJlZ2lzdGVyU3RvcmFnZVByb3h5IH0gZnJvbSAiLi9zdG9yYWdlUHJveHkiOwppbXBvcnQgeyBhcHBSb3V0ZXIgfSBmcm9tICIuLi9yb3V0ZXJzIjsKaW1wb3J0IHsgY3JlYXRlQ29udGV4dCB9IGZyb20gIi4vY29udGV4dCI7CmltcG9ydCB7IHNlcnZlU3RhdGljLCBzZXR1cFZpdGUgfSBmcm9tICIuL3ZpdGUiOwppbXBvcnQgeyByZWdpc3RlclN0cmlwZVdlYmhvb2sgfSBmcm9tICIuLi9zdHJpcGUiOwoKZnVuY3Rpb24gaXNQb3J0QXZhaWxhYmxlKHBvcnQ6IG51bWJlcik6IFByb21pc2U8Ym9vbGVhbj4gewogIHJldHVybiBuZXcgUHJvbWlzZShyZXNvbHZlID0+IHsKICAgIGNvbnN0IHNlcnZlciA9IG5ldC5jcmVhdGVTZXJ2ZXIoKTsKICAgIHNlcnZlci5saXN0ZW4ocG9ydCwgKCkgPT4gewogICAgICBzZXJ2ZXIuY2xvc2UoKCkgPT4gcmVzb2x2ZSh0cnVlKSk7CiAgICB9KTsKICAgIHNlcnZlci5vbigiZXJyb3IiLCAoKSA9PiByZXNvbHZlKGZhbHNlKSk7CiAgfSk7Cn0KCmFzeW5jIGZ1bmN0aW9uIGZpbmRBdmFpbGFibGVQb3J0KHN0YXJ0UG9ydDogbnVtYmVyID0gMzAwMCk6IFByb21pc2U8bnVtYmVyPiB7CiAgZm9yIChsZXQgcG9ydCA9IHN0YXJ0UG9ydDsgcG9ydCA8IHN0YXJ0UG9ydCArIDIwOyBwb3J0KyspIHsKICAgIGlmIChhd2FpdCBpc1BvcnRBdmFpbGFibGUocG9ydCkpIHsKICAgICAgcmV0dXJuIHBvcnQ7CiAgICB9CiAgfQogIHRocm93IG5ldyBFcnJvcihgTm8gYXZhaWxhYmxlIHBvcnQgZm91bmQgc3RhcnRpbmcgZnJvbSAke3N0YXJ0UG9ydH1gKTsKfQoKYXN5bmMgZnVuY3Rpb24gc3RhcnRTZXJ2ZXIoKSB7CiAgY29uc3QgYXBwID0gZXhwcmVzcygpOwogIGNvbnN0IHNlcnZlciA9IGNyZWF0ZVNlcnZlcihhcHApOwogIHJlZ2lzdGVyU3RyaXBlV2ViaG9vayhhcHApOwogIC8vIENvbmZpZ3VyZSBib2R5IHBhcnNlciB3aXRoIGxhcmdlciBzaXplIGxpbWl0IGZvciBmaWxlIHVwbG9hZHMKICBhcHAudXNlKGV4cHJlc3MuanNvbih7IGxpbWl0OiAiNTBtYiIgfSkpOwogIGFwcC51c2UoZXhwcmVzcy51cmxlbmNvZGVkKHsgbGltaXQ6ICI1MG1iIiwgZXh0ZW5kZWQ6IHRydWUgfSkpOwogIHJlZ2lzdGVyU3RvcmFnZVByb3h5KGFwcCk7CiAgcmVnaXN0ZXJPQXV0aFJvdXRlcyhhcHApOwogIC8vIHRSUEMgQVBJCiAgYXBwLnVzZSgKICAgICIvYXBpL3RycGMiLAogICAgY3JlYXRlRXhwcmVzc01pZGRsZXdhcmUoewogICAgICByb3V0ZXI6IGFwcFJvdXRlciwKICAgICAgY3JlYXRlQ29udGV4dCwKICAgIH0pCiAgKTsKICAvLyBkZXZlbG9wbWVudCBtb2RlIHVzZXMgVml0ZSwgcHJvZHVjdGlvbiBtb2RlIHVzZXMgc3RhdGljIGZpbGVzCiAgaWYgKHByb2Nlc3MuZW52Lk5PREVfRU5WID09PSAiZGV2ZWxvcG1lbnQiKSB7CiAgICBhd2FpdCBzZXR1cFZpdGUoYXBwLCBzZXJ2ZXIpOwogIH0gZWxzZSB7CiAgICBzZXJ2ZVN0YXRpYyhhcHApOwogIH0KCiAgY29uc3QgcHJlZmVycmVkUG9ydCA9IHBhcnNlSW50KHByb2Nlc3MuZW52LlBPUlQgfHwgIjMwMDAiKTsKICBjb25zdCBwb3J0ID0gYXdhaXQgZmluZEF2YWlsYWJsZVBvcnQocHJlZmVycmVkUG9ydCk7CgogIGlmIChwb3J0ICE9PSBwcmVmZXJyZWRQb3J0KSB7CiAgICBjb25zb2xlLmxvZyhgUG9ydCAke3ByZWZlcnJlZFBvcnR9IGlzIGJ1c3ksIHVzaW5nIHBvcnQgJHtwb3J0fSBpbnN0ZWFkYCk7CiAgfQoKICBzZXJ2ZXIubGlzdGVuKHBvcnQsICgpID0+IHsKICAgIGNvbnNvbGUubG9nKGBTZXJ2ZXIgcnVubmluZyBvbiBodHRwOi8vbG9jYWxob3N0OiR7cG9ydH0vYCk7CiAgfSk7Cn0KCnN0YXJ0U2VydmVyKCkuY2F0Y2goY29uc29sZS5lcnJvcik7Cg==
+import "dotenv/config";
+import express from "express";
+import { createServer } from "http";
+import net from "net";
+import { createExpressMiddleware } from "@trpc/server/adapters/express";
+import { registerOAuthRoutes } from "./oauth";
+import { registerStorageProxy } from "./storageProxy";
+import { appRouter } from "../routers";
+import { createContext } from "./context";
+import { serveStatic, setupVite } from "./vite";
+import { registerStripeWebhook } from "../stripe";
+
+function isPortAvailable(port: number): Promise<boolean> {
+  return new Promise(resolve => {
+    const server = net.createServer();
+    server.listen(port, () => {
+      server.close(() => resolve(true));
+    });
+    server.on("error", () => resolve(false));
+  });
+}
+
+async function findAvailablePort(startPort: number = 3000): Promise<number> {
+  for (let port = startPort; port < startPort + 20; port++) {
+    if (await isPortAvailable(port)) {
+      return port;
+    }
+  }
+  throw new Error(`No available port found starting from ${startPort}`);
+}
+
+async function startServer() {
+  const app = express();
+  const server = createServer(app);
+  registerStripeWebhook(app);
+  // Configure body parser with larger size limit for file uploads
+  app.use(express.json({ limit: "50mb" }));
+  app.use(express.urlencoded({ limit: "50mb", extended: true }));
+  registerStorageProxy(app);
+  registerOAuthRoutes(app);
+  // tRPC API
+  app.use(
+    "/api/trpc",
+    createExpressMiddleware({
+      router: appRouter,
+      createContext,
+    })
+  );
+  // development mode uses Vite, production mode uses static files
+  if (process.env.NODE_ENV === "development") {
+    await setupVite(app, server);
+  } else {
+    serveStatic(app);
+  }
+
+  const preferredPort = parseInt(process.env.PORT || "3000");
+  const port = await findAvailablePort(preferredPort);
+
+  if (port !== preferredPort) {
+    console.log(`Port ${preferredPort} is busy, using port ${port} instead`);
+  }
+
+  server.listen(port, () => {
+    console.log(`Server running on http://localhost:${port}/`);
+  });
+}
+
+startServer().catch(console.error);

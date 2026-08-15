@@ -1,1 +1,65 @@
-aW1wb3J0IHsgQ09PS0lFX05BTUUsIE9ORV9ZRUFSX01TLCBPQVVUSF9TVEFURV9DT09LSUUsIGRlY29kZU9BdXRoU3RhdGUgfSBmcm9tICJAc2hhcmVkL2NvbnN0IjsKaW1wb3J0IHsgcGFyc2UgYXMgcGFyc2VDb29raWVIZWFkZXIgfSBmcm9tICJjb29raWUiOwppbXBvcnQgdHlwZSB7IEV4cHJlc3MsIFJlcXVlc3QsIFJlc3BvbnNlIH0gZnJvbSAiZXhwcmVzcyI7CmltcG9ydCAqIGFzIGRiIGZyb20gIi4uL2RiIjsKaW1wb3J0IHsgZ2V0U2Vzc2lvbkNvb2tpZU9wdGlvbnMgfSBmcm9tICIuL2Nvb2tpZXMiOwppbXBvcnQgeyBzZGsgfSBmcm9tICIuL3NkayI7CgpmdW5jdGlvbiBnZXRRdWVyeVBhcmFtKHJlcTogUmVxdWVzdCwga2V5OiBzdHJpbmcpOiBzdHJpbmcgfCB1bmRlZmluZWQgewogIGNvbnN0IHZhbHVlID0gcmVxLnF1ZXJ5W2tleV07CiAgcmV0dXJuIHR5cGVvZiB2YWx1ZSA9PT0gInN0cmluZyIgPyB2YWx1ZSA6IHVuZGVmaW5lZDsKfQoKZXhwb3J0IGZ1bmN0aW9uIHJlZ2lzdGVyT0F1dGhSb3V0ZXMoYXBwOiBFeHByZXNzKSB7CiAgYXBwLmdldCgiL2FwaS9vYXV0aC9jYWxsYmFjayIsIGFzeW5jIChyZXE6IFJlcXVlc3QsIHJlczogUmVzcG9uc2UpID0+IHsKICAgIGNvbnN0IGNvZGUgPSBnZXRRdWVyeVBhcmFtKHJlcSwgImNvZGUiKTsKICAgIGNvbnN0IHN0YXRlID0gZ2V0UXVlcnlQYXJhbShyZXEsICJzdGF0ZSIpOwoKICAgIGlmICghY29kZSB8fCAhc3RhdGUpIHsKICAgICAgcmVzLnN0YXR1cyg0MDApLmpzb24oeyBlcnJvcjogImNvZGUgYW5kIHN0YXRlIGFyZSByZXF1aXJlZCIgfSk7CiAgICAgIHJldHVybjsKICAgIH0KCiAgICAvLyBDU1JGIGd1YXJkOiB0aGUgbm9uY2UgaW4gYHN0YXRlYCBtdXN0IG1hdGNoIHRoZSBvbmUtdGltZSBjb29raWUgdGhhdAogICAgLy8gc3RhcnRMb2dpbiBzZXQgaW4gdGhlIGJyb3dzZXIgdGhhdCBiZWdhbiB0aGlzIGxvZ2luLiBBbiBhdHRhY2tlciBjYW4KICAgIC8vIGZvcmdlIGBzdGF0ZWAsIGJ1dCBjYW5ub3QgcGxhbnQgdGhpcyBjb29raWUgaW4gdGhlIHZpY3RpbSdzIGJyb3dzZXIuCiAgICBjb25zdCB7IG5vbmNlIH0gPSBkZWNvZGVPQXV0aFN0YXRlKHN0YXRlKTsKICAgIGNvbnN0IGV4cGVjdGVkTm9uY2UgPSBwYXJzZUNvb2tpZUhlYWRlcihyZXEuaGVhZGVycy5jb29raWUgPz8gIiIpW09BVVRIX1NUQVRFX0NPT0tJRV07CiAgICBpZiAoIW5vbmNlIHx8IG5vbmNlICE9PSBleHBlY3RlZE5vbmNlKSB7CiAgICAgIHJlcy5zdGF0dXMoNDAzKS5qc29uKHsgZXJyb3I6ICJpbnZhbGlkIG9hdXRoIHN0YXRlIiB9KTsKICAgICAgcmV0dXJuOwogICAgfQogICAgcmVzLmNsZWFyQ29va2llKE9BVVRIX1NUQVRFX0NPT0tJRSwgeyBwYXRoOiAiLyIsIHNlY3VyZTogdHJ1ZSwgc2FtZVNpdGU6ICJub25lIiB9KTsKCiAgICB0cnkgewogICAgICBjb25zdCB0b2tlblJlc3BvbnNlID0gYXdhaXQgc2RrLmV4Y2hhbmdlQ29kZUZvclRva2VuKGNvZGUsIHN0YXRlKTsKICAgICAgY29uc3QgdXNlckluZm8gPSBhd2FpdCBzZGsuZ2V0VXNlckluZm8odG9rZW5SZXNwb25zZS5hY2Nlc3NUb2tlbik7CgogICAgICBpZiAoIXVzZXJJbmZvLm9wZW5JZCkgewogICAgICAgIHJlcy5zdGF0dXMoNDAwKS5qc29uKHsgZXJyb3I6ICJvcGVuSWQgbWlzc2luZyBmcm9tIHVzZXIgaW5mbyIgfSk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CgogICAgICBhd2FpdCBkYi51cHNlcnRVc2VyKHsKICAgICAgICBvcGVuSWQ6IHVzZXJJbmZvLm9wZW5JZCwKICAgICAgICBuYW1lOiB1c2VySW5mby5uYW1lIHx8IG51bGwsCiAgICAgICAgZW1haWw6IHVzZXJJbmZvLmVtYWlsID8/IG51bGwsCiAgICAgICAgbG9naW5NZXRob2Q6IHVzZXJJbmZvLmxvZ2luTWV0aG9kID8/IHVzZXJJbmZvLnBsYXRmb3JtID8/IG51bGwsCiAgICAgICAgbGFzdFNpZ25lZEluOiBuZXcgRGF0ZSgpLAogICAgICB9KTsKCiAgICAgIGNvbnN0IHNlc3Npb25Ub2tlbiA9IGF3YWl0IHNkay5jcmVhdGVTZXNzaW9uVG9rZW4odXNlckluZm8ub3BlbklkLCB7CiAgICAgICAgbmFtZTogdXNlckluZm8ubmFtZSB8fCAiIiwKICAgICAgICBleHBpcmVzSW5NczogT05FX1lFQVJfTVMsCiAgICAgIH0pOwoKICAgICAgY29uc3QgY29va2llT3B0aW9ucyA9IGdldFNlc3Npb25Db29raWVPcHRpb25zKHJlcSk7CiAgICAgIHJlcy5jb29raWUoQ09PS0lFX05BTUUsIHNlc3Npb25Ub2tlbiwgeyAuLi5jb29raWVPcHRpb25zLCBtYXhBZ2U6IE9ORV9ZRUFSX01TIH0pOwoKICAgICAgcmVzLnJlZGlyZWN0KDMwMiwgIi8iKTsKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIGNvbnNvbGUuZXJyb3IoIltPQXV0aF0gQ2FsbGJhY2sgZmFpbGVkIiwgZXJyb3IpOwogICAgICByZXMuc3RhdHVzKDUwMCkuanNvbih7IGVycm9yOiAiT0F1dGggY2FsbGJhY2sgZmFpbGVkIiB9KTsKICAgIH0KICB9KTsKfQo=
+import { COOKIE_NAME, ONE_YEAR_MS, OAUTH_STATE_COOKIE, decodeOAuthState } from "@shared/const";
+import { parse as parseCookieHeader } from "cookie";
+import type { Express, Request, Response } from "express";
+import * as db from "../db";
+import { getSessionCookieOptions } from "./cookies";
+import { sdk } from "./sdk";
+
+function getQueryParam(req: Request, key: string): string | undefined {
+  const value = req.query[key];
+  return typeof value === "string" ? value : undefined;
+}
+
+export function registerOAuthRoutes(app: Express) {
+  app.get("/api/oauth/callback", async (req: Request, res: Response) => {
+    const code = getQueryParam(req, "code");
+    const state = getQueryParam(req, "state");
+
+    if (!code || !state) {
+      res.status(400).json({ error: "code and state are required" });
+      return;
+    }
+
+    // CSRF guard: the nonce in `state` must match the one-time cookie that
+    // startLogin set in the browser that began this login. An attacker can
+    // forge `state`, but cannot plant this cookie in the victim's browser.
+    const { nonce } = decodeOAuthState(state);
+    const expectedNonce = parseCookieHeader(req.headers.cookie ?? "")[OAUTH_STATE_COOKIE];
+    if (!nonce || nonce !== expectedNonce) {
+      res.status(403).json({ error: "invalid oauth state" });
+      return;
+    }
+    res.clearCookie(OAUTH_STATE_COOKIE, { path: "/", secure: true, sameSite: "none" });
+
+    try {
+      const tokenResponse = await sdk.exchangeCodeForToken(code, state);
+      const userInfo = await sdk.getUserInfo(tokenResponse.accessToken);
+
+      if (!userInfo.openId) {
+        res.status(400).json({ error: "openId missing from user info" });
+        return;
+      }
+
+      await db.upsertUser({
+        openId: userInfo.openId,
+        name: userInfo.name || null,
+        email: userInfo.email ?? null,
+        loginMethod: userInfo.loginMethod ?? userInfo.platform ?? null,
+        lastSignedIn: new Date(),
+      });
+
+      const sessionToken = await sdk.createSessionToken(userInfo.openId, {
+        name: userInfo.name || "",
+        expiresInMs: ONE_YEAR_MS,
+      });
+
+      const cookieOptions = getSessionCookieOptions(req);
+      res.cookie(COOKIE_NAME, sessionToken, { ...cookieOptions, maxAge: ONE_YEAR_MS });
+
+      res.redirect(302, "/");
+    } catch (error) {
+      console.error("[OAuth] Callback failed", error);
+      res.status(500).json({ error: "OAuth callback failed" });
+    }
+  });
+}

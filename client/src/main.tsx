@@ -1,1 +1,81 @@
-aW1wb3J0IHsgdHJwYyB9IGZyb20gIkAvbGliL3RycGMiOwppbXBvcnQgeyBDT09LSUVfTkFNRSwgVU5BVVRIRURfRVJSX01TRyB9IGZyb20gJ0BzaGFyZWQvY29uc3QnOwppbXBvcnQgeyBRdWVyeUNsaWVudCwgUXVlcnlDbGllbnRQcm92aWRlciB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1xdWVyeSI7CmltcG9ydCB7IGh0dHBCYXRjaExpbmssIFRSUENDbGllbnRFcnJvciB9IGZyb20gIkB0cnBjL2NsaWVudCI7CmltcG9ydCB7IGNyZWF0ZVJvb3QgfSBmcm9tICJyZWFjdC1kb20vY2xpZW50IjsKaW1wb3J0IHN1cGVyanNvbiBmcm9tICJzdXBlcmpzb24iOwppbXBvcnQgQXBwIGZyb20gIi4vQXBwIjsKaW1wb3J0IHsgc3RhcnRMb2dpbiB9IGZyb20gIi4vY29uc3QiOwppbXBvcnQgIi4vaW5kZXguY3NzIjsKCmNvbnN0IHF1ZXJ5Q2xpZW50ID0gbmV3IFF1ZXJ5Q2xpZW50KCk7Cgpjb25zdCByZWRpcmVjdFRvTG9naW5JZlVuYXV0aG9yaXplZCA9IChlcnJvcjogdW5rbm93bikgPT4gewogIGlmICghKGVycm9yIGluc3RhbmNlb2YgVFJQQ0NsaWVudEVycm9yKSkgcmV0dXJuOwogIGlmICh0eXBlb2Ygd2luZG93ID09PSAidW5kZWZpbmVkIikgcmV0dXJuOwoKICBjb25zdCBpc1VuYXV0aG9yaXplZCA9IGVycm9yLm1lc3NhZ2UgPT09IFVOQVVUSEVEX0VSUl9NU0c7CgogIGlmICghaXNVbmF1dGhvcml6ZWQpIHJldHVybjsKCiAgc3RhcnRMb2dpbigpOwp9OwoKcXVlcnlDbGllbnQuZ2V0UXVlcnlDYWNoZSgpLnN1YnNjcmliZShldmVudCA9PiB7CiAgaWYgKGV2ZW50LnR5cGUgPT09ICJ1cGRhdGVkIiAmJiBldmVudC5hY3Rpb24udHlwZSA9PT0gImVycm9yIikgewogICAgY29uc3QgZXJyb3IgPSBldmVudC5xdWVyeS5zdGF0ZS5lcnJvcjsKICAgIHJlZGlyZWN0VG9Mb2dpbklmVW5hdXRob3JpemVkKGVycm9yKTsKICAgIGNvbnNvbGUuZXJyb3IoIltBUEkgUXVlcnkgRXJyb3JdIiwgZXJyb3IpOwogIH0KfSk7CgpxdWVyeUNsaWVudC5nZXRNdXRhdGlvbkNhY2hlKCkuc3Vic2NyaWJlKGV2ZW50ID0+IHsKICBpZiAoZXZlbnQudHlwZSA9PT0gInVwZGF0ZWQiICYmIGV2ZW50LmFjdGlvbi50eXBlID09PSAiZXJyb3IiKSB7CiAgICBjb25zdCBlcnJvciA9IGV2ZW50Lm11dGF0aW9uLnN0YXRlLmVycm9yOwogICAgcmVkaXJlY3RUb0xvZ2luSWZVbmF1dGhvcml6ZWQoZXJyb3IpOwogICAgY29uc29sZS5lcnJvcigiW0FQSSBNdXRhdGlvbiBFcnJvcl0iLCBlcnJvcik7CiAgfQp9KTsKCmNvbnN0IHRycGNDbGllbnQgPSB0cnBjLmNyZWF0ZUNsaWVudCh7CiAgbGlua3M6IFsKICAgIGh0dHBCYXRjaExpbmsoewogICAgICB1cmw6ICIvYXBpL3RycGMiLAogICAgICB0cmFuc2Zvcm1lcjogc3VwZXJqc29uLAogICAgICBoZWFkZXJzKCkgewogICAgICAgIC8vIFByZXZpZXcgYXV0by1sb2dpbiBmYWxsYmFjazogd2hlbiB0aGUgYnJvd3NlciBibG9ja3MgaWZyYW1lIGNvb2tpZXMKICAgICAgICAvLyAoU2FmYXJpIElUUCAvIHByaXZhdGUgYnJvd3NpbmcgLyBXZWJWaWV3KSwgdGhlIHJ1bnRpbWUgbWlycm9ycyB0aGUKICAgICAgICAvLyBzZXNzaW9uIGludG8gc2Vzc2lvblN0b3JhZ2Ugc28gd2UgY2FuIGZvcndhcmQgaXQgYXMgYSBCZWFyZXIgdG9rZW4uCiAgICAgICAgLy8gVGhlIHJlZ3VsYXIgT0F1dGggY29va2llIGZsb3cga2VlcHMgd29ya2luZyBhbmQgdGFrZXMgcHJpb3JpdHkgc2VydmVyLXNpZGUuCiAgICAgICAgdHJ5IHsKICAgICAgICAgIGNvbnN0IHJhdyA9IHNlc3Npb25TdG9yYWdlLmdldEl0ZW0oIm1hbnVzLWNvb2tpZSIpOwogICAgICAgICAgaWYgKHJhdykgewogICAgICAgICAgICBjb25zdCBwcmVmaXggPSBgJHtDT09LSUVfTkFNRX09YDsKICAgICAgICAgICAgY29uc3QgcGFpciA9IHJhdy5zcGxpdCgiOyIpLmZpbmQocyA9PiBzLnRyaW0oKS5zdGFydHNXaXRoKHByZWZpeCkpOwogICAgICAgICAgICBjb25zdCB0b2tlbiA9IHBhaXI/LnRyaW0oKS5zbGljZShwcmVmaXgubGVuZ3RoKTsKICAgICAgICAgICAgaWYgKHRva2VuKSB7CiAgICAgICAgICAgICAgcmV0dXJuIHsgQXV0aG9yaXphdGlvbjogYEJlYXJlciAke3Rva2VufWAgfTsKICAgICAgICAgICAgfQogICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggewogICAgICAgICAgLy8gc2Vzc2lvblN0b3JhZ2UgdW5hdmFpbGFibGUKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHt9OwogICAgICB9LAogICAgICBmZXRjaChpbnB1dCwgaW5pdCkgewogICAgICAgIHJldHVybiBnbG9iYWxUaGlzLmZldGNoKGlucHV0LCB7CiAgICAgICAgICAuLi4oaW5pdCA/PyB7fSksCiAgICAgICAgICBjcmVkZW50aWFsczogImluY2x1ZGUiLAogICAgICAgIH0pOwogICAgICB9LAogICAgfSksCiAgXSwKfSk7CgpjcmVhdGVSb290KGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJyb290IikhKS5yZW5kZXIoCiAgPHRycGMuUHJvdmlkZXIgY2xpZW50PXt0cnBjQ2xpZW50fSBxdWVyeUNsaWVudD17cXVlcnlDbGllbnR9PgogICAgPFF1ZXJ5Q2xpZW50UHJvdmlkZXIgY2xpZW50PXtxdWVyeUNsaWVudH0+CiAgICAgIDxBcHAgLz4KICAgIDwvUXVlcnlDbGllbnRQcm92aWRlcj4KICA8L3RycGMuUHJvdmlkZXI+Cik7Cg==
+import { trpc } from "@/lib/trpc";
+import { COOKIE_NAME, UNAUTHED_ERR_MSG } from '@shared/const';
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { httpBatchLink, TRPCClientError } from "@trpc/client";
+import { createRoot } from "react-dom/client";
+import superjson from "superjson";
+import App from "./App";
+import { startLogin } from "./const";
+import "./index.css";
+
+const queryClient = new QueryClient();
+
+const redirectToLoginIfUnauthorized = (error: unknown) => {
+  if (!(error instanceof TRPCClientError)) return;
+  if (typeof window === "undefined") return;
+
+  const isUnauthorized = error.message === UNAUTHED_ERR_MSG;
+
+  if (!isUnauthorized) return;
+
+  startLogin();
+};
+
+queryClient.getQueryCache().subscribe(event => {
+  if (event.type === "updated" && event.action.type === "error") {
+    const error = event.query.state.error;
+    redirectToLoginIfUnauthorized(error);
+    console.error("[API Query Error]", error);
+  }
+});
+
+queryClient.getMutationCache().subscribe(event => {
+  if (event.type === "updated" && event.action.type === "error") {
+    const error = event.mutation.state.error;
+    redirectToLoginIfUnauthorized(error);
+    console.error("[API Mutation Error]", error);
+  }
+});
+
+const trpcClient = trpc.createClient({
+  links: [
+    httpBatchLink({
+      url: "/api/trpc",
+      transformer: superjson,
+      headers() {
+        // Preview auto-login fallback: when the browser blocks iframe cookies
+        // (Safari ITP / private browsing / WebView), the runtime mirrors the
+        // session into sessionStorage so we can forward it as a Bearer token.
+        // The regular OAuth cookie flow keeps working and takes priority server-side.
+        try {
+          const raw = sessionStorage.getItem("manus-cookie");
+          if (raw) {
+            const prefix = `${COOKIE_NAME}=`;
+            const pair = raw.split(";").find(s => s.trim().startsWith(prefix));
+            const token = pair?.trim().slice(prefix.length);
+            if (token) {
+              return { Authorization: `Bearer ${token}` };
+            }
+          }
+        } catch {
+          // sessionStorage unavailable
+        }
+        return {};
+      },
+      fetch(input, init) {
+        return globalThis.fetch(input, {
+          ...(init ?? {}),
+          credentials: "include",
+        });
+      },
+    }),
+  ],
+});
+
+createRoot(document.getElementById("root")!).render(
+  <trpc.Provider client={trpcClient} queryClient={queryClient}>
+    <QueryClientProvider client={queryClient}>
+      <App />
+    </QueryClientProvider>
+  </trpc.Provider>
+);

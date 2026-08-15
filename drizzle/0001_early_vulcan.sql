@@ -1,1 +1,18 @@
-Q1JFQVRFIFRBQkxFIGBtZW1iZXJPcmRlcnNgICgKCWBpZGAgaW50IEFVVE9fSU5DUkVNRU5UIE5PVCBOVUxMLAoJYHVzZXJJZGAgaW50IE5PVCBOVUxMLAoJYHBsYW5gIGVudW0oJ2FubnVhbCcsJ2xpZmV0aW1lJykgTk9UIE5VTEwsCglgZnVsZmlsbG1lbnRTdGF0dXNgIGVudW0oJ3BhaWQnLCdyZWZ1bmRlZCcsJ3ZvaWQnKSBOT1QgTlVMTCBERUZBVUxUICdwYWlkJywKCWBzdHJpcGVDaGVja291dFNlc3Npb25JZGAgdmFyY2hhcigyNTUpIE5PVCBOVUxMLAoJYHN0cmlwZVBheW1lbnRJbnRlbnRJZGAgdmFyY2hhcigyNTUpLAoJYHN0cmlwZVN1YnNjcmlwdGlvbklkYCB2YXJjaGFyKDI1NSksCglgY3JlYXRlZEF0YCB0aW1lc3RhbXAgTk9UIE5VTEwgREVGQVVMVCAobm93KCkpLAoJYHVwZGF0ZWRBdGAgdGltZXN0YW1wIE5PVCBOVUxMIERFRkFVTFQgKG5vdygpKSBPTiBVUERBVEUgQ1VSUkVOVF9USU1FU1RBTVAsCglDT05TVFJBSU5UIGBtZW1iZXJPcmRlcnNfaWRgIFBSSU1BUlkgS0VZKGBpZGApLAoJQ09OU1RSQUlOVCBgbWVtYmVyT3JkZXJzX3N0cmlwZUNoZWNrb3V0U2Vzc2lvbklkX3VuaXF1ZWAgVU5JUVVFKGBzdHJpcGVDaGVja291dFNlc3Npb25JZGApLAoJQ09OU1RSQUlOVCBgbWVtYmVyT3JkZXJzX3N0cmlwZVBheW1lbnRJbnRlbnRJZF91bmlxdWVgIFVOSVFVRShgc3RyaXBlUGF5bWVudEludGVudElkYCksCglDT05TVFJBSU5UIGBtZW1iZXJPcmRlcnNfc3RyaXBlU3Vic2NyaXB0aW9uSWRfdW5pcXVlYCBVTklRVUUoYHN0cmlwZVN1YnNjcmlwdGlvbklkYCkKKTsKLS0+IHN0YXRlbWVudC1icmVha3BvaW50CkFMVEVSIFRBQkxFIGBtZW1iZXJPcmRlcnNgIEFERCBDT05TVFJBSU5UIGBtZW1iZXJPcmRlcnNfdXNlcklkX3VzZXJzX2lkX2ZrYCBGT1JFSUdOIEtFWSAoYHVzZXJJZGApIFJFRkVSRU5DRVMgYHVzZXJzYChgaWRgKSBPTiBERUxFVEUgbm8gYWN0aW9uIE9OIFVQREFURSBubyBhY3Rpb247LS0+IHN0YXRlbWVudC1icmVha3BvaW50CkNSRUFURSBJTkRFWCBgbWVtYmVyX29yZGVyX3VzZXJfc3RhdHVzX2lkeGAgT04gYG1lbWJlck9yZGVyc2AgKGB1c2VySWRgLGBmdWxmaWxsbWVudFN0YXR1c2ApOw==
+CREATE TABLE `memberOrders` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`userId` int NOT NULL,
+	`plan` enum('annual','lifetime') NOT NULL,
+	`fulfillmentStatus` enum('paid','refunded','void') NOT NULL DEFAULT 'paid',
+	`stripeCheckoutSessionId` varchar(255) NOT NULL,
+	`stripePaymentIntentId` varchar(255),
+	`stripeSubscriptionId` varchar(255),
+	`createdAt` timestamp NOT NULL DEFAULT (now()),
+	`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,
+	CONSTRAINT `memberOrders_id` PRIMARY KEY(`id`),
+	CONSTRAINT `memberOrders_stripeCheckoutSessionId_unique` UNIQUE(`stripeCheckoutSessionId`),
+	CONSTRAINT `memberOrders_stripePaymentIntentId_unique` UNIQUE(`stripePaymentIntentId`),
+	CONSTRAINT `memberOrders_stripeSubscriptionId_unique` UNIQUE(`stripeSubscriptionId`)
+);
+--> statement-breakpoint
+ALTER TABLE `memberOrders` ADD CONSTRAINT `memberOrders_userId_users_id_fk` FOREIGN KEY (`userId`) REFERENCES `users`(`id`) ON DELETE no action ON UPDATE no action;--> statement-breakpoint
+CREATE INDEX `member_order_user_status_idx` ON `memberOrders` (`userId`,`fulfillmentStatus`);

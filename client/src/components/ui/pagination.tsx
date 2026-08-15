@@ -1,1 +1,127 @@
-aW1wb3J0ICogYXMgUmVhY3QgZnJvbSAicmVhY3QiOwppbXBvcnQgewogIENoZXZyb25MZWZ0SWNvbiwKICBDaGV2cm9uUmlnaHRJY29uLAogIE1vcmVIb3Jpem9udGFsSWNvbiwKfSBmcm9tICJsdWNpZGUtcmVhY3QiOwoKaW1wb3J0IHsgY24gfSBmcm9tICJAL2xpYi91dGlscyI7CmltcG9ydCB7IEJ1dHRvbiwgYnV0dG9uVmFyaWFudHMgfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvYnV0dG9uIjsKCmZ1bmN0aW9uIFBhZ2luYXRpb24oeyBjbGFzc05hbWUsIC4uLnByb3BzIH06IFJlYWN0LkNvbXBvbmVudFByb3BzPCJuYXYiPikgewogIHJldHVybiAoCiAgICA8bmF2CiAgICAgIHJvbGU9Im5hdmlnYXRpb24iCiAgICAgIGFyaWEtbGFiZWw9InBhZ2luYXRpb24iCiAgICAgIGRhdGEtc2xvdD0icGFnaW5hdGlvbiIKICAgICAgY2xhc3NOYW1lPXtjbigibXgtYXV0byBmbGV4IHctZnVsbCBqdXN0aWZ5LWNlbnRlciIsIGNsYXNzTmFtZSl9CiAgICAgIHsuLi5wcm9wc30KICAgIC8+CiAgKTsKfQoKZnVuY3Rpb24gUGFnaW5hdGlvbkNvbnRlbnQoewogIGNsYXNzTmFtZSwKICAuLi5wcm9wcwp9OiBSZWFjdC5Db21wb25lbnRQcm9wczwidWwiPikgewogIHJldHVybiAoCiAgICA8dWwKICAgICAgZGF0YS1zbG90PSJwYWdpbmF0aW9uLWNvbnRlbnQiCiAgICAgIGNsYXNzTmFtZT17Y24oImZsZXggZmxleC1yb3cgaXRlbXMtY2VudGVyIGdhcC0xIiwgY2xhc3NOYW1lKX0KICAgICAgey4uLnByb3BzfQogICAgLz4KICApOwp9CgpmdW5jdGlvbiBQYWdpbmF0aW9uSXRlbSh7IC4uLnByb3BzIH06IFJlYWN0LkNvbXBvbmVudFByb3BzPCJsaSI+KSB7CiAgcmV0dXJuIDxsaSBkYXRhLXNsb3Q9InBhZ2luYXRpb24taXRlbSIgey4uLnByb3BzfSAvPjsKfQoKdHlwZSBQYWdpbmF0aW9uTGlua1Byb3BzID0gewogIGlzQWN0aXZlPzogYm9vbGVhbjsKfSAmIFBpY2s8UmVhY3QuQ29tcG9uZW50UHJvcHM8dHlwZW9mIEJ1dHRvbj4sICJzaXplIj4gJgogIFJlYWN0LkNvbXBvbmVudFByb3BzPCJhIj47CgpmdW5jdGlvbiBQYWdpbmF0aW9uTGluayh7CiAgY2xhc3NOYW1lLAogIGlzQWN0aXZlLAogIHNpemUgPSAiaWNvbiIsCiAgLi4ucHJvcHMKfTogUGFnaW5hdGlvbkxpbmtQcm9wcykgewogIHJldHVybiAoCiAgICA8YQogICAgICBhcmlhLWN1cnJlbnQ9e2lzQWN0aXZlID8gInBhZ2UiIDogdW5kZWZpbmVkfQogICAgICBkYXRhLXNsb3Q9InBhZ2luYXRpb24tbGluayIKICAgICAgZGF0YS1hY3RpdmU9e2lzQWN0aXZlfQogICAgICBjbGFzc05hbWU9e2NuKAogICAgICAgIGJ1dHRvblZhcmlhbnRzKHsKICAgICAgICAgIHZhcmlhbnQ6IGlzQWN0aXZlID8gIm91dGxpbmUiIDogImdob3N0IiwKICAgICAgICAgIHNpemUsCiAgICAgICAgfSksCiAgICAgICAgY2xhc3NOYW1lCiAgICAgICl9CiAgICAgIHsuLi5wcm9wc30KICAgIC8+CiAgKTsKfQoKZnVuY3Rpb24gUGFnaW5hdGlvblByZXZpb3VzKHsKICBjbGFzc05hbWUsCiAgLi4ucHJvcHMKfTogUmVhY3QuQ29tcG9uZW50UHJvcHM8dHlwZW9mIFBhZ2luYXRpb25MaW5rPikgewogIHJldHVybiAoCiAgICA8UGFnaW5hdGlvbkxpbmsKICAgICAgYXJpYS1sYWJlbD0iR28gdG8gcHJldmlvdXMgcGFnZSIKICAgICAgc2l6ZT0iZGVmYXVsdCIKICAgICAgY2xhc3NOYW1lPXtjbigiZ2FwLTEgcHgtMi41IHNtOnBsLTIuNSIsIGNsYXNzTmFtZSl9CiAgICAgIHsuLi5wcm9wc30KICAgID4KICAgICAgPENoZXZyb25MZWZ0SWNvbiAvPgogICAgICA8c3BhbiBjbGFzc05hbWU9ImhpZGRlbiBzbTpibG9jayI+UHJldmlvdXM8L3NwYW4+CiAgICA8L1BhZ2luYXRpb25MaW5rPgogICk7Cn0KCmZ1bmN0aW9uIFBhZ2luYXRpb25OZXh0KHsKICBjbGFzc05hbWUsCiAgLi4ucHJvcHMKfTogUmVhY3QuQ29tcG9uZW50UHJvcHM8dHlwZW9mIFBhZ2luYXRpb25MaW5rPikgewogIHJldHVybiAoCiAgICA8UGFnaW5hdGlvbkxpbmsKICAgICAgYXJpYS1sYWJlbD0iR28gdG8gbmV4dCBwYWdlIgogICAgICBzaXplPSJkZWZhdWx0IgogICAgICBjbGFzc05hbWU9e2NuKCJnYXAtMSBweC0yLjUgc206cHItMi41IiwgY2xhc3NOYW1lKX0KICAgICAgey4uLnByb3BzfQogICAgPgogICAgICA8c3BhbiBjbGFzc05hbWU9ImhpZGRlbiBzbTpibG9jayI+TmV4dDwvc3Bhbj4KICAgICAgPENoZXZyb25SaWdodEljb24gLz4KICAgIDwvUGFnaW5hdGlvbkxpbms+CiAgKTsKfQoKZnVuY3Rpb24gUGFnaW5hdGlvbkVsbGlwc2lzKHsKICBjbGFzc05hbWUsCiAgLi4ucHJvcHMKfTogUmVhY3QuQ29tcG9uZW50UHJvcHM8InNwYW4iPikgewogIHJldHVybiAoCiAgICA8c3BhbgogICAgICBhcmlhLWhpZGRlbgogICAgICBkYXRhLXNsb3Q9InBhZ2luYXRpb24tZWxsaXBzaXMiCiAgICAgIGNsYXNzTmFtZT17Y24oImZsZXggc2l6ZS05IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciIsIGNsYXNzTmFtZSl9CiAgICAgIHsuLi5wcm9wc30KICAgID4KICAgICAgPE1vcmVIb3Jpem9udGFsSWNvbiBjbGFzc05hbWU9InNpemUtNCIgLz4KICAgICAgPHNwYW4gY2xhc3NOYW1lPSJzci1vbmx5Ij5Nb3JlIHBhZ2VzPC9zcGFuPgogICAgPC9zcGFuPgogICk7Cn0KCmV4cG9ydCB7CiAgUGFnaW5hdGlvbiwKICBQYWdpbmF0aW9uQ29udGVudCwKICBQYWdpbmF0aW9uTGluaywKICBQYWdpbmF0aW9uSXRlbSwKICBQYWdpbmF0aW9uUHJldmlvdXMsCiAgUGFnaW5hdGlvbk5leHQsCiAgUGFnaW5hdGlvbkVsbGlwc2lzLAp9Owo=
+import * as React from "react";
+import {
+  ChevronLeftIcon,
+  ChevronRightIcon,
+  MoreHorizontalIcon,
+} from "lucide-react";
+
+import { cn } from "@/lib/utils";
+import { Button, buttonVariants } from "@/components/ui/button";
+
+function Pagination({ className, ...props }: React.ComponentProps<"nav">) {
+  return (
+    <nav
+      role="navigation"
+      aria-label="pagination"
+      data-slot="pagination"
+      className={cn("mx-auto flex w-full justify-center", className)}
+      {...props}
+    />
+  );
+}
+
+function PaginationContent({
+  className,
+  ...props
+}: React.ComponentProps<"ul">) {
+  return (
+    <ul
+      data-slot="pagination-content"
+      className={cn("flex flex-row items-center gap-1", className)}
+      {...props}
+    />
+  );
+}
+
+function PaginationItem({ ...props }: React.ComponentProps<"li">) {
+  return <li data-slot="pagination-item" {...props} />;
+}
+
+type PaginationLinkProps = {
+  isActive?: boolean;
+} & Pick<React.ComponentProps<typeof Button>, "size"> &
+  React.ComponentProps<"a">;
+
+function PaginationLink({
+  className,
+  isActive,
+  size = "icon",
+  ...props
+}: PaginationLinkProps) {
+  return (
+    <a
+      aria-current={isActive ? "page" : undefined}
+      data-slot="pagination-link"
+      data-active={isActive}
+      className={cn(
+        buttonVariants({
+          variant: isActive ? "outline" : "ghost",
+          size,
+        }),
+        className
+      )}
+      {...props}
+    />
+  );
+}
+
+function PaginationPrevious({
+  className,
+  ...props
+}: React.ComponentProps<typeof PaginationLink>) {
+  return (
+    <PaginationLink
+      aria-label="Go to previous page"
+      size="default"
+      className={cn("gap-1 px-2.5 sm:pl-2.5", className)}
+      {...props}
+    >
+      <ChevronLeftIcon />
+      <span className="hidden sm:block">Previous</span>
+    </PaginationLink>
+  );
+}
+
+function PaginationNext({
+  className,
+  ...props
+}: React.ComponentProps<typeof PaginationLink>) {
+  return (
+    <PaginationLink
+      aria-label="Go to next page"
+      size="default"
+      className={cn("gap-1 px-2.5 sm:pr-2.5", className)}
+      {...props}
+    >
+      <span className="hidden sm:block">Next</span>
+      <ChevronRightIcon />
+    </PaginationLink>
+  );
+}
+
+function PaginationEllipsis({
+  className,
+  ...props
+}: React.ComponentProps<"span">) {
+  return (
+    <span
+      aria-hidden
+      data-slot="pagination-ellipsis"
+      className={cn("flex size-9 items-center justify-center", className)}
+      {...props}
+    >
+      <MoreHorizontalIcon className="size-4" />
+      <span className="sr-only">More pages</span>
+    </span>
+  );
+}
+
+export {
+  Pagination,
+  PaginationContent,
+  PaginationLink,
+  PaginationItem,
+  PaginationPrevious,
+  PaginationNext,
+  PaginationEllipsis,
+};

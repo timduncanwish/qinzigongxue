@@ -1,1 +1,16 @@
-aW1wb3J0IHsgTG9hZGVyMkljb24gfSBmcm9tICJsdWNpZGUtcmVhY3QiOwoKaW1wb3J0IHsgY24gfSBmcm9tICJAL2xpYi91dGlscyI7CgpmdW5jdGlvbiBTcGlubmVyKHsgY2xhc3NOYW1lLCAuLi5wcm9wcyB9OiBSZWFjdC5Db21wb25lbnRQcm9wczwic3ZnIj4pIHsKICByZXR1cm4gKAogICAgPExvYWRlcjJJY29uCiAgICAgIHJvbGU9InN0YXR1cyIKICAgICAgYXJpYS1sYWJlbD0iTG9hZGluZyIKICAgICAgY2xhc3NOYW1lPXtjbigic2l6ZS00IGFuaW1hdGUtc3BpbiIsIGNsYXNzTmFtZSl9CiAgICAgIHsuLi5wcm9wc30KICAgIC8+CiAgKTsKfQoKZXhwb3J0IHsgU3Bpbm5lciB9Owo=
+import { Loader2Icon } from "lucide-react";
+
+import { cn } from "@/lib/utils";
+
+function Spinner({ className, ...props }: React.ComponentProps<"svg">) {
+  return (
+    <Loader2Icon
+      role="status"
+      aria-label="Loading"
+      className={cn("size-4 animate-spin", className)}
+      {...props}
+    />
+  );
+}
+
+export { Spinner };

@@ -1,1 +1,45 @@
-aW1wb3J0IHsgTk9UX0FETUlOX0VSUl9NU0csIFVOQVVUSEVEX0VSUl9NU0cgfSBmcm9tICdAc2hhcmVkL2NvbnN0JzsKaW1wb3J0IHsgaW5pdFRSUEMsIFRSUENFcnJvciB9IGZyb20gIkB0cnBjL3NlcnZlciI7CmltcG9ydCBzdXBlcmpzb24gZnJvbSAic3VwZXJqc29uIjsKaW1wb3J0IHR5cGUgeyBUcnBjQ29udGV4dCB9IGZyb20gIi4vY29udGV4dCI7Cgpjb25zdCB0ID0gaW5pdFRSUEMuY29udGV4dDxUcnBjQ29udGV4dD4oKS5jcmVhdGUoewogIHRyYW5zZm9ybWVyOiBzdXBlcmpzb24sCn0pOwoKZXhwb3J0IGNvbnN0IHJvdXRlciA9IHQucm91dGVyOwpleHBvcnQgY29uc3QgcHVibGljUHJvY2VkdXJlID0gdC5wcm9jZWR1cmU7Cgpjb25zdCByZXF1aXJlVXNlciA9IHQubWlkZGxld2FyZShhc3luYyBvcHRzID0+IHsKICBjb25zdCB7IGN0eCwgbmV4dCB9ID0gb3B0czsKCiAgaWYgKCFjdHgudXNlcikgewogICAgdGhyb3cgbmV3IFRSUENFcnJvcih7IGNvZGU6ICJVTkFVVEhPUklaRUQiLCBtZXNzYWdlOiBVTkFVVEhFRF9FUlJfTVNHIH0pOwogIH0KCiAgcmV0dXJuIG5leHQoewogICAgY3R4OiB7CiAgICAgIC4uLmN0eCwKICAgICAgdXNlcjogY3R4LnVzZXIsCiAgICB9LAogIH0pOwp9KTsKCmV4cG9ydCBjb25zdCBwcm90ZWN0ZWRQcm9jZWR1cmUgPSB0LnByb2NlZHVyZS51c2UocmVxdWlyZVVzZXIpOwoKZXhwb3J0IGNvbnN0IGFkbWluUHJvY2VkdXJlID0gdC5wcm9jZWR1cmUudXNlKAogIHQubWlkZGxld2FyZShhc3luYyBvcHRzID0+IHsKICAgIGNvbnN0IHsgY3R4LCBuZXh0IH0gPSBvcHRzOwoKICAgIGlmICghY3R4LnVzZXIgfHwgY3R4LnVzZXIucm9sZSAhPT0gJ2FkbWluJykgewogICAgICB0aHJvdyBuZXcgVFJQQ0Vycm9yKHsgY29kZTogIkZPUkJJRERFTiIsIG1lc3NhZ2U6IE5PVF9BRE1JTl9FUlJfTVNHIH0pOwogICAgfQoKICAgIHJldHVybiBuZXh0KHsKICAgICAgY3R4OiB7CiAgICAgICAgLi4uY3R4LAogICAgICAgIHVzZXI6IGN0eC51c2VyLAogICAgICB9LAogICAgfSk7CiAgfSksCik7Cg==
+import { NOT_ADMIN_ERR_MSG, UNAUTHED_ERR_MSG } from '@shared/const';
+import { initTRPC, TRPCError } from "@trpc/server";
+import superjson from "superjson";
+import type { TrpcContext } from "./context";
+
+const t = initTRPC.context<TrpcContext>().create({
+  transformer: superjson,
+});
+
+export const router = t.router;
+export const publicProcedure = t.procedure;
+
+const requireUser = t.middleware(async opts => {
+  const { ctx, next } = opts;
+
+  if (!ctx.user) {
+    throw new TRPCError({ code: "UNAUTHORIZED", message: UNAUTHED_ERR_MSG });
+  }
+
+  return next({
+    ctx: {
+      ...ctx,
+      user: ctx.user,
+    },
+  });
+});
+
+export const protectedProcedure = t.procedure.use(requireUser);
+
+export const adminProcedure = t.procedure.use(
+  t.middleware(async opts => {
+    const { ctx, next } = opts;
+
+    if (!ctx.user || ctx.user.role !== 'admin') {
+      throw new TRPCError({ code: "FORBIDDEN", message: NOT_ADMIN_ERR_MSG });
+    }
+
+    return next({
+      ctx: {
+        ...ctx,
+        user: ctx.user,
+      },
+    });
+  }),
+);

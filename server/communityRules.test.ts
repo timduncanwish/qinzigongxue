@@ -1,1 +1,27 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICJ2aXRlc3QiOwppbXBvcnQgeyBjYWxjdWxhdGVOZXh0U3RyZWFrLCBjYW5BY2NlcHRFdmVudFJlZ2lzdHJhdGlvbiwgaGFzTWVtYmVyQWNjZXNzIH0gZnJvbSAiLi9jb21tdW5pdHlSdWxlcyI7CgpkZXNjcmliZSgibWVtYmVyIGFjY2VzcyBydWxlcyIsICgpID0+IHsKICBpdCgiYWxsb3dzIGxpZmV0aW1lIG1lbWJlcnNoaXAgYW5kIHVuZXhwaXJlZCBhbm51YWwgbWVtYmVyc2hpcCBvbmx5IiwgKCkgPT4gewogICAgY29uc3Qgbm93ID0gbmV3IERhdGUoIjIwMjYtMDgtMTNUMDA6MDA6MDAuMDAwWiIpOwogICAgZXhwZWN0KGhhc01lbWJlckFjY2Vzcyh7IHN0YXR1czogImFjdGl2ZSIsIHBsYW46ICJsaWZldGltZSIsIGV4cGlyZXNBdDogbnVsbCB9LCBub3cpKS50b0JlKHRydWUpOwogICAgZXhwZWN0KGhhc01lbWJlckFjY2Vzcyh7IHN0YXR1czogImFjdGl2ZSIsIHBsYW46ICJhbm51YWwiLCBleHBpcmVzQXQ6IG5ldyBEYXRlKCIyMDI2LTA5LTAxVDAwOjAwOjAwLjAwMFoiKSB9LCBub3cpKS50b0JlKHRydWUpOwogICAgZXhwZWN0KGhhc01lbWJlckFjY2Vzcyh7IHN0YXR1czogImFjdGl2ZSIsIHBsYW46ICJhbm51YWwiLCBleHBpcmVzQXQ6IG5ldyBEYXRlKCIyMDI2LTA4LTAxVDAwOjAwOjAwLjAwMFoiKSB9LCBub3cpKS50b0JlKGZhbHNlKTsKICAgIGV4cGVjdChoYXNNZW1iZXJBY2Nlc3MoeyBzdGF0dXM6ICJjYW5jZWxlZCIsIHBsYW46ICJsaWZldGltZSIsIGV4cGlyZXNBdDogbnVsbCB9LCBub3cpKS50b0JlKGZhbHNlKTsKICB9KTsKfSk7CgpkZXNjcmliZSgiY29tbXVuaXR5IGludGVyYWN0aW9uIHJ1bGVzIiwgKCkgPT4gewogIGl0KCJpbmNyZW1lbnRzIGEgc3RyZWFrIG9ubHkgZm9yIGNvbnNlY3V0aXZlIGNhbGVuZGFyIGRhdGVzIiwgKCkgPT4gewogICAgZXhwZWN0KGNhbGN1bGF0ZU5leHRTdHJlYWsoIjIwMjYtMDgtMTIiLCA0LCAiMjAyNi0wOC0xMyIpKS50b0JlKDUpOwogICAgZXhwZWN0KGNhbGN1bGF0ZU5leHRTdHJlYWsoIjIwMjYtMDgtMTAiLCA0LCAiMjAyNi0wOC0xMyIpKS50b0JlKDEpOwogICAgZXhwZWN0KGNhbGN1bGF0ZU5leHRTdHJlYWsodW5kZWZpbmVkLCB1bmRlZmluZWQsICIyMDI2LTA4LTEzIikpLnRvQmUoMSk7CiAgfSk7CgogIGl0KCJwcmV2ZW50cyBkdXBsaWNhdGUgYW5kIG92ZXItY2FwYWNpdHkgZXZlbnQgcmVnaXN0cmF0aW9ucyIsICgpID0+IHsKICAgIGV4cGVjdChjYW5BY2NlcHRFdmVudFJlZ2lzdHJhdGlvbih7IGNhcGFjaXR5OiAxMCwgcmVnaXN0ZXJlZENvdW50OiA5LCBhbHJlYWR5UmVnaXN0ZXJlZDogZmFsc2UgfSkpLnRvQmUodHJ1ZSk7CiAgICBleHBlY3QoY2FuQWNjZXB0RXZlbnRSZWdpc3RyYXRpb24oeyBjYXBhY2l0eTogMTAsIHJlZ2lzdGVyZWRDb3VudDogMTAsIGFscmVhZHlSZWdpc3RlcmVkOiBmYWxzZSB9KSkudG9CZShmYWxzZSk7CiAgICBleHBlY3QoY2FuQWNjZXB0RXZlbnRSZWdpc3RyYXRpb24oeyBjYXBhY2l0eTogMCwgcmVnaXN0ZXJlZENvdW50OiAyMDAsIGFscmVhZHlSZWdpc3RlcmVkOiBmYWxzZSB9KSkudG9CZSh0cnVlKTsKICAgIGV4cGVjdChjYW5BY2NlcHRFdmVudFJlZ2lzdHJhdGlvbih7IGNhcGFjaXR5OiAwLCByZWdpc3RlcmVkQ291bnQ6IDEsIGFscmVhZHlSZWdpc3RlcmVkOiB0cnVlIH0pKS50b0JlKGZhbHNlKTsKICB9KTsKfSk7Cg==
+import { describe, expect, it } from "vitest";
+import { calculateNextStreak, canAcceptEventRegistration, hasMemberAccess } from "./communityRules";
+
+describe("member access rules", () => {
+  it("allows lifetime membership and unexpired annual membership only", () => {
+    const now = new Date("2026-08-13T00:00:00.000Z");
+    expect(hasMemberAccess({ status: "active", plan: "lifetime", expiresAt: null }, now)).toBe(true);
+    expect(hasMemberAccess({ status: "active", plan: "annual", expiresAt: new Date("2026-09-01T00:00:00.000Z") }, now)).toBe(true);
+    expect(hasMemberAccess({ status: "active", plan: "annual", expiresAt: new Date("2026-08-01T00:00:00.000Z") }, now)).toBe(false);
+    expect(hasMemberAccess({ status: "canceled", plan: "lifetime", expiresAt: null }, now)).toBe(false);
+  });
+});
+
+describe("community interaction rules", () => {
+  it("increments a streak only for consecutive calendar dates", () => {
+    expect(calculateNextStreak("2026-08-12", 4, "2026-08-13")).toBe(5);
+    expect(calculateNextStreak("2026-08-10", 4, "2026-08-13")).toBe(1);
+    expect(calculateNextStreak(undefined, undefined, "2026-08-13")).toBe(1);
+  });
+
+  it("prevents duplicate and over-capacity event registrations", () => {
+    expect(canAcceptEventRegistration({ capacity: 10, registeredCount: 9, alreadyRegistered: false })).toBe(true);
+    expect(canAcceptEventRegistration({ capacity: 10, registeredCount: 10, alreadyRegistered: false })).toBe(false);
+    expect(canAcceptEventRegistration({ capacity: 0, registeredCount: 200, alreadyRegistered: false })).toBe(true);
+    expect(canAcceptEventRegistration({ capacity: 0, registeredCount: 1, alreadyRegistered: true })).toBe(false);
+  });
+});

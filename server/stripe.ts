@@ -1,1 +1,97 @@
-aW1wb3J0IHR5cGUgeyBFeHByZXNzLCBSZXF1ZXN0LCBSZXNwb25zZSB9IGZyb20gImV4cHJlc3MiOwppbXBvcnQgZXhwcmVzcyBmcm9tICJleHByZXNzIjsKaW1wb3J0IFN0cmlwZSBmcm9tICJzdHJpcGUiOwppbXBvcnQgeyBhY3RpdmF0ZU1lbWJlcnNoaXAsIGRlYWN0aXZhdGVTdWJzY3JpcHRpb24sIHJlY29yZE1lbWJlck9yZGVyIH0gZnJvbSAiLi9kYiI7CmltcG9ydCB7IEVOViB9IGZyb20gIi4vX2NvcmUvZW52IjsKaW1wb3J0IHsgTUVNQkVSU0hJUF9QUk9EVUNUUywgdHlwZSBNZW1iZXJzaGlwUGxhbiB9IGZyb20gIi4vcHJvZHVjdHMiOwoKY29uc3Qgc3RyaXBlID0gRU5WLnN0cmlwZVNlY3JldEtleSA/IG5ldyBTdHJpcGUoRU5WLnN0cmlwZVNlY3JldEtleSkgOiBudWxsOwoKZnVuY3Rpb24gcmVxdWlyZVN0cmlwZSgpIHsKICBpZiAoIXN0cmlwZSkgdGhyb3cgbmV3IEVycm9yKCLmlK/ku5jmnI3liqHlsJrmnKrphY3nva7vvIzor7flnKjpobnnm67mlK/ku5jorr7nva7kuK3lrozmiJAgU3RyaXBlIOmFjee9ruOAgiIpOwogIHJldHVybiBzdHJpcGU7Cn0KCmZ1bmN0aW9uIHN0cmlwZUlkKHZhbHVlOiBzdHJpbmcgfCBTdHJpcGUuUmVzcG9uc2U8U3RyaXBlLkN1c3RvbWVyPiB8IFN0cmlwZS5SZXNwb25zZTxTdHJpcGUuU3Vic2NyaXB0aW9uPiB8IFN0cmlwZS5SZXNwb25zZTxTdHJpcGUuUGF5bWVudEludGVudD4gfCBudWxsIHwgdW5kZWZpbmVkKSB7CiAgcmV0dXJuIHR5cGVvZiB2YWx1ZSA9PT0gInN0cmluZyIgPyB2YWx1ZSA6IHZhbHVlPy5pZCA/PyBudWxsOwp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gY3JlYXRlTWVtYmVyc2hpcENoZWNrb3V0KGlucHV0OiB7IHBsYW46IE1lbWJlcnNoaXBQbGFuOyB1c2VyOiB7IGlkOiBudW1iZXI7IG5hbWU6IHN0cmluZyB8IG51bGw7IGVtYWlsOiBzdHJpbmcgfCBudWxsIH07IG9yaWdpbjogc3RyaW5nIH0pIHsKICBjb25zdCBjbGllbnQgPSByZXF1aXJlU3RyaXBlKCk7CiAgY29uc3QgcHJvZHVjdCA9IE1FTUJFUlNISVBfUFJPRFVDVFNbaW5wdXQucGxhbl07CiAgY29uc3QgbWV0YWRhdGEgPSB7CiAgICB1c2VyX2lkOiBTdHJpbmcoaW5wdXQudXNlci5pZCksCiAgICBjdXN0b21lcl9lbWFpbDogaW5wdXQudXNlci5lbWFpbCA/PyAiIiwKICAgIGN1c3RvbWVyX25hbWU6IGlucHV0LnVzZXIubmFtZSA/PyAiIiwKICAgIG1lbWJlcnNoaXBfcGxhbjogaW5wdXQucGxhbiwKICB9OwogIGNvbnN0IHByaWNlRGF0YSA9IGlucHV0LnBsYW4gPT09ICJhbm51YWwiCiAgICA/IHsgY3VycmVuY3k6IHByb2R1Y3QuY3VycmVuY3ksIHByb2R1Y3RfZGF0YTogeyBuYW1lOiBwcm9kdWN0Lm5hbWUsIGRlc2NyaXB0aW9uOiBwcm9kdWN0LmRlc2NyaXB0aW9uIH0sIHVuaXRfYW1vdW50OiBwcm9kdWN0LnVuaXRBbW91bnQsIHJlY3VycmluZzogTUVNQkVSU0hJUF9QUk9EVUNUUy5hbm51YWwucmVjdXJyaW5nIH0KICAgIDogeyBjdXJyZW5jeTogcHJvZHVjdC5jdXJyZW5jeSwgcHJvZHVjdF9kYXRhOiB7IG5hbWU6IHByb2R1Y3QubmFtZSwgZGVzY3JpcHRpb246IHByb2R1Y3QuZGVzY3JpcHRpb24gfSwgdW5pdF9hbW91bnQ6IHByb2R1Y3QudW5pdEFtb3VudCB9OwogIGNvbnN0IHNlc3Npb24gPSBhd2FpdCBjbGllbnQuY2hlY2tvdXQuc2Vzc2lvbnMuY3JlYXRlKHsKICAgIG1vZGU6IGlucHV0LnBsYW4gPT09ICJhbm51YWwiID8gInN1YnNjcmlwdGlvbiIgOiAicGF5bWVudCIsCiAgICBjdXN0b21lcl9lbWFpbDogaW5wdXQudXNlci5lbWFpbCA/PyB1bmRlZmluZWQsCiAgICBjbGllbnRfcmVmZXJlbmNlX2lkOiBTdHJpbmcoaW5wdXQudXNlci5pZCksCiAgICBhbGxvd19wcm9tb3Rpb25fY29kZXM6IHRydWUsCiAgICBtZXRhZGF0YSwKICAgIGxpbmVfaXRlbXM6IFsKICAgICAgewogICAgICAgIHByaWNlX2RhdGE6IHByaWNlRGF0YSwKICAgICAgICBxdWFudGl0eTogMSwKICAgICAgfSwKICAgIF0sCiAgICAuLi4oaW5wdXQucGxhbiA9PT0gImFubnVhbCIgPyB7IHN1YnNjcmlwdGlvbl9kYXRhOiB7IG1ldGFkYXRhIH0gfSA6IHsgcGF5bWVudF9pbnRlbnRfZGF0YTogeyBtZXRhZGF0YSB9IH0pLAogICAgc3VjY2Vzc191cmw6IGAke2lucHV0Lm9yaWdpbn0vbWVtYmVyc2hpcD9jaGVja291dD1zdWNjZXNzYCwKICAgIGNhbmNlbF91cmw6IGAke2lucHV0Lm9yaWdpbn0vbWVtYmVyc2hpcD9jaGVja291dD1jYW5jZWxsZWRgLAogIH0pOwogIGlmICghc2Vzc2lvbi51cmwpIHRocm93IG5ldyBFcnJvcigi5pSv5LuY6ZO+5o6l55Sf5oiQ5aSx6LSl77yM6K+356iN5ZCO6YeN6K+V44CCIik7CiAgcmV0dXJuIHNlc3Npb24udXJsOwp9Cgphc3luYyBmdW5jdGlvbiBhY3RpdmF0ZUZyb21DaGVja291dChzZXNzaW9uOiBTdHJpcGUuQ2hlY2tvdXQuU2Vzc2lvbikgewogIGNvbnN0IGNsaWVudCA9IHJlcXVpcmVTdHJpcGUoKTsKICBjb25zdCByYXdVc2VySWQgPSBzZXNzaW9uLm1ldGFkYXRhPy51c2VyX2lkID8/IHNlc3Npb24uY2xpZW50X3JlZmVyZW5jZV9pZDsKICBjb25zdCBwbGFuID0gc2Vzc2lvbi5tZXRhZGF0YT8ubWVtYmVyc2hpcF9wbGFuIGFzIE1lbWJlcnNoaXBQbGFuIHwgdW5kZWZpbmVkOwogIGlmICghcmF3VXNlcklkIHx8ICFwbGFuIHx8ICFbImFubnVhbCIsICJsaWZldGltZSJdLmluY2x1ZGVzKHBsYW4pKSByZXR1cm47CiAgbGV0IGV4cGlyZXNBdDogRGF0ZSB8IG51bGwgPSBudWxsOwogIGNvbnN0IHN1YnNjcmlwdGlvbklkID0gc3RyaXBlSWQoc2Vzc2lvbi5zdWJzY3JpcHRpb24gYXMgc3RyaW5nIHwgbnVsbCk7CiAgaWYgKHBsYW4gPT09ICJhbm51YWwiICYmIHN1YnNjcmlwdGlvbklkKSB7CiAgICBjb25zdCBzdWJzY3JpcHRpb24gPSBhd2FpdCBjbGllbnQuc3Vic2NyaXB0aW9ucy5yZXRyaWV2ZShzdWJzY3JpcHRpb25JZCk7CiAgICBjb25zdCBjdXJyZW50UGVyaW9kRW5kID0gKHN1YnNjcmlwdGlvbiBhcyB1bmtub3duIGFzIHsgY3VycmVudF9wZXJpb2RfZW5kPzogbnVtYmVyIH0pLmN1cnJlbnRfcGVyaW9kX2VuZDsKICAgIGV4cGlyZXNBdCA9IGN1cnJlbnRQZXJpb2RFbmQgPyBuZXcgRGF0ZShjdXJyZW50UGVyaW9kRW5kICogMTAwMCkgOiBuZXcgRGF0ZShEYXRlLm5vdygpICsgMzY1ICogODZfNDAwXzAwMCk7CiAgfQogIGF3YWl0IGFjdGl2YXRlTWVtYmVyc2hpcCh7CiAgICB1c2VySWQ6IE51bWJlcihyYXdVc2VySWQpLAogICAgcGxhbiwKICAgIHN0cmlwZUN1c3RvbWVySWQ6IHN0cmlwZUlkKHNlc3Npb24uY3VzdG9tZXIgYXMgc3RyaW5nIHwgbnVsbCksCiAgICBzdHJpcGVTdWJzY3JpcHRpb25JZDogc3Vic2NyaXB0aW9uSWQsCiAgICBzdHJpcGVQYXltZW50SW50ZW50SWQ6IHN0cmlwZUlkKHNlc3Npb24ucGF5bWVudF9pbnRlbnQgYXMgc3RyaW5nIHwgbnVsbCksCiAgICBzdHJpcGVDaGVja291dFNlc3Npb25JZDogc2Vzc2lvbi5pZCwKICAgIGV4cGlyZXNBdCwKICB9KTsKICBhd2FpdCByZWNvcmRNZW1iZXJPcmRlcih7CiAgICB1c2VySWQ6IE51bWJlcihyYXdVc2VySWQpLAogICAgcGxhbiwKICAgIHN0cmlwZUNoZWNrb3V0U2Vzc2lvbklkOiBzZXNzaW9uLmlkLAogICAgc3RyaXBlUGF5bWVudEludGVudElkOiBzdHJpcGVJZChzZXNzaW9uLnBheW1lbnRfaW50ZW50IGFzIHN0cmluZyB8IG51bGwpLAogICAgc3RyaXBlU3Vic2NyaXB0aW9uSWQ6IHN1YnNjcmlwdGlvbklkLAogIH0pOwp9CgpleHBvcnQgZnVuY3Rpb24gcmVnaXN0ZXJTdHJpcGVXZWJob29rKGFwcDogRXhwcmVzcykgewogIGFwcC5wb3N0KCIvYXBpL3N0cmlwZS93ZWJob29rIiwgZXhwcmVzcy5yYXcoeyB0eXBlOiAiYXBwbGljYXRpb24vanNvbiIgfSksIGFzeW5jIChyZXE6IFJlcXVlc3QsIHJlczogUmVzcG9uc2UpID0+IHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IGNsaWVudCA9IHJlcXVpcmVTdHJpcGUoKTsKICAgICAgY29uc3Qgc2lnbmF0dXJlID0gcmVxLmhlYWRlcnNbInN0cmlwZS1zaWduYXR1cmUiXTsKICAgICAgaWYgKCFzaWduYXR1cmUgfHwgQXJyYXkuaXNBcnJheShzaWduYXR1cmUpIHx8ICFFTlYuc3RyaXBlV2ViaG9va1NlY3JldCkgcmV0dXJuIHJlcy5zdGF0dXMoNDAwKS5qc29uKHsgZXJyb3I6ICLnvLrlsJHmlK/ku5jnrb7lkI3jgIIiIH0pOwogICAgICBjb25zdCBldmVudCA9IGNsaWVudC53ZWJob29rcy5jb25zdHJ1Y3RFdmVudChyZXEuYm9keSwgc2lnbmF0dXJlLCBFTlYuc3RyaXBlV2ViaG9va1NlY3JldCk7CiAgICAgIGlmIChldmVudC5pZC5zdGFydHNXaXRoKCJldnRfdGVzdF8iKSkgewogICAgICAgIGNvbnNvbGUubG9nKCJbV2ViaG9va10gVGVzdCBldmVudCBkZXRlY3RlZCwgcmV0dXJuaW5nIHZlcmlmaWNhdGlvbiByZXNwb25zZSIpOwogICAgICAgIHJldHVybiByZXMuanNvbih7IHZlcmlmaWVkOiB0cnVlIH0pOwogICAgICB9CiAgICAgIGNvbnNvbGUubG9nKCJbV2ViaG9va10iLCBldmVudC50eXBlLCBldmVudC5pZCwgZXZlbnQuY3JlYXRlZCk7CiAgICAgIGlmIChldmVudC50eXBlID09PSAiY2hlY2tvdXQuc2Vzc2lvbi5jb21wbGV0ZWQiKSBhd2FpdCBhY3RpdmF0ZUZyb21DaGVja291dChldmVudC5kYXRhLm9iamVjdCBhcyBTdHJpcGUuQ2hlY2tvdXQuU2Vzc2lvbik7CiAgICAgIGlmIChldmVudC50eXBlID09PSAiY3VzdG9tZXIuc3Vic2NyaXB0aW9uLmRlbGV0ZWQiKSBhd2FpdCBkZWFjdGl2YXRlU3Vic2NyaXB0aW9uKChldmVudC5kYXRhLm9iamVjdCBhcyBTdHJpcGUuU3Vic2NyaXB0aW9uKS5pZCk7CiAgICAgIHJldHVybiByZXMuanNvbih7IHJlY2VpdmVkOiB0cnVlIH0pOwogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgY29uc29sZS5lcnJvcigiW1dlYmhvb2tdIHNpZ25hdHVyZSBvciBoYW5kbGluZyBmYWlsdXJlIiwgZXJyb3IpOwogICAgICByZXR1cm4gcmVzLnN0YXR1cyg0MDApLmpzb24oeyBlcnJvcjogIuaUr+S7mOWbnuiwg+mqjOivgeWksei0peOAgiIgfSk7CiAgICB9CiAgfSk7Cn0K
+import type { Express, Request, Response } from "express";
+import express from "express";
+import Stripe from "stripe";
+import { deactivateSubscription } from "./db";
+import { ENV } from "./_core/env";
+import { MEMBERSHIP_PRODUCTS, type MembershipPlan } from "./products";
+import { fulfillProviderPayment } from "./paymentFulfillment";
+
+const stripe = ENV.stripeSecretKey ? new Stripe(ENV.stripeSecretKey) : null;
+
+function requireStripe() {
+  if (!stripe) throw new Error("支付服务尚未配置，请在项目支付设置中完成 Stripe 配置。");
+  return stripe;
+}
+
+function stripeId(value: string | Stripe.Response<Stripe.Customer> | Stripe.Response<Stripe.Subscription> | Stripe.Response<Stripe.PaymentIntent> | null | undefined) {
+  return typeof value === "string" ? value : value?.id ?? null;
+}
+
+export async function createMembershipCheckout(input: { plan: MembershipPlan; user: { id: number; name: string | null; email: string | null }; origin: string }) {
+  const client = requireStripe();
+  const product = MEMBERSHIP_PRODUCTS[input.plan];
+  const metadata = {
+    user_id: String(input.user.id),
+    customer_email: input.user.email ?? "",
+    customer_name: input.user.name ?? "",
+    membership_plan: input.plan,
+  };
+  const priceData = { currency: product.currency, product_data: { name: product.name, description: product.description }, unit_amount: product.unitAmount };
+  const session = await client.checkout.sessions.create({
+    mode: "payment",
+    customer_email: input.user.email ?? undefined,
+    client_reference_id: String(input.user.id),
+    allow_promotion_codes: true,
+    metadata,
+    line_items: [
+      {
+        price_data: priceData,
+        quantity: 1,
+      },
+    ],
+    payment_intent_data: { metadata },
+    success_url: `${input.origin}/membership?checkout=success`,
+    cancel_url: `${input.origin}/membership?checkout=cancelled`,
+  });
+  if (!session.url) throw new Error("支付链接生成失败，请稍后重试。");
+  return session.url;
+}
+
+async function activateFromCheckout(session: Stripe.Checkout.Session) {
+  const client = requireStripe();
+  const rawUserId = session.metadata?.user_id ?? session.client_reference_id;
+  const plan = session.metadata?.membership_plan as MembershipPlan | undefined;
+  if (!rawUserId || !plan || !["annual", "lifetime"].includes(plan)) return;
+  let expiresAt: Date | null = null;
+  const subscriptionId = stripeId(session.subscription as string | null);
+  if (plan === "annual" && subscriptionId) {
+    const subscription = await client.subscriptions.retrieve(subscriptionId);
+    const currentPeriodEnd = (subscription as unknown as { current_period_end?: number }).current_period_end;
+    expiresAt = currentPeriodEnd ? new Date(currentPeriodEnd * 1000) : new Date(Date.now() + 365 * 86_400_000);
+  } else if (plan === "annual") expiresAt = new Date(Date.now() + 365 * 86_400_000);
+  await fulfillProviderPayment({
+    userId: Number(rawUserId),
+    plan,
+    paymentProvider: "stripe",
+    sourceStatus: "succeeded",
+    providerOrderId: session.id,
+    providerTransactionId: stripeId(session.payment_intent as string | null),
+    stripeCustomerId: stripeId(session.customer as string | null),
+    stripeSubscriptionId: subscriptionId,
+    stripePaymentIntentId: stripeId(session.payment_intent as string | null),
+    stripeCheckoutSessionId: session.id,
+    expiresAt,
+  });
+}
+
+export function registerStripeWebhook(app: Express) {
+  app.post("/api/stripe/webhook", express.raw({ type: "application/json" }), async (req: Request, res: Response) => {
+    try {
+      const client = requireStripe();
+      const signature = req.headers["stripe-signature"];
+      if (!signature || Array.isArray(signature) || !ENV.stripeWebhookSecret) return res.status(400).json({ error: "缺少支付签名。" });
+      const event = client.webhooks.constructEvent(req.body, signature, ENV.stripeWebhookSecret);
+      if (event.id.startsWith("evt_test_")) {
+        console.log("[Webhook] Test event detected, returning verification response");
+        return res.json({ verified: true });
+      }
+      console.log("[Webhook]", event.type, event.id, event.created);
+      if (event.type === "checkout.session.completed") await activateFromCheckout(event.data.object as Stripe.Checkout.Session);
+      if (event.type === "customer.subscription.deleted") await deactivateSubscription((event.data.object as Stripe.Subscription).id);
+      return res.json({ received: true });
+    } catch (error) {
+      console.error("[Webhook] signature or handling failure", error);
+      return res.status(400).json({ error: "支付回调验证失败。" });
+    }
+  });
+}

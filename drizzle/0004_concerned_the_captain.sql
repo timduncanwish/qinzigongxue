@@ -1,0 +1,1 @@
+ALTER TABLE `memberOrders` MODIFY COLUMN `fulfillmentStatus` enum('pending','paid','refunded','void') NOT NULL DEFAULT 'paid';

@@ -1,1 +1,114 @@
-aW1wb3J0IHsgVFJQQ0Vycm9yIH0gZnJvbSAiQHRycGMvc2VydmVyIjsKaW1wb3J0IHsgRU5WIH0gZnJvbSAiLi9lbnYiOwoKZXhwb3J0IHR5cGUgTm90aWZpY2F0aW9uUGF5bG9hZCA9IHsKICB0aXRsZTogc3RyaW5nOwogIGNvbnRlbnQ6IHN0cmluZzsKfTsKCmNvbnN0IFRJVExFX01BWF9MRU5HVEggPSAxMjAwOwpjb25zdCBDT05URU5UX01BWF9MRU5HVEggPSAyMDAwMDsKCmNvbnN0IHRyaW1WYWx1ZSA9ICh2YWx1ZTogc3RyaW5nKTogc3RyaW5nID0+IHZhbHVlLnRyaW0oKTsKY29uc3QgaXNOb25FbXB0eVN0cmluZyA9ICh2YWx1ZTogdW5rbm93bik6IHZhbHVlIGlzIHN0cmluZyA9PgogIHR5cGVvZiB2YWx1ZSA9PT0gInN0cmluZyIgJiYgdmFsdWUudHJpbSgpLmxlbmd0aCA+IDA7Cgpjb25zdCBidWlsZEVuZHBvaW50VXJsID0gKGJhc2VVcmw6IHN0cmluZyk6IHN0cmluZyA9PiB7CiAgY29uc3Qgbm9ybWFsaXplZEJhc2UgPSBiYXNlVXJsLmVuZHNXaXRoKCIvIikKICAgID8gYmFzZVVybAogICAgOiBgJHtiYXNlVXJsfS9gOwogIHJldHVybiBuZXcgVVJMKAogICAgIndlYmRldnRva2VuLnYxLldlYkRldlNlcnZpY2UvU2VuZE5vdGlmaWNhdGlvbiIsCiAgICBub3JtYWxpemVkQmFzZQogICkudG9TdHJpbmcoKTsKfTsKCmNvbnN0IHZhbGlkYXRlUGF5bG9hZCA9IChpbnB1dDogTm90aWZpY2F0aW9uUGF5bG9hZCk6IE5vdGlmaWNhdGlvblBheWxvYWQgPT4gewogIGlmICghaXNOb25FbXB0eVN0cmluZyhpbnB1dC50aXRsZSkpIHsKICAgIHRocm93IG5ldyBUUlBDRXJyb3IoewogICAgICBjb2RlOiAiQkFEX1JFUVVFU1QiLAogICAgICBtZXNzYWdlOiAiTm90aWZpY2F0aW9uIHRpdGxlIGlzIHJlcXVpcmVkLiIsCiAgICB9KTsKICB9CiAgaWYgKCFpc05vbkVtcHR5U3RyaW5nKGlucHV0LmNvbnRlbnQpKSB7CiAgICB0aHJvdyBuZXcgVFJQQ0Vycm9yKHsKICAgICAgY29kZTogIkJBRF9SRVFVRVNUIiwKICAgICAgbWVzc2FnZTogIk5vdGlmaWNhdGlvbiBjb250ZW50IGlzIHJlcXVpcmVkLiIsCiAgICB9KTsKICB9CgogIGNvbnN0IHRpdGxlID0gdHJpbVZhbHVlKGlucHV0LnRpdGxlKTsKICBjb25zdCBjb250ZW50ID0gdHJpbVZhbHVlKGlucHV0LmNvbnRlbnQpOwoKICBpZiAodGl0bGUubGVuZ3RoID4gVElUTEVfTUFYX0xFTkdUSCkgewogICAgdGhyb3cgbmV3IFRSUENFcnJvcih7CiAgICAgIGNvZGU6ICJCQURfUkVRVUVTVCIsCiAgICAgIG1lc3NhZ2U6IGBOb3RpZmljYXRpb24gdGl0bGUgbXVzdCBiZSBhdCBtb3N0ICR7VElUTEVfTUFYX0xFTkdUSH0gY2hhcmFjdGVycy5gLAogICAgfSk7CiAgfQoKICBpZiAoY29udGVudC5sZW5ndGggPiBDT05URU5UX01BWF9MRU5HVEgpIHsKICAgIHRocm93IG5ldyBUUlBDRXJyb3IoewogICAgICBjb2RlOiAiQkFEX1JFUVVFU1QiLAogICAgICBtZXNzYWdlOiBgTm90aWZpY2F0aW9uIGNvbnRlbnQgbXVzdCBiZSBhdCBtb3N0ICR7Q09OVEVOVF9NQVhfTEVOR1RIfSBjaGFyYWN0ZXJzLmAsCiAgICB9KTsKICB9CgogIHJldHVybiB7IHRpdGxlLCBjb250ZW50IH07Cn07CgovKioKICogRGlzcGF0Y2hlcyBhIHByb2plY3Qtb3duZXIgbm90aWZpY2F0aW9uIHRocm91Z2ggdGhlIE1hbnVzIE5vdGlmaWNhdGlvbiBTZXJ2aWNlLgogKiBSZXR1cm5zIGB0cnVlYCBpZiB0aGUgcmVxdWVzdCB3YXMgYWNjZXB0ZWQsIGBmYWxzZWAgd2hlbiB0aGUgdXBzdHJlYW0gc2VydmljZQogKiBjYW5ub3QgYmUgcmVhY2hlZCAoY2FsbGVycyBjYW4gZmFsbCBiYWNrIHRvIGVtYWlsL3NsYWNrKS4gVmFsaWRhdGlvbiBlcnJvcnMKICogYnViYmxlIHVwIGFzIFRSUEMgZXJyb3JzIHNvIGNhbGxlcnMgY2FuIGZpeCB0aGUgcGF5bG9hZC4KICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBub3RpZnlPd25lcigKICBwYXlsb2FkOiBOb3RpZmljYXRpb25QYXlsb2FkCik6IFByb21pc2U8Ym9vbGVhbj4gewogIGNvbnN0IHsgdGl0bGUsIGNvbnRlbnQgfSA9IHZhbGlkYXRlUGF5bG9hZChwYXlsb2FkKTsKCiAgaWYgKCFFTlYuZm9yZ2VBcGlVcmwpIHsKICAgIHRocm93IG5ldyBUUlBDRXJyb3IoewogICAgICBjb2RlOiAiSU5URVJOQUxfU0VSVkVSX0VSUk9SIiwKICAgICAgbWVzc2FnZTogIk5vdGlmaWNhdGlvbiBzZXJ2aWNlIFVSTCBpcyBub3QgY29uZmlndXJlZC4iLAogICAgfSk7CiAgfQoKICBpZiAoIUVOVi5mb3JnZUFwaUtleSkgewogICAgdGhyb3cgbmV3IFRSUENFcnJvcih7CiAgICAgIGNvZGU6ICJJTlRFUk5BTF9TRVJWRVJfRVJST1IiLAogICAgICBtZXNzYWdlOiAiTm90aWZpY2F0aW9uIHNlcnZpY2UgQVBJIGtleSBpcyBub3QgY29uZmlndXJlZC4iLAogICAgfSk7CiAgfQoKICBjb25zdCBlbmRwb2ludCA9IGJ1aWxkRW5kcG9pbnRVcmwoRU5WLmZvcmdlQXBpVXJsKTsKCiAgdHJ5IHsKICAgIGNvbnN0IHJlc3BvbnNlID0gYXdhaXQgZmV0Y2goZW5kcG9pbnQsIHsKICAgICAgbWV0aG9kOiAiUE9TVCIsCiAgICAgIGhlYWRlcnM6IHsKICAgICAgICBhY2NlcHQ6ICJhcHBsaWNhdGlvbi9qc29uIiwKICAgICAgICBhdXRob3JpemF0aW9uOiBgQmVhcmVyICR7RU5WLmZvcmdlQXBpS2V5fWAsCiAgICAgICAgImNvbnRlbnQtdHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiwKICAgICAgICAiY29ubmVjdC1wcm90b2NvbC12ZXJzaW9uIjogIjEiLAogICAgICB9LAogICAgICBib2R5OiBKU09OLnN0cmluZ2lmeSh7IHRpdGxlLCBjb250ZW50IH0pLAogICAgfSk7CgogICAgaWYgKCFyZXNwb25zZS5vaykgewogICAgICBjb25zdCBkZXRhaWwgPSBhd2FpdCByZXNwb25zZS50ZXh0KCkuY2F0Y2goKCkgPT4gIiIpOwogICAgICBjb25zb2xlLndhcm4oCiAgICAgICAgYFtOb3RpZmljYXRpb25dIEZhaWxlZCB0byBub3RpZnkgb3duZXIgKCR7cmVzcG9uc2Uuc3RhdHVzfSAke3Jlc3BvbnNlLnN0YXR1c1RleHR9KSR7CiAgICAgICAgICBkZXRhaWwgPyBgOiAke2RldGFpbH1gIDogIiIKICAgICAgICB9YAogICAgICApOwogICAgICByZXR1cm4gZmFsc2U7CiAgICB9CgogICAgcmV0dXJuIHRydWU7CiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIGNvbnNvbGUud2FybigiW05vdGlmaWNhdGlvbl0gRXJyb3IgY2FsbGluZyBub3RpZmljYXRpb24gc2VydmljZToiLCBlcnJvcik7CiAgICByZXR1cm4gZmFsc2U7CiAgfQp9Cg==
+import { TRPCError } from "@trpc/server";
+import { ENV } from "./env";
+
+export type NotificationPayload = {
+  title: string;
+  content: string;
+};
+
+const TITLE_MAX_LENGTH = 1200;
+const CONTENT_MAX_LENGTH = 20000;
+
+const trimValue = (value: string): string => value.trim();
+const isNonEmptyString = (value: unknown): value is string =>
+  typeof value === "string" && value.trim().length > 0;
+
+const buildEndpointUrl = (baseUrl: string): string => {
+  const normalizedBase = baseUrl.endsWith("/")
+    ? baseUrl
+    : `${baseUrl}/`;
+  return new URL(
+    "webdevtoken.v1.WebDevService/SendNotification",
+    normalizedBase
+  ).toString();
+};
+
+const validatePayload = (input: NotificationPayload): NotificationPayload => {
+  if (!isNonEmptyString(input.title)) {
+    throw new TRPCError({
+      code: "BAD_REQUEST",
+      message: "Notification title is required.",
+    });
+  }
+  if (!isNonEmptyString(input.content)) {
+    throw new TRPCError({
+      code: "BAD_REQUEST",
+      message: "Notification content is required.",
+    });
+  }
+
+  const title = trimValue(input.title);
+  const content = trimValue(input.content);
+
+  if (title.length > TITLE_MAX_LENGTH) {
+    throw new TRPCError({
+      code: "BAD_REQUEST",
+      message: `Notification title must be at most ${TITLE_MAX_LENGTH} characters.`,
+    });
+  }
+
+  if (content.length > CONTENT_MAX_LENGTH) {
+    throw new TRPCError({
+      code: "BAD_REQUEST",
+      message: `Notification content must be at most ${CONTENT_MAX_LENGTH} characters.`,
+    });
+  }
+
+  return { title, content };
+};
+
+/**
+ * Dispatches a project-owner notification through the Manus Notification Service.
+ * Returns `true` if the request was accepted, `false` when the upstream service
+ * cannot be reached (callers can fall back to email/slack). Validation errors
+ * bubble up as TRPC errors so callers can fix the payload.
+ */
+export async function notifyOwner(
+  payload: NotificationPayload
+): Promise<boolean> {
+  const { title, content } = validatePayload(payload);
+
+  if (!ENV.forgeApiUrl) {
+    throw new TRPCError({
+      code: "INTERNAL_SERVER_ERROR",
+      message: "Notification service URL is not configured.",
+    });
+  }
+
+  if (!ENV.forgeApiKey) {
+    throw new TRPCError({
+      code: "INTERNAL_SERVER_ERROR",
+      message: "Notification service API key is not configured.",
+    });
+  }
+
+  const endpoint = buildEndpointUrl(ENV.forgeApiUrl);
+
+  try {
+    const response = await fetch(endpoint, {
+      method: "POST",
+      headers: {
+        accept: "application/json",
+        authorization: `Bearer ${ENV.forgeApiKey}`,
+        "content-type": "application/json",
+        "connect-protocol-version": "1",
+      },
+      body: JSON.stringify({ title, content }),
+    });
+
+    if (!response.ok) {
+      const detail = await response.text().catch(() => "");
+      console.warn(
+        `[Notification] Failed to notify owner (${response.status} ${response.statusText})${
+          detail ? `: ${detail}` : ""
+        }`
+      );
+      return false;
+    }
+
+    return true;
+  } catch (error) {
+    console.warn("[Notification] Error calling notification service:", error);
+    return false;
+  }
+}

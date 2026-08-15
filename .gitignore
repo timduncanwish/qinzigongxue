@@ -1,1 +1,114 @@
-IyBEZXBlbmRlbmNpZXMKKiovbm9kZV9tb2R1bGVzCi5wbnBtLXN0b3JlLwoKIyBCdWlsZCBvdXRwdXRzCmRpc3QvCmJ1aWxkLwoqLmRpc3QKCiMgRW52aXJvbm1lbnQgdmFyaWFibGVzCi5lbnYKLmVudi5sb2NhbAouZW52LmRldmVsb3BtZW50LmxvY2FsCi5lbnYudGVzdC5sb2NhbAouZW52LnByb2R1Y3Rpb24ubG9jYWwKCiMgSURFIGFuZCBlZGl0b3IgZmlsZXMKLnZzY29kZS8KLmlkZWEvCiouc3dwCiouc3dvCip+CgojIE9TIGdlbmVyYXRlZCBmaWxlcwouRFNfU3RvcmUKLkRTX1N0b3JlPwouXyoKLlNwb3RsaWdodC1WMTAwCi5UcmFzaGVzCmVodGh1bWJzLmRiClRodW1icy5kYgoKIyBMb2dzCmxvZ3MKKi5sb2cKbnBtLWRlYnVnLmxvZyoKeWFybi1kZWJ1Zy5sb2cqCnlhcm4tZXJyb3IubG9nKgpwbnBtLWRlYnVnLmxvZyoKbGVybmEtZGVidWcubG9nKgoKIyBSdW50aW1lIGRhdGEKcGlkcwoqLnBpZAoqLnNlZWQKKi5waWQubG9jawoqLmJhawoKIyBDb3ZlcmFnZSBkaXJlY3RvcnkgdXNlZCBieSB0b29scyBsaWtlIGlzdGFuYnVsCmNvdmVyYWdlLwoqLmxjb3YKCiMgbnljIHRlc3QgY292ZXJhZ2UKLm55Y19vdXRwdXQKCiMgRGVwZW5kZW5jeSBkaXJlY3Rvcmllcwpqc3BtX3BhY2thZ2VzLwoKIyBUeXBlU2NyaXB0IGNhY2hlCioudHNidWlsZGluZm8KCiMgT3B0aW9uYWwgbnBtIGNhY2hlIGRpcmVjdG9yeQoubnBtCgojIE9wdGlvbmFsIGVzbGludCBjYWNoZQouZXNsaW50Y2FjaGUKCiMgTWljcm9idW5kbGUgY2FjaGUKLnJwdDJfY2FjaGUvCi5ydHMyX2NhY2hlX2Nqcy8KLnJ0czJfY2FjaGVfZXMvCi5ydHMyX2NhY2hlX3VtZC8KCiMgT3B0aW9uYWwgUkVQTCBoaXN0b3J5Ci5ub2RlX3JlcGxfaGlzdG9yeQoKIyBPdXRwdXQgb2YgJ25wbSBwYWNrJwoqLnRnegoKIyBZYXJuIEludGVncml0eSBmaWxlCi55YXJuLWludGVncml0eQoKIyBwYXJjZWwtYnVuZGxlciBjYWNoZSAoaHR0cHM6Ly9wYXJjZWxqcy5vcmcvKQouY2FjaGUKLnBhcmNlbC1jYWNoZQoKIyBOZXh0LmpzIGJ1aWxkIG91dHB1dAoubmV4dAoKIyBOdXh0LmpzIGJ1aWxkIC8gZ2VuZXJhdGUgb3V0cHV0Ci5udXh0CgojIEdhdHNieSBmaWxlcwouY2FjaGUvCgojIFN0b3J5Ym9vayBidWlsZCBvdXRwdXRzCi5vdXQKLnN0b3J5Ym9vay1vdXQKCiMgVGVtcG9yYXJ5IGZvbGRlcnMKdG1wLwp0ZW1wLwoKIyBEYXRhYmFzZQoqLmRiCiouc3FsaXRlCiouc3FsaXRlMwoKIyBXZWJkZXYgYXJ0aWZhY3RzIChjaGVja3BvaW50IHppcHMsIG1pZ3JhdGlvbnMsIGV0Yy4pCi53ZWJkZXYvCgojIE1hbnVzIHZlcnNpb24gZmlsZSAoYXV0by1nZW5lcmF0ZWQsIG5vdCBwYXJ0IG9mIHNvdXJjZSkKY2xpZW50L3B1YmxpYy9fX21hbnVzX18vdmVyc2lvbi5qc29uCi5wcm9qZWN0LWNvbmZpZy5qc29uCg==
+# Dependencies
+**/node_modules
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+*.dist
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+*.bak
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+
+# Gatsby files
+.cache/
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Webdev artifacts (checkpoint zips, migrations, etc.)
+.webdev/
+
+# Manus version file (auto-generated, not part of source)
+client/public/__manus__/version.json
+.project-config.json

@@ -1,1 +1,26 @@
-ZXhwb3J0IGNvbnN0IE1FTUJFUlNISVBfUFJPRFVDVFMgPSB7CiAgYW5udWFsOiB7CiAgICBwbGFuOiAiYW5udWFsIiBhcyBjb25zdCwKICAgIG5hbWU6ICLkurLlrZAgQUkg5YWx5a2m5bm05bqm5Lya5ZGYIiwKICAgIGRlc2NyaXB0aW9uOiAi6L+e57utIDEyIOS4quaciOeahOezu+e7n+WMluWFseWtpuS4juekvue+pOS6kuWKqOadg+ebiiIsCiAgICB1bml0QW1vdW50OiA2OTkwMCwKICAgIGN1cnJlbmN5OiAiY255IiwKICAgIHJlY3VycmluZzogeyBpbnRlcnZhbDogInllYXIiIGFzIGNvbnN0IH0sCiAgfSwKICBsaWZldGltZTogewogICAgcGxhbjogImxpZmV0aW1lIiBhcyBjb25zdCwKICAgIG5hbWU6ICLkurLlrZAgQUkg5YWx5a2m57uI6Lqr5Lya5ZGYIiwKICAgIGRlc2NyaXB0aW9uOiAi6ZW/5pyf5L2/55So5a6M5pW05YaF5a655bqT44CB5LiT6aKY5LiO5Lya5ZGY56S+576k6IO95YqbIiwKICAgIHVuaXRBbW91bnQ6IDE5OTkwMCwKICAgIGN1cnJlbmN5OiAiY255IiwKICB9LAp9IGFzIGNvbnN0OwoKZXhwb3J0IHR5cGUgTWVtYmVyc2hpcFBsYW4gPSBrZXlvZiB0eXBlb2YgTUVNQkVSU0hJUF9QUk9EVUNUUzsKCmV4cG9ydCBmdW5jdGlvbiBmb3JtYXRNZW1iZXJzaGlwUHJpY2UocGxhbjogTWVtYmVyc2hpcFBsYW4pIHsKICByZXR1cm4gbmV3IEludGwuTnVtYmVyRm9ybWF0KCJ6aC1DTiIsIHsKICAgIHN0eWxlOiAiY3VycmVuY3kiLAogICAgY3VycmVuY3k6IE1FTUJFUlNISVBfUFJPRFVDVFNbcGxhbl0uY3VycmVuY3kudG9VcHBlckNhc2UoKSwKICAgIG1heGltdW1GcmFjdGlvbkRpZ2l0czogMCwKICB9KS5mb3JtYXQoTUVNQkVSU0hJUF9QUk9EVUNUU1twbGFuXS51bml0QW1vdW50IC8gMTAwKTsKfQo=
+export const MEMBERSHIP_PRODUCTS = {
+  annual: {
+    plan: "annual" as const,
+    name: "亲子 AI 共学年度会员",
+    description: "一次性购买，解锁连续 365 天的系统化共学与社群互动权益",
+    unitAmount: 69900,
+    currency: "cny",
+  },
+  lifetime: {
+    plan: "lifetime" as const,
+    name: "亲子 AI 共学终身会员",
+    description: "长期使用完整内容库、专题与会员社群能力",
+    unitAmount: 199900,
+    currency: "cny",
+  },
+} as const;
+
+export type MembershipPlan = keyof typeof MEMBERSHIP_PRODUCTS;
+
+export function formatMembershipPrice(plan: MembershipPlan) {
+  return new Intl.NumberFormat("zh-CN", {
+    style: "currency",
+    currency: MEMBERSHIP_PRODUCTS[plan].currency.toUpperCase(),
+    maximumFractionDigits: 0,
+  }).format(MEMBERSHIP_PRODUCTS[plan].unitAmount / 100);
+}

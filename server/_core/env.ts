@@ -1,1 +1,12 @@
-ZXhwb3J0IGNvbnN0IEVOViA9IHsKICBhcHBJZDogcHJvY2Vzcy5lbnYuVklURV9BUFBfSUQgPz8gIiIsCiAgY29va2llU2VjcmV0OiBwcm9jZXNzLmVudi5KV1RfU0VDUkVUID8/ICIiLAogIGRhdGFiYXNlVXJsOiBwcm9jZXNzLmVudi5EQVRBQkFTRV9VUkwgPz8gIiIsCiAgb0F1dGhTZXJ2ZXJVcmw6IHByb2Nlc3MuZW52Lk9BVVRIX1NFUlZFUl9VUkwgPz8gIiIsCiAgb3duZXJPcGVuSWQ6IHByb2Nlc3MuZW52Lk9XTkVSX09QRU5fSUQgPz8gIiIsCiAgaXNQcm9kdWN0aW9uOiBwcm9jZXNzLmVudi5OT0RFX0VOViA9PT0gInByb2R1Y3Rpb24iLAogIGZvcmdlQXBpVXJsOiBwcm9jZXNzLmVudi5CVUlMVF9JTl9GT1JHRV9BUElfVVJMID8/ICIiLAogIGZvcmdlQXBpS2V5OiBwcm9jZXNzLmVudi5CVUlMVF9JTl9GT1JHRV9BUElfS0VZID8/ICIiLAogIHN0cmlwZVNlY3JldEtleTogcHJvY2Vzcy5lbnYuU1RSSVBFX1NFQ1JFVF9LRVkgPz8gIiIsCiAgc3RyaXBlV2ViaG9va1NlY3JldDogcHJvY2Vzcy5lbnYuU1RSSVBFX1dFQkhPT0tfU0VDUkVUID8/ICIiLAp9Owo=
+export const ENV = {
+  appId: process.env.VITE_APP_ID ?? "",
+  cookieSecret: process.env.JWT_SECRET ?? "",
+  databaseUrl: process.env.DATABASE_URL ?? "",
+  oAuthServerUrl: process.env.OAUTH_SERVER_URL ?? "",
+  ownerOpenId: process.env.OWNER_OPEN_ID ?? "",
+  isProduction: process.env.NODE_ENV === "production",
+  forgeApiUrl: process.env.BUILT_IN_FORGE_API_URL ?? "",
+  forgeApiKey: process.env.BUILT_IN_FORGE_API_KEY ?? "",
+  stripeSecretKey: process.env.STRIPE_SECRET_KEY ?? "",
+  stripeWebhookSecret: process.env.STRIPE_WEBHOOK_SECRET ?? "",
+};

@@ -1,1 +1,21 @@
-aW1wb3J0IHsgVFJQQ0Vycm9yIH0gZnJvbSAiQHRycGMvc2VydmVyIjsKaW1wb3J0IHsgZ2V0Q3VycmVudE1lbWJlcnNoaXAgfSBmcm9tICIuL2RiIjsKaW1wb3J0IHsgcHJvdGVjdGVkUHJvY2VkdXJlIH0gZnJvbSAiLi9fY29yZS90cnBjIjsKCmV4cG9ydCBjb25zdCBtZW1iZXJQcm9jZWR1cmUgPSBwcm90ZWN0ZWRQcm9jZWR1cmUudXNlKGFzeW5jICh7IGN0eCwgbmV4dCB9KSA9PiB7CiAgY29uc3QgbWVtYmVyc2hpcCA9IGF3YWl0IGdldEN1cnJlbnRNZW1iZXJzaGlwKGN0eC51c2VyLmlkKTsKICBpZiAoIW1lbWJlcnNoaXApIHsKICAgIHRocm93IG5ldyBUUlBDRXJyb3IoewogICAgICBjb2RlOiAiRk9SQklEREVOIiwKICAgICAgbWVzc2FnZTogIuivpeWGheWuueS7heWQkeacieaViOS8muWRmOW8gOaUvu+8jOivt+WFiOWujOaIkOWFpeS8muOAgiIsCiAgICB9KTsKICB9CiAgcmV0dXJuIG5leHQoeyBjdHg6IHsgLi4uY3R4LCBtZW1iZXJzaGlwIH0gfSk7Cn0pOwoKZXhwb3J0IGNvbnN0IGFkbWluUHJvY2VkdXJlID0gcHJvdGVjdGVkUHJvY2VkdXJlLnVzZSgoeyBjdHgsIG5leHQgfSkgPT4gewogIGlmIChjdHgudXNlci5yb2xlICE9PSAiYWRtaW4iKSB7CiAgICB0aHJvdyBuZXcgVFJQQ0Vycm9yKHsgY29kZTogIkZPUkJJRERFTiIsIG1lc3NhZ2U6ICLpnIDopoHnrqHnkIblkZjmnYPpmZDjgIIiIH0pOwogIH0KICByZXR1cm4gbmV4dCh7IGN0eCB9KTsKfSk7Cg==
+import { TRPCError } from "@trpc/server";
+import { getCurrentMembership } from "./db";
+import { protectedProcedure } from "./_core/trpc";
+
+export const memberProcedure = protectedProcedure.use(async ({ ctx, next }) => {
+  const membership = await getCurrentMembership(ctx.user.id);
+  if (!membership) {
+    throw new TRPCError({
+      code: "FORBIDDEN",
+      message: "该内容仅向有效会员开放，请先完成入会。",
+    });
+  }
+  return next({ ctx: { ...ctx, membership } });
+});
+
+export const adminProcedure = protectedProcedure.use(({ ctx, next }) => {
+  if (ctx.user.role !== "admin") {
+    throw new TRPCError({ code: "FORBIDDEN", message: "需要管理员权限。" });
+  }
+  return next({ ctx });
+});

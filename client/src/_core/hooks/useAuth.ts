@@ -1,1 +1,98 @@
-aW1wb3J0IHsgc3RhcnRMb2dpbiB9IGZyb20gIkAvY29uc3QiOwppbXBvcnQgeyB0cnBjIH0gZnJvbSAiQC9saWIvdHJwYyI7CmltcG9ydCB7IFRSUENDbGllbnRFcnJvciB9IGZyb20gIkB0cnBjL2NsaWVudCI7CmltcG9ydCB7IHVzZUNhbGxiYWNrLCB1c2VFZmZlY3QsIHVzZU1lbW8gfSBmcm9tICJyZWFjdCI7Cgp0eXBlIFVzZUF1dGhPcHRpb25zID0gewogIHJlZGlyZWN0T25VbmF1dGhlbnRpY2F0ZWQ/OiBib29sZWFuOwogIHJlZGlyZWN0UGF0aD86IHN0cmluZzsKfTsKCmV4cG9ydCBmdW5jdGlvbiB1c2VBdXRoKG9wdGlvbnM/OiBVc2VBdXRoT3B0aW9ucykgewogIC8vIExvZ2luIGlzIHN0YXJ0ZWQgdmlhIHN0YXJ0TG9naW4oKSBpbiB0aGUgZWZmZWN0IGJlbG93LCBvbmx5IHdoZW4gd2UgYWN0dWFsbHkKICAvLyBuYXZpZ2F0ZSDigJQgbmV2ZXIgZHVyaW5nIHJlbmRlci4gc3RhcnRMb2dpbigpIG1pbnRzIGEgb25lLXRpbWUgbm9uY2UgKyB3cml0ZXMKICAvLyB0aGUgc3RhdGUgY29va2llLCBzbyBjYWxsaW5nIGl0IHBlciByZW5kZXIgd291bGQgb3ZlcndyaXRlIHRoZSBjb29raWUgYW5kCiAgLy8gZGVzeW5jIGl0IGZyb20gYW4gaW4tZmxpZ2h0IGxvZ2luJ3MgYHN0YXRlYC4KICBjb25zdCB7IHJlZGlyZWN0T25VbmF1dGhlbnRpY2F0ZWQgPSBmYWxzZSwgcmVkaXJlY3RQYXRoIH0gPSBvcHRpb25zID8/IHt9OwogIGNvbnN0IHV0aWxzID0gdHJwYy51c2VVdGlscygpOwoKICBjb25zdCBtZVF1ZXJ5ID0gdHJwYy5hdXRoLm1lLnVzZVF1ZXJ5KHVuZGVmaW5lZCwgewogICAgcmV0cnk6IGZhbHNlLAogICAgcmVmZXRjaE9uV2luZG93Rm9jdXM6IGZhbHNlLAogIH0pOwoKICBjb25zdCBsb2dvdXRNdXRhdGlvbiA9IHRycGMuYXV0aC5sb2dvdXQudXNlTXV0YXRpb24oewogICAgb25TdWNjZXNzOiAoKSA9PiB7CiAgICAgIHV0aWxzLmF1dGgubWUuc2V0RGF0YSh1bmRlZmluZWQsIG51bGwpOwogICAgfSwKICB9KTsKCiAgY29uc3QgbG9nb3V0ID0gdXNlQ2FsbGJhY2soYXN5bmMgKCkgPT4gewogICAgdHJ5IHsKICAgICAgYXdhaXQgbG9nb3V0TXV0YXRpb24ubXV0YXRlQXN5bmMoKTsKICAgIH0gY2F0Y2ggKGVycm9yOiB1bmtub3duKSB7CiAgICAgIGlmICgKICAgICAgICBlcnJvciBpbnN0YW5jZW9mIFRSUENDbGllbnRFcnJvciAmJgogICAgICAgIGVycm9yLmRhdGE/LmNvZGUgPT09ICJVTkFVVEhPUklaRUQiCiAgICAgICkgewogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICB0aHJvdyBlcnJvcjsKICAgIH0gZmluYWxseSB7CiAgICAgIC8vIENsZWFyIHRoZSBQcmV2aWV3IGF1dG8tbG9naW4gdG9rZW4gbWlycm9yZWQgaW50byBzZXNzaW9uU3RvcmFnZSwgc28KICAgICAgLy8gaGVhZGVyLWJhc2VkIHNlc3Npb25zIChTYWZhcmkgSVRQIC8gV2ViVmlldykgYXJlIGxvZ2dlZCBvdXQgdG9vLiBUaGUKICAgICAgLy8gYmFja2VuZCBjb29raWUgaXMgY2xlYXJlZCBieSB0aGUgbG9nb3V0IG11dGF0aW9uLgogICAgICB0cnkgewogICAgICAgIHNlc3Npb25TdG9yYWdlLnJlbW92ZUl0ZW0oIm1hbnVzLWNvb2tpZSIpOwogICAgICB9IGNhdGNoIHt9CiAgICAgIHV0aWxzLmF1dGgubWUuc2V0RGF0YSh1bmRlZmluZWQsIG51bGwpOwogICAgICBhd2FpdCB1dGlscy5hdXRoLm1lLmludmFsaWRhdGUoKTsKICAgIH0KICB9LCBbbG9nb3V0TXV0YXRpb24sIHV0aWxzXSk7CgogIGNvbnN0IHN0YXRlID0gdXNlTWVtbygoKSA9PiB7CiAgICBsb2NhbFN0b3JhZ2Uuc2V0SXRlbSgKICAgICAgIm1hbnVzLXJ1bnRpbWUtdXNlci1pbmZvIiwKICAgICAgSlNPTi5zdHJpbmdpZnkobWVRdWVyeS5kYXRhKQogICAgKTsKICAgIHJldHVybiB7CiAgICAgIHVzZXI6IG1lUXVlcnkuZGF0YSA/PyBudWxsLAogICAgICBsb2FkaW5nOiBtZVF1ZXJ5LmlzTG9hZGluZyB8fCBsb2dvdXRNdXRhdGlvbi5pc1BlbmRpbmcsCiAgICAgIGVycm9yOiBtZVF1ZXJ5LmVycm9yID8/IGxvZ291dE11dGF0aW9uLmVycm9yID8/IG51bGwsCiAgICAgIGlzQXV0aGVudGljYXRlZDogQm9vbGVhbihtZVF1ZXJ5LmRhdGEpLAogICAgfTsKICB9LCBbCiAgICBtZVF1ZXJ5LmRhdGEsCiAgICBtZVF1ZXJ5LmVycm9yLAogICAgbWVRdWVyeS5pc0xvYWRpbmcsCiAgICBsb2dvdXRNdXRhdGlvbi5lcnJvciwKICAgIGxvZ291dE11dGF0aW9uLmlzUGVuZGluZywKICBdKTsKCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGlmICghcmVkaXJlY3RPblVuYXV0aGVudGljYXRlZCkgcmV0dXJuOwogICAgaWYgKG1lUXVlcnkuaXNMb2FkaW5nIHx8IGxvZ291dE11dGF0aW9uLmlzUGVuZGluZykgcmV0dXJuOwogICAgaWYgKHN0YXRlLnVzZXIpIHJldHVybjsKICAgIGlmICh0eXBlb2Ygd2luZG93ID09PSAidW5kZWZpbmVkIikgcmV0dXJuOwogICAgaWYgKHJlZGlyZWN0UGF0aCAmJiB3aW5kb3cubG9jYXRpb24ucGF0aG5hbWUgPT09IHJlZGlyZWN0UGF0aCkgcmV0dXJuOwoKICAgIC8vIE5hdmlnYXRlIGF0IHRoaXMgbW9tZW50IG9ubHkuIHN0YXJ0TG9naW4oKSBtaW50cyB0aGUgbm9uY2UgKyBjb29raWUgaXRzZWxmLgogICAgaWYgKHJlZGlyZWN0UGF0aCkgewogICAgICB3aW5kb3cubG9jYXRpb24uaHJlZiA9IHJlZGlyZWN0UGF0aDsKICAgIH0gZWxzZSB7CiAgICAgIHN0YXJ0TG9naW4oKTsKICAgIH0KICB9LCBbCiAgICByZWRpcmVjdE9uVW5hdXRoZW50aWNhdGVkLAogICAgcmVkaXJlY3RQYXRoLAogICAgbG9nb3V0TXV0YXRpb24uaXNQZW5kaW5nLAogICAgbWVRdWVyeS5pc0xvYWRpbmcsCiAgICBzdGF0ZS51c2VyLAogIF0pOwoKICByZXR1cm4gewogICAgLi4uc3RhdGUsCiAgICByZWZyZXNoOiAoKSA9PiBtZVF1ZXJ5LnJlZmV0Y2goKSwKICAgIGxvZ291dCwKICB9Owp9Cg==
+import { startLogin } from "@/const";
+import { trpc } from "@/lib/trpc";
+import { TRPCClientError } from "@trpc/client";
+import { useCallback, useEffect, useMemo } from "react";
+
+type UseAuthOptions = {
+  redirectOnUnauthenticated?: boolean;
+  redirectPath?: string;
+};
+
+export function useAuth(options?: UseAuthOptions) {
+  // Login is started via startLogin() in the effect below, only when we actually
+  // navigate — never during render. startLogin() mints a one-time nonce + writes
+  // the state cookie, so calling it per render would overwrite the cookie and
+  // desync it from an in-flight login's `state`.
+  const { redirectOnUnauthenticated = false, redirectPath } = options ?? {};
+  const utils = trpc.useUtils();
+
+  const meQuery = trpc.auth.me.useQuery(undefined, {
+    retry: false,
+    refetchOnWindowFocus: false,
+  });
+
+  const logoutMutation = trpc.auth.logout.useMutation({
+    onSuccess: () => {
+      utils.auth.me.setData(undefined, null);
+    },
+  });
+
+  const logout = useCallback(async () => {
+    try {
+      await logoutMutation.mutateAsync();
+    } catch (error: unknown) {
+      if (
+        error instanceof TRPCClientError &&
+        error.data?.code === "UNAUTHORIZED"
+      ) {
+        return;
+      }
+      throw error;
+    } finally {
+      // Clear the Preview auto-login token mirrored into sessionStorage, so
+      // header-based sessions (Safari ITP / WebView) are logged out too. The
+      // backend cookie is cleared by the logout mutation.
+      try {
+        sessionStorage.removeItem("manus-cookie");
+      } catch {}
+      utils.auth.me.setData(undefined, null);
+      await utils.auth.me.invalidate();
+    }
+  }, [logoutMutation, utils]);
+
+  const state = useMemo(() => {
+    localStorage.setItem(
+      "manus-runtime-user-info",
+      JSON.stringify(meQuery.data)
+    );
+    return {
+      user: meQuery.data ?? null,
+      loading: meQuery.isLoading || logoutMutation.isPending,
+      error: meQuery.error ?? logoutMutation.error ?? null,
+      isAuthenticated: Boolean(meQuery.data),
+    };
+  }, [
+    meQuery.data,
+    meQuery.error,
+    meQuery.isLoading,
+    logoutMutation.error,
+    logoutMutation.isPending,
+  ]);
+
+  useEffect(() => {
+    if (!redirectOnUnauthenticated) return;
+    if (meQuery.isLoading || logoutMutation.isPending) return;
+    if (state.user) return;
+    if (typeof window === "undefined") return;
+    if (redirectPath && window.location.pathname === redirectPath) return;
+
+    // Navigate at this moment only. startLogin() mints the nonce + cookie itself.
+    if (redirectPath) {
+      window.location.href = redirectPath;
+    } else {
+      startLogin();
+    }
+  }, [
+    redirectOnUnauthenticated,
+    redirectPath,
+    logoutMutation.isPending,
+    meQuery.isLoading,
+    state.user,
+  ]);
+
+  return {
+    ...state,
+    refresh: () => meQuery.refetch(),
+    logout,
+  };
+}

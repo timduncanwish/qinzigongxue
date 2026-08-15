@@ -1,1 +1,335 @@
-aW1wb3J0IHsgQnV0dG9uIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2J1dHRvbiI7CmltcG9ydCB7IFRleHRhcmVhIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL3RleHRhcmVhIjsKaW1wb3J0IHsgU2Nyb2xsQXJlYSB9IGZyb20gIkAvY29tcG9uZW50cy91aS9zY3JvbGwtYXJlYSI7CmltcG9ydCB7IGNuIH0gZnJvbSAiQC9saWIvdXRpbHMiOwppbXBvcnQgeyBMb2FkZXIyLCBTZW5kLCBVc2VyLCBTcGFya2xlcyB9IGZyb20gImx1Y2lkZS1yZWFjdCI7CmltcG9ydCB7IHVzZVN0YXRlLCB1c2VFZmZlY3QsIHVzZVJlZiB9IGZyb20gInJlYWN0IjsKaW1wb3J0IHsgU3RyZWFtZG93biB9IGZyb20gInN0cmVhbWRvd24iOwoKLyoqCiAqIE1lc3NhZ2UgdHlwZSBtYXRjaGluZyBzZXJ2ZXItc2lkZSBMTE0gTWVzc2FnZSBpbnRlcmZhY2UKICovCmV4cG9ydCB0eXBlIE1lc3NhZ2UgPSB7CiAgcm9sZTogInN5c3RlbSIgfCAidXNlciIgfCAiYXNzaXN0YW50IjsKICBjb250ZW50OiBzdHJpbmc7Cn07CgpleHBvcnQgdHlwZSBBSUNoYXRCb3hQcm9wcyA9IHsKICAvKioKICAgKiBNZXNzYWdlcyBhcnJheSB0byBkaXNwbGF5IGluIHRoZSBjaGF0LgogICAqIFNob3VsZCBtYXRjaCB0aGUgZm9ybWF0IHVzZWQgYnkgaW52b2tlTExNIG9uIHRoZSBzZXJ2ZXIuCiAgICovCiAgbWVzc2FnZXM6IE1lc3NhZ2VbXTsKCiAgLyoqCiAgICogQ2FsbGJhY2sgd2hlbiB1c2VyIHNlbmRzIGEgbWVzc2FnZS4KICAgKiBUeXBpY2FsbHkgeW91J2xsIGNhbGwgYSB0UlBDIG11dGF0aW9uIGhlcmUgdG8gaW52b2tlIHRoZSBMTE0uCiAgICovCiAgb25TZW5kTWVzc2FnZTogKGNvbnRlbnQ6IHN0cmluZykgPT4gdm9pZDsKCiAgLyoqCiAgICogV2hldGhlciB0aGUgQUkgaXMgY3VycmVudGx5IGdlbmVyYXRpbmcgYSByZXNwb25zZQogICAqLwogIGlzTG9hZGluZz86IGJvb2xlYW47CgogIC8qKgogICAqIFBsYWNlaG9sZGVyIHRleHQgZm9yIHRoZSBpbnB1dCBmaWVsZAogICAqLwogIHBsYWNlaG9sZGVyPzogc3RyaW5nOwoKICAvKioKICAgKiBDdXN0b20gY2xhc3NOYW1lIGZvciB0aGUgY29udGFpbmVyCiAgICovCiAgY2xhc3NOYW1lPzogc3RyaW5nOwoKICAvKioKICAgKiBIZWlnaHQgb2YgdGhlIGNoYXQgYm94IChkZWZhdWx0OiA2MDBweCkKICAgKi8KICBoZWlnaHQ/OiBzdHJpbmcgfCBudW1iZXI7CgogIC8qKgogICAqIEVtcHR5IHN0YXRlIG1lc3NhZ2UgdG8gZGlzcGxheSB3aGVuIG5vIG1lc3NhZ2VzCiAgICovCiAgZW1wdHlTdGF0ZU1lc3NhZ2U/OiBzdHJpbmc7CgogIC8qKgogICAqIFN1Z2dlc3RlZCBwcm9tcHRzIHRvIGRpc3BsYXkgaW4gZW1wdHkgc3RhdGUKICAgKiBDbGljayB0byBzZW5kIGRpcmVjdGx5CiAgICovCiAgc3VnZ2VzdGVkUHJvbXB0cz86IHN0cmluZ1tdOwp9OwoKLyoqCiAqIEEgcmVhZHktdG8tdXNlIEFJIGNoYXQgYm94IGNvbXBvbmVudCB0aGF0IGludGVncmF0ZXMgd2l0aCB0aGUgTExNIHN5c3RlbS4KICoKICogRmVhdHVyZXM6CiAqIC0gTWF0Y2hlcyBzZXJ2ZXItc2lkZSBNZXNzYWdlIGludGVyZmFjZSBmb3Igc2VhbWxlc3MgaW50ZWdyYXRpb24KICogLSBNYXJrZG93biByZW5kZXJpbmcgd2l0aCBTdHJlYW1kb3duCiAqIC0gQXV0by1zY3JvbGxzIHRvIGxhdGVzdCBtZXNzYWdlCiAqIC0gTG9hZGluZyBzdGF0ZXMKICogLSBVc2VzIGdsb2JhbCB0aGVtZSBjb2xvcnMgZnJvbSBpbmRleC5jc3MKICoKICogQGV4YW1wbGUKICogYGBgdHN4CiAqIGNvbnN0IENoYXRQYWdlID0gKCkgPT4gewogKiAgIGNvbnN0IFttZXNzYWdlcywgc2V0TWVzc2FnZXNdID0gdXNlU3RhdGU8TWVzc2FnZVtdPihbCiAqICAgICB7IHJvbGU6ICJzeXN0ZW0iLCBjb250ZW50OiAiWW91IGFyZSBhIGhlbHBmdWwgYXNzaXN0YW50LiIgfQogKiAgIF0pOwogKgogKiAgIGNvbnN0IGNoYXRNdXRhdGlvbiA9IHRycGMuYWkuY2hhdC51c2VNdXRhdGlvbih7CiAqICAgICBvblN1Y2Nlc3M6IChyZXNwb25zZSkgPT4gewogKiAgICAgICAvLyBBc3N1bWluZyB5b3VyIHRSUEMgZW5kcG9pbnQgcmV0dXJucyB0aGUgQUkgcmVzcG9uc2UgYXMgYSBzdHJpbmcKICogICAgICAgc2V0TWVzc2FnZXMocHJldiA9PiBbLi4ucHJldiwgewogKiAgICAgICAgIHJvbGU6ICJhc3Npc3RhbnQiLAogKiAgICAgICAgIGNvbnRlbnQ6IHJlc3BvbnNlCiAqICAgICAgIH1dKTsKICogICAgIH0sCiAqICAgICBvbkVycm9yOiAoZXJyb3IpID0+IHsKICogICAgICAgY29uc29sZS5lcnJvcigiQ2hhdCBlcnJvcjoiLCBlcnJvcik7CiAqICAgICAgIC8vIE9wdGlvbmFsbHkgc2hvdyBlcnJvciBtZXNzYWdlIHRvIHVzZXIKICogICAgIH0KICogICB9KTsKICoKICogICBjb25zdCBoYW5kbGVTZW5kID0gKGNvbnRlbnQ6IHN0cmluZykgPT4gewogKiAgICAgY29uc3QgbmV3TWVzc2FnZXMgPSBbLi4ubWVzc2FnZXMsIHsgcm9sZTogInVzZXIiLCBjb250ZW50IH1dOwogKiAgICAgc2V0TWVzc2FnZXMobmV3TWVzc2FnZXMpOwogKiAgICAgY2hhdE11dGF0aW9uLm11dGF0ZSh7IG1lc3NhZ2VzOiBuZXdNZXNzYWdlcyB9KTsKICogICB9OwogKgogKiAgIHJldHVybiAoCiAqICAgICA8QUlDaGF0Qm94CiAqICAgICAgIG1lc3NhZ2VzPXttZXNzYWdlc30KICogICAgICAgb25TZW5kTWVzc2FnZT17aGFuZGxlU2VuZH0KICogICAgICAgaXNMb2FkaW5nPXtjaGF0TXV0YXRpb24uaXNQZW5kaW5nfQogKiAgICAgICBzdWdnZXN0ZWRQcm9tcHRzPXtbCiAqICAgICAgICAgIkV4cGxhaW4gcXVhbnR1bSBjb21wdXRpbmciLAogKiAgICAgICAgICJXcml0ZSBhIGhlbGxvIHdvcmxkIGluIFB5dGhvbiIKICogICAgICAgXX0KICogICAgIC8+CiAqICAgKTsKICogfTsKICogYGBgCiAqLwpleHBvcnQgZnVuY3Rpb24gQUlDaGF0Qm94KHsKICBtZXNzYWdlcywKICBvblNlbmRNZXNzYWdlLAogIGlzTG9hZGluZyA9IGZhbHNlLAogIHBsYWNlaG9sZGVyID0gIlR5cGUgeW91ciBtZXNzYWdlLi4uIiwKICBjbGFzc05hbWUsCiAgaGVpZ2h0ID0gIjYwMHB4IiwKICBlbXB0eVN0YXRlTWVzc2FnZSA9ICJTdGFydCBhIGNvbnZlcnNhdGlvbiB3aXRoIEFJIiwKICBzdWdnZXN0ZWRQcm9tcHRzLAp9OiBBSUNoYXRCb3hQcm9wcykgewogIGNvbnN0IFtpbnB1dCwgc2V0SW5wdXRdID0gdXNlU3RhdGUoIiIpOwogIGNvbnN0IHNjcm9sbEFyZWFSZWYgPSB1c2VSZWY8SFRNTERpdkVsZW1lbnQ+KG51bGwpOwogIGNvbnN0IGNvbnRhaW5lclJlZiA9IHVzZVJlZjxIVE1MRGl2RWxlbWVudD4obnVsbCk7CiAgY29uc3QgaW5wdXRBcmVhUmVmID0gdXNlUmVmPEhUTUxGb3JtRWxlbWVudD4obnVsbCk7CiAgY29uc3QgdGV4dGFyZWFSZWYgPSB1c2VSZWY8SFRNTFRleHRBcmVhRWxlbWVudD4obnVsbCk7CgogIC8vIEZpbHRlciBvdXQgc3lzdGVtIG1lc3NhZ2VzCiAgY29uc3QgZGlzcGxheU1lc3NhZ2VzID0gbWVzc2FnZXMuZmlsdGVyKChtc2cpID0+IG1zZy5yb2xlICE9PSAic3lzdGVtIik7CgogIC8vIENhbGN1bGF0ZSBtaW4taGVpZ2h0IGZvciBsYXN0IGFzc2lzdGFudCBtZXNzYWdlIHRvIHB1c2ggdXNlciBtZXNzYWdlIHRvIHRvcAogIGNvbnN0IFttaW5IZWlnaHRGb3JMYXN0TWVzc2FnZSwgc2V0TWluSGVpZ2h0Rm9yTGFzdE1lc3NhZ2VdID0gdXNlU3RhdGUoMCk7CgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBpZiAoY29udGFpbmVyUmVmLmN1cnJlbnQgJiYgaW5wdXRBcmVhUmVmLmN1cnJlbnQpIHsKICAgICAgY29uc3QgY29udGFpbmVySGVpZ2h0ID0gY29udGFpbmVyUmVmLmN1cnJlbnQub2Zmc2V0SGVpZ2h0OwogICAgICBjb25zdCBpbnB1dEhlaWdodCA9IGlucHV0QXJlYVJlZi5jdXJyZW50Lm9mZnNldEhlaWdodDsKICAgICAgY29uc3Qgc2Nyb2xsQXJlYUhlaWdodCA9IGNvbnRhaW5lckhlaWdodCAtIGlucHV0SGVpZ2h0OwoKICAgICAgLy8gUmVzZXJ2ZSBzcGFjZSBmb3I6CiAgICAgIC8vIC0gcGFkZGluZyAocC00ID0gMzJweCB0b3ArYm90dG9tKQogICAgICAvLyAtIHVzZXIgbWVzc2FnZTogNDBweCAoaXRlbSBoZWlnaHQpICsgMTZweCAobWFyZ2luLXRvcCBmcm9tIHNwYWNlLXktNCkgPSA1NnB4CiAgICAgIC8vIE5vdGU6IG1hcmdpbi1ib3R0b20gaXMgbm90IGNvdW50ZWQgYmVjYXVzZSBpdCBuYXR1cmFsbHkgcHVzaGVzIHRoZSBhc3Npc3RhbnQgbWVzc2FnZSBkb3duCiAgICAgIGNvbnN0IHVzZXJNZXNzYWdlUmVzZXJ2ZWRIZWlnaHQgPSA1NjsKICAgICAgY29uc3QgY2FsY3VsYXRlZEhlaWdodCA9IHNjcm9sbEFyZWFIZWlnaHQgLSAzMiAtIHVzZXJNZXNzYWdlUmVzZXJ2ZWRIZWlnaHQ7CgogICAgICBzZXRNaW5IZWlnaHRGb3JMYXN0TWVzc2FnZShNYXRoLm1heCgwLCBjYWxjdWxhdGVkSGVpZ2h0KSk7CiAgICB9CiAgfSwgW10pOwoKICAvLyBTY3JvbGwgdG8gYm90dG9tIGhlbHBlciBmdW5jdGlvbiB3aXRoIHNtb290aCBhbmltYXRpb24KICBjb25zdCBzY3JvbGxUb0JvdHRvbSA9ICgpID0+IHsKICAgIGNvbnN0IHZpZXdwb3J0ID0gc2Nyb2xsQXJlYVJlZi5jdXJyZW50Py5xdWVyeVNlbGVjdG9yKAogICAgICAnW2RhdGEtcmFkaXgtc2Nyb2xsLWFyZWEtdmlld3BvcnRdJwogICAgKSBhcyBIVE1MRGl2RWxlbWVudDsKCiAgICBpZiAodmlld3BvcnQpIHsKICAgICAgcmVxdWVzdEFuaW1hdGlvbkZyYW1lKCgpID0+IHsKICAgICAgICB2aWV3cG9ydC5zY3JvbGxUbyh7CiAgICAgICAgICB0b3A6IHZpZXdwb3J0LnNjcm9sbEhlaWdodCwKICAgICAgICAgIGJlaGF2aW9yOiAnc21vb3RoJwogICAgICAgIH0pOwogICAgICB9KTsKICAgIH0KICB9OwoKICBjb25zdCBoYW5kbGVTdWJtaXQgPSAoZTogUmVhY3QuRm9ybUV2ZW50KSA9PiB7CiAgICBlLnByZXZlbnREZWZhdWx0KCk7CiAgICBjb25zdCB0cmltbWVkSW5wdXQgPSBpbnB1dC50cmltKCk7CiAgICBpZiAoIXRyaW1tZWRJbnB1dCB8fCBpc0xvYWRpbmcpIHJldHVybjsKCiAgICBvblNlbmRNZXNzYWdlKHRyaW1tZWRJbnB1dCk7CiAgICBzZXRJbnB1dCgiIik7CgogICAgLy8gU2Nyb2xsIGltbWVkaWF0ZWx5IGFmdGVyIHNlbmRpbmcKICAgIHNjcm9sbFRvQm90dG9tKCk7CgogICAgLy8gS2VlcCBmb2N1cyBvbiBpbnB1dAogICAgdGV4dGFyZWFSZWYuY3VycmVudD8uZm9jdXMoKTsKICB9OwoKICBjb25zdCBoYW5kbGVLZXlEb3duID0gKGU6IFJlYWN0LktleWJvYXJkRXZlbnQ8SFRNTFRleHRBcmVhRWxlbWVudD4pID0+IHsKICAgIGlmIChlLmtleSA9PT0gIkVudGVyIiAmJiAhZS5zaGlmdEtleSkgewogICAgICBlLnByZXZlbnREZWZhdWx0KCk7CiAgICAgIGhhbmRsZVN1Ym1pdChlKTsKICAgIH0KICB9OwoKICByZXR1cm4gKAogICAgPGRpdgogICAgICByZWY9e2NvbnRhaW5lclJlZn0KICAgICAgY2xhc3NOYW1lPXtjbigKICAgICAgICAiZmxleCBmbGV4LWNvbCBiZy1jYXJkIHRleHQtY2FyZC1mb3JlZ3JvdW5kIHJvdW5kZWQtbGcgYm9yZGVyIHNoYWRvdy1zbSIsCiAgICAgICAgY2xhc3NOYW1lCiAgICAgICl9CiAgICAgIHN0eWxlPXt7IGhlaWdodCB9fQogICAgPgogICAgICB7LyogTWVzc2FnZXMgQXJlYSAqL30KICAgICAgPGRpdiByZWY9e3Njcm9sbEFyZWFSZWZ9IGNsYXNzTmFtZT0iZmxleC0xIG92ZXJmbG93LWhpZGRlbiI+CiAgICAgICAge2Rpc3BsYXlNZXNzYWdlcy5sZW5ndGggPT09IDAgPyAoCiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBoLWZ1bGwgZmxleC1jb2wgcC00Ij4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggZmxleC0xIGZsZXgtY29sIGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciBnYXAtNiB0ZXh0LW11dGVkLWZvcmVncm91bmQiPgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGZsZXgtY29sIGl0ZW1zLWNlbnRlciBnYXAtMyI+CiAgICAgICAgICAgICAgICA8U3BhcmtsZXMgY2xhc3NOYW1lPSJzaXplLTEyIG9wYWNpdHktMjAiIC8+CiAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc20iPntlbXB0eVN0YXRlTWVzc2FnZX08L3A+CiAgICAgICAgICAgICAgPC9kaXY+CgogICAgICAgICAgICAgIHtzdWdnZXN0ZWRQcm9tcHRzICYmIHN1Z2dlc3RlZFByb21wdHMubGVuZ3RoID4gMCAmJiAoCiAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBtYXgtdy0yeGwgZmxleC13cmFwIGp1c3RpZnktY2VudGVyIGdhcC0yIj4KICAgICAgICAgICAgICAgICAge3N1Z2dlc3RlZFByb21wdHMubWFwKChwcm9tcHQsIGluZGV4KSA9PiAoCiAgICAgICAgICAgICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICAgICAgICAgICAga2V5PXtpbmRleH0KICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IG9uU2VuZE1lc3NhZ2UocHJvbXB0KX0KICAgICAgICAgICAgICAgICAgICAgIGRpc2FibGVkPXtpc0xvYWRpbmd9CiAgICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9InJvdW5kZWQtbGcgYm9yZGVyIGJvcmRlci1ib3JkZXIgYmctY2FyZCBweC00IHB5LTIgdGV4dC1zbSB0cmFuc2l0aW9uLWNvbG9ycyBob3ZlcjpiZy1hY2NlbnQgZGlzYWJsZWQ6Y3Vyc29yLW5vdC1hbGxvd2VkIGRpc2FibGVkOm9wYWNpdHktNTAiCiAgICAgICAgICAgICAgICAgICAgPgogICAgICAgICAgICAgICAgICAgICAge3Byb21wdH0KICAgICAgICAgICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICAgICAgICAgKSl9CiAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICApfQogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICkgOiAoCiAgICAgICAgICA8U2Nyb2xsQXJlYSBjbGFzc05hbWU9ImgtZnVsbCI+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGZsZXgtY29sIHNwYWNlLXktNCBwLTQiPgogICAgICAgICAgICAgIHtkaXNwbGF5TWVzc2FnZXMubWFwKChtZXNzYWdlLCBpbmRleCkgPT4gewogICAgICAgICAgICAgICAgLy8gQXBwbHkgbWluLWhlaWdodCB0byBsYXN0IG1lc3NhZ2Ugb25seSBpZiBOT1QgbG9hZGluZyAod2hlbiBsb2FkaW5nLCB0aGUgbG9hZGluZyBpbmRpY2F0b3IgZ2V0cyBpdCkKICAgICAgICAgICAgICAgIGNvbnN0IGlzTGFzdE1lc3NhZ2UgPSBpbmRleCA9PT0gZGlzcGxheU1lc3NhZ2VzLmxlbmd0aCAtIDE7CiAgICAgICAgICAgICAgICBjb25zdCBzaG91bGRBcHBseU1pbkhlaWdodCA9CiAgICAgICAgICAgICAgICAgIGlzTGFzdE1lc3NhZ2UgJiYgIWlzTG9hZGluZyAmJiBtaW5IZWlnaHRGb3JMYXN0TWVzc2FnZSA+IDA7CgogICAgICAgICAgICAgICAgcmV0dXJuICgKICAgICAgICAgICAgICAgICAgPGRpdgogICAgICAgICAgICAgICAgICAgIGtleT17aW5kZXh9CiAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtjbigKICAgICAgICAgICAgICAgICAgICAgICJmbGV4IGdhcC0zIiwKICAgICAgICAgICAgICAgICAgICAgIG1lc3NhZ2Uucm9sZSA9PT0gInVzZXIiCiAgICAgICAgICAgICAgICAgICAgICAgID8gImp1c3RpZnktZW5kIGl0ZW1zLXN0YXJ0IgogICAgICAgICAgICAgICAgICAgICAgICA6ICJqdXN0aWZ5LXN0YXJ0IGl0ZW1zLXN0YXJ0IgogICAgICAgICAgICAgICAgICAgICl9CiAgICAgICAgICAgICAgICAgICAgc3R5bGU9ewogICAgICAgICAgICAgICAgICAgICAgc2hvdWxkQXBwbHlNaW5IZWlnaHQKICAgICAgICAgICAgICAgICAgICAgICAgPyB7IG1pbkhlaWdodDogYCR7bWluSGVpZ2h0Rm9yTGFzdE1lc3NhZ2V9cHhgIH0KICAgICAgICAgICAgICAgICAgICAgICAgOiB1bmRlZmluZWQKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgICB7bWVzc2FnZS5yb2xlID09PSAiYXNzaXN0YW50IiAmJiAoCiAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic2l6ZS04IHNocmluay0wIG10LTEgcm91bmRlZC1mdWxsIGJnLXByaW1hcnkvMTAgZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIiPgogICAgICAgICAgICAgICAgICAgICAgICA8U3BhcmtsZXMgY2xhc3NOYW1lPSJzaXplLTQgdGV4dC1wcmltYXJ5IiAvPgogICAgICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICAgICAgKX0KCiAgICAgICAgICAgICAgICAgICAgPGRpdgogICAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtjbigKICAgICAgICAgICAgICAgICAgICAgICAgIm1heC13LVs4MCVdIHJvdW5kZWQtbGcgcHgtNCBweS0yLjUiLAogICAgICAgICAgICAgICAgICAgICAgICBtZXNzYWdlLnJvbGUgPT09ICJ1c2VyIgogICAgICAgICAgICAgICAgICAgICAgICAgID8gImJnLXByaW1hcnkgdGV4dC1wcmltYXJ5LWZvcmVncm91bmQiCiAgICAgICAgICAgICAgICAgICAgICAgICAgOiAiYmctbXV0ZWQgdGV4dC1mb3JlZ3JvdW5kIgogICAgICAgICAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICAgICAgICB7bWVzc2FnZS5yb2xlID09PSAiYXNzaXN0YW50IiA/ICgKICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InByb3NlIHByb3NlLXNtIGRhcms6cHJvc2UtaW52ZXJ0IG1heC13LW5vbmUiPgogICAgICAgICAgICAgICAgICAgICAgICAgIDxTdHJlYW1kb3duPnttZXNzYWdlLmNvbnRlbnR9PC9TdHJlYW1kb3duPgogICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgICAgICAgICkgOiAoCiAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0id2hpdGVzcGFjZS1wcmUtd3JhcCB0ZXh0LXNtIj4KICAgICAgICAgICAgICAgICAgICAgICAgICB7bWVzc2FnZS5jb250ZW50fQogICAgICAgICAgICAgICAgICAgICAgICA8L3A+CiAgICAgICAgICAgICAgICAgICAgICApfQogICAgICAgICAgICAgICAgICAgIDwvZGl2PgoKICAgICAgICAgICAgICAgICAgICB7bWVzc2FnZS5yb2xlID09PSAidXNlciIgJiYgKAogICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InNpemUtOCBzaHJpbmstMCBtdC0xIHJvdW5kZWQtZnVsbCBiZy1zZWNvbmRhcnkgZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIiPgogICAgICAgICAgICAgICAgICAgICAgICA8VXNlciBjbGFzc05hbWU9InNpemUtNCB0ZXh0LXNlY29uZGFyeS1mb3JlZ3JvdW5kIiAvPgogICAgICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICApOwogICAgICAgICAgICAgIH0pfQoKICAgICAgICAgICAgICB7aXNMb2FkaW5nICYmICgKICAgICAgICAgICAgICAgIDxkaXYKICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLXN0YXJ0IGdhcC0zIgogICAgICAgICAgICAgICAgICBzdHlsZT17CiAgICAgICAgICAgICAgICAgICAgbWluSGVpZ2h0Rm9yTGFzdE1lc3NhZ2UgPiAwCiAgICAgICAgICAgICAgICAgICAgICA/IHsgbWluSGVpZ2h0OiBgJHttaW5IZWlnaHRGb3JMYXN0TWVzc2FnZX1weGAgfQogICAgICAgICAgICAgICAgICAgICAgOiB1bmRlZmluZWQKICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgPgogICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic2l6ZS04IHNocmluay0wIG10LTEgcm91bmRlZC1mdWxsIGJnLXByaW1hcnkvMTAgZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIiPgogICAgICAgICAgICAgICAgICAgIDxTcGFya2xlcyBjbGFzc05hbWU9InNpemUtNCB0ZXh0LXByaW1hcnkiIC8+CiAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icm91bmRlZC1sZyBiZy1tdXRlZCBweC00IHB5LTIuNSI+CiAgICAgICAgICAgICAgICAgICAgPExvYWRlcjIgY2xhc3NOYW1lPSJzaXplLTQgYW5pbWF0ZS1zcGluIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCIgLz4KICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICApfQogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDwvU2Nyb2xsQXJlYT4KICAgICAgICApfQogICAgICA8L2Rpdj4KCiAgICAgIHsvKiBJbnB1dCBBcmVhICovfQogICAgICA8Zm9ybQogICAgICAgIHJlZj17aW5wdXRBcmVhUmVmfQogICAgICAgIG9uU3VibWl0PXtoYW5kbGVTdWJtaXR9CiAgICAgICAgY2xhc3NOYW1lPSJmbGV4IGdhcC0yIHAtNCBib3JkZXItdCBiZy1iYWNrZ3JvdW5kLzUwIGl0ZW1zLWVuZCIKICAgICAgPgogICAgICAgIDxUZXh0YXJlYQogICAgICAgICAgcmVmPXt0ZXh0YXJlYVJlZn0KICAgICAgICAgIHZhbHVlPXtpbnB1dH0KICAgICAgICAgIG9uQ2hhbmdlPXsoZSkgPT4gc2V0SW5wdXQoZS50YXJnZXQudmFsdWUpfQogICAgICAgICAgb25LZXlEb3duPXtoYW5kbGVLZXlEb3dufQogICAgICAgICAgcGxhY2Vob2xkZXI9e3BsYWNlaG9sZGVyfQogICAgICAgICAgY2xhc3NOYW1lPSJmbGV4LTEgbWF4LWgtMzIgcmVzaXplLW5vbmUgbWluLWgtOSIKICAgICAgICAgIHJvd3M9ezF9CiAgICAgICAgLz4KICAgICAgICA8QnV0dG9uCiAgICAgICAgICB0eXBlPSJzdWJtaXQiCiAgICAgICAgICBzaXplPSJpY29uIgogICAgICAgICAgZGlzYWJsZWQ9eyFpbnB1dC50cmltKCkgfHwgaXNMb2FkaW5nfQogICAgICAgICAgY2xhc3NOYW1lPSJzaHJpbmstMCBoLVszOHB4XSB3LVszOHB4XSIKICAgICAgICA+CiAgICAgICAgICB7aXNMb2FkaW5nID8gKAogICAgICAgICAgICA8TG9hZGVyMiBjbGFzc05hbWU9InNpemUtNCBhbmltYXRlLXNwaW4iIC8+CiAgICAgICAgICApIDogKAogICAgICAgICAgICA8U2VuZCBjbGFzc05hbWU9InNpemUtNCIgLz4KICAgICAgICAgICl9CiAgICAgICAgPC9CdXR0b24+CiAgICAgIDwvZm9ybT4KICAgIDwvZGl2PgogICk7Cn0K
+import { Button } from "@/components/ui/button";
+import { Textarea } from "@/components/ui/textarea";
+import { ScrollArea } from "@/components/ui/scroll-area";
+import { cn } from "@/lib/utils";
+import { Loader2, Send, User, Sparkles } from "lucide-react";
+import { useState, useEffect, useRef } from "react";
+import { Streamdown } from "streamdown";
+
+/**
+ * Message type matching server-side LLM Message interface
+ */
+export type Message = {
+  role: "system" | "user" | "assistant";
+  content: string;
+};
+
+export type AIChatBoxProps = {
+  /**
+   * Messages array to display in the chat.
+   * Should match the format used by invokeLLM on the server.
+   */
+  messages: Message[];
+
+  /**
+   * Callback when user sends a message.
+   * Typically you'll call a tRPC mutation here to invoke the LLM.
+   */
+  onSendMessage: (content: string) => void;
+
+  /**
+   * Whether the AI is currently generating a response
+   */
+  isLoading?: boolean;
+
+  /**
+   * Placeholder text for the input field
+   */
+  placeholder?: string;
+
+  /**
+   * Custom className for the container
+   */
+  className?: string;
+
+  /**
+   * Height of the chat box (default: 600px)
+   */
+  height?: string | number;
+
+  /**
+   * Empty state message to display when no messages
+   */
+  emptyStateMessage?: string;
+
+  /**
+   * Suggested prompts to display in empty state
+   * Click to send directly
+   */
+  suggestedPrompts?: string[];
+};
+
+/**
+ * A ready-to-use AI chat box component that integrates with the LLM system.
+ *
+ * Features:
+ * - Matches server-side Message interface for seamless integration
+ * - Markdown rendering with Streamdown
+ * - Auto-scrolls to latest message
+ * - Loading states
+ * - Uses global theme colors from index.css
+ *
+ * @example
+ * ```tsx
+ * const ChatPage = () => {
+ *   const [messages, setMessages] = useState<Message[]>([
+ *     { role: "system", content: "You are a helpful assistant." }
+ *   ]);
+ *
+ *   const chatMutation = trpc.ai.chat.useMutation({
+ *     onSuccess: (response) => {
+ *       // Assuming your tRPC endpoint returns the AI response as a string
+ *       setMessages(prev => [...prev, {
+ *         role: "assistant",
+ *         content: response
+ *       }]);
+ *     },
+ *     onError: (error) => {
+ *       console.error("Chat error:", error);
+ *       // Optionally show error message to user
+ *     }
+ *   });
+ *
+ *   const handleSend = (content: string) => {
+ *     const newMessages = [...messages, { role: "user", content }];
+ *     setMessages(newMessages);
+ *     chatMutation.mutate({ messages: newMessages });
+ *   };
+ *
+ *   return (
+ *     <AIChatBox
+ *       messages={messages}
+ *       onSendMessage={handleSend}
+ *       isLoading={chatMutation.isPending}
+ *       suggestedPrompts={[
+ *         "Explain quantum computing",
+ *         "Write a hello world in Python"
+ *       ]}
+ *     />
+ *   );
+ * };
+ * ```
+ */
+export function AIChatBox({
+  messages,
+  onSendMessage,
+  isLoading = false,
+  placeholder = "Type your message...",
+  className,
+  height = "600px",
+  emptyStateMessage = "Start a conversation with AI",
+  suggestedPrompts,
+}: AIChatBoxProps) {
+  const [input, setInput] = useState("");
+  const scrollAreaRef = useRef<HTMLDivElement>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
+  const inputAreaRef = useRef<HTMLFormElement>(null);
+  const textareaRef = useRef<HTMLTextAreaElement>(null);
+
+  // Filter out system messages
+  const displayMessages = messages.filter((msg) => msg.role !== "system");
+
+  // Calculate min-height for last assistant message to push user message to top
+  const [minHeightForLastMessage, setMinHeightForLastMessage] = useState(0);
+
+  useEffect(() => {
+    if (containerRef.current && inputAreaRef.current) {
+      const containerHeight = containerRef.current.offsetHeight;
+      const inputHeight = inputAreaRef.current.offsetHeight;
+      const scrollAreaHeight = containerHeight - inputHeight;
+
+      // Reserve space for:
+      // - padding (p-4 = 32px top+bottom)
+      // - user message: 40px (item height) + 16px (margin-top from space-y-4) = 56px
+      // Note: margin-bottom is not counted because it naturally pushes the assistant message down
+      const userMessageReservedHeight = 56;
+      const calculatedHeight = scrollAreaHeight - 32 - userMessageReservedHeight;
+
+      setMinHeightForLastMessage(Math.max(0, calculatedHeight));
+    }
+  }, []);
+
+  // Scroll to bottom helper function with smooth animation
+  const scrollToBottom = () => {
+    const viewport = scrollAreaRef.current?.querySelector(
+      '[data-radix-scroll-area-viewport]'
+    ) as HTMLDivElement;
+
+    if (viewport) {
+      requestAnimationFrame(() => {
+        viewport.scrollTo({
+          top: viewport.scrollHeight,
+          behavior: 'smooth'
+        });
+      });
+    }
+  };
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const trimmedInput = input.trim();
+    if (!trimmedInput || isLoading) return;
+
+    onSendMessage(trimmedInput);
+    setInput("");
+
+    // Scroll immediately after sending
+    scrollToBottom();
+
+    // Keep focus on input
+    textareaRef.current?.focus();
+  };
+
+  const handleKeyDown = (e: React.KeyboardEvent<HTMLTextAreaElement>) => {
+    if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();
+      handleSubmit(e);
+    }
+  };
+
+  return (
+    <div
+      ref={containerRef}
+      className={cn(
+        "flex flex-col bg-card text-card-foreground rounded-lg border shadow-sm",
+        className
+      )}
+      style={{ height }}
+    >
+      {/* Messages Area */}
+      <div ref={scrollAreaRef} className="flex-1 overflow-hidden">
+        {displayMessages.length === 0 ? (
+          <div className="flex h-full flex-col p-4">
+            <div className="flex flex-1 flex-col items-center justify-center gap-6 text-muted-foreground">
+              <div className="flex flex-col items-center gap-3">
+                <Sparkles className="size-12 opacity-20" />
+                <p className="text-sm">{emptyStateMessage}</p>
+              </div>
+
+              {suggestedPrompts && suggestedPrompts.length > 0 && (
+                <div className="flex max-w-2xl flex-wrap justify-center gap-2">
+                  {suggestedPrompts.map((prompt, index) => (
+                    <button
+                      key={index}
+                      onClick={() => onSendMessage(prompt)}
+                      disabled={isLoading}
+                      className="rounded-lg border border-border bg-card px-4 py-2 text-sm transition-colors hover:bg-accent disabled:cursor-not-allowed disabled:opacity-50"
+                    >
+                      {prompt}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+          </div>
+        ) : (
+          <ScrollArea className="h-full">
+            <div className="flex flex-col space-y-4 p-4">
+              {displayMessages.map((message, index) => {
+                // Apply min-height to last message only if NOT loading (when loading, the loading indicator gets it)
+                const isLastMessage = index === displayMessages.length - 1;
+                const shouldApplyMinHeight =
+                  isLastMessage && !isLoading && minHeightForLastMessage > 0;
+
+                return (
+                  <div
+                    key={index}
+                    className={cn(
+                      "flex gap-3",
+                      message.role === "user"
+                        ? "justify-end items-start"
+                        : "justify-start items-start"
+                    )}
+                    style={
+                      shouldApplyMinHeight
+                        ? { minHeight: `${minHeightForLastMessage}px` }
+                        : undefined
+                    }
+                  >
+                    {message.role === "assistant" && (
+                      <div className="size-8 shrink-0 mt-1 rounded-full bg-primary/10 flex items-center justify-center">
+                        <Sparkles className="size-4 text-primary" />
+                      </div>
+                    )}
+
+                    <div
+                      className={cn(
+                        "max-w-[80%] rounded-lg px-4 py-2.5",
+                        message.role === "user"
+                          ? "bg-primary text-primary-foreground"
+                          : "bg-muted text-foreground"
+                      )}
+                    >
+                      {message.role === "assistant" ? (
+                        <div className="prose prose-sm dark:prose-invert max-w-none">
+                          <Streamdown>{message.content}</Streamdown>
+                        </div>
+                      ) : (
+                        <p className="whitespace-pre-wrap text-sm">
+                          {message.content}
+                        </p>
+                      )}
+                    </div>
+
+                    {message.role === "user" && (
+                      <div className="size-8 shrink-0 mt-1 rounded-full bg-secondary flex items-center justify-center">
+                        <User className="size-4 text-secondary-foreground" />
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+
+              {isLoading && (
+                <div
+                  className="flex items-start gap-3"
+                  style={
+                    minHeightForLastMessage > 0
+                      ? { minHeight: `${minHeightForLastMessage}px` }
+                      : undefined
+                  }
+                >
+                  <div className="size-8 shrink-0 mt-1 rounded-full bg-primary/10 flex items-center justify-center">
+                    <Sparkles className="size-4 text-primary" />
+                  </div>
+                  <div className="rounded-lg bg-muted px-4 py-2.5">
+                    <Loader2 className="size-4 animate-spin text-muted-foreground" />
+                  </div>
+                </div>
+              )}
+            </div>
+          </ScrollArea>
+        )}
+      </div>
+
+      {/* Input Area */}
+      <form
+        ref={inputAreaRef}
+        onSubmit={handleSubmit}
+        className="flex gap-2 p-4 border-t bg-background/50 items-end"
+      >
+        <Textarea
+          ref={textareaRef}
+          value={input}
+          onChange={(e) => setInput(e.target.value)}
+          onKeyDown={handleKeyDown}
+          placeholder={placeholder}
+          className="flex-1 max-h-32 resize-none min-h-9"
+          rows={1}
+        />
+        <Button
+          type="submit"
+          size="icon"
+          disabled={!input.trim() || isLoading}
+          className="shrink-0 h-[38px] w-[38px]"
+        >
+          {isLoading ? (
+            <Loader2 className="size-4 animate-spin" />
+          ) : (
+            <Send className="size-4" />
+          )}
+        </Button>
+      </form>
+    </div>
+  );
+}

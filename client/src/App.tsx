@@ -1,1 +1,66 @@
-aW1wb3J0IHsgVG9hc3RlciB9IGZyb20gIkAvY29tcG9uZW50cy91aS9zb25uZXIiOwppbXBvcnQgeyBUb29sdGlwUHJvdmlkZXIgfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvdG9vbHRpcCI7CmltcG9ydCBBZG1pbiBmcm9tICJAL3BhZ2VzL0FkbWluIjsKaW1wb3J0IENoZWNraW4gZnJvbSAiQC9wYWdlcy9DaGVja2luIjsKaW1wb3J0IENvbW11bml0eSBmcm9tICJAL3BhZ2VzL0NvbW11bml0eSI7CmltcG9ydCBDb250ZW50RGV0YWlsIGZyb20gIkAvcGFnZXMvQ29udGVudERldGFpbCI7CmltcG9ydCBFdmVudHMgZnJvbSAiQC9wYWdlcy9FdmVudHMiOwppbXBvcnQgTGlicmFyeSBmcm9tICJAL3BhZ2VzL0xpYnJhcnkiOwppbXBvcnQgTWVtYmVyc2hpcCBmcm9tICJAL3BhZ2VzL01lbWJlcnNoaXAiOwppbXBvcnQgTm90Rm91bmQgZnJvbSAiQC9wYWdlcy9Ob3RGb3VuZCI7CmltcG9ydCBRdWVzdGlvbkRldGFpbCBmcm9tICJAL3BhZ2VzL1F1ZXN0aW9uRGV0YWlsIjsKaW1wb3J0IFJlc291cmNlcyBmcm9tICJAL3BhZ2VzL1Jlc291cmNlcyI7CmltcG9ydCBUb3BpY0RldGFpbCBmcm9tICJAL3BhZ2VzL1RvcGljRGV0YWlsIjsKaW1wb3J0IFRvcGljcyBmcm9tICJAL3BhZ2VzL1RvcGljcyI7CmltcG9ydCB7IFJvdXRlLCBTd2l0Y2ggfSBmcm9tICJ3b3V0ZXIiOwppbXBvcnQgRXJyb3JCb3VuZGFyeSBmcm9tICIuL2NvbXBvbmVudHMvRXJyb3JCb3VuZGFyeSI7CmltcG9ydCB7IFRoZW1lUHJvdmlkZXIgfSBmcm9tICIuL2NvbnRleHRzL1RoZW1lQ29udGV4dCI7CmltcG9ydCBIb21lIGZyb20gIi4vcGFnZXMvSG9tZSI7CgpmdW5jdGlvbiBSb3V0ZXIoKSB7CiAgLy8gbWFrZSBzdXJlIHRvIGNvbnNpZGVyIGlmIHlvdSBuZWVkIGF1dGhlbnRpY2F0aW9uIGZvciBjZXJ0YWluIHJvdXRlcwogIHJldHVybiAoCiAgICA8U3dpdGNoPgogICAgICA8Um91dGUgcGF0aD17Ii8ifSBjb21wb25lbnQ9e0hvbWV9IC8+CiAgICAgIDxSb3V0ZSBwYXRoPXsiL21lbWJlcnNoaXAifSBjb21wb25lbnQ9e01lbWJlcnNoaXB9IC8+CiAgICAgIDxSb3V0ZSBwYXRoPXsiL2xpYnJhcnkifSBjb21wb25lbnQ9e0xpYnJhcnl9IC8+CiAgICAgIDxSb3V0ZSBwYXRoPXsiL2xpYnJhcnkvOmlkIn0gY29tcG9uZW50PXtDb250ZW50RGV0YWlsfSAvPgogICAgICA8Um91dGUgcGF0aD17Ii90b3BpY3MifSBjb21wb25lbnQ9e1RvcGljc30gLz4KICAgICAgPFJvdXRlIHBhdGg9eyIvdG9waWNzLzppZCJ9IGNvbXBvbmVudD17VG9waWNEZXRhaWx9IC8+CiAgICAgIDxSb3V0ZSBwYXRoPXsiL2NvbW11bml0eSJ9IGNvbXBvbmVudD17Q29tbXVuaXR5fSAvPgogICAgICA8Um91dGUgcGF0aD17Ii9jb21tdW5pdHkvOmlkIn0gY29tcG9uZW50PXtRdWVzdGlvbkRldGFpbH0gLz4KICAgICAgPFJvdXRlIHBhdGg9eyIvY2hlY2tpbiJ9IGNvbXBvbmVudD17Q2hlY2tpbn0gLz4KICAgICAgPFJvdXRlIHBhdGg9eyIvZXZlbnRzIn0gY29tcG9uZW50PXtFdmVudHN9IC8+CiAgICAgIDxSb3V0ZSBwYXRoPXsiL3Jlc291cmNlcyJ9IGNvbXBvbmVudD17UmVzb3VyY2VzfSAvPgogICAgICA8Um91dGUgcGF0aD17Ii9hZG1pbiJ9IGNvbXBvbmVudD17QWRtaW59IC8+CiAgICAgIDxSb3V0ZSBwYXRoPXsiLzQwNCJ9IGNvbXBvbmVudD17Tm90Rm91bmR9IC8+CiAgICAgIHsvKiBGaW5hbCBmYWxsYmFjayByb3V0ZSAqL30KICAgICAgPFJvdXRlIGNvbXBvbmVudD17Tm90Rm91bmR9IC8+CiAgICA8L1N3aXRjaD4KICApOwp9CgovLyBOT1RFOiBBYm91dCBUaGVtZQovLyAtIEZpcnN0IGNob29zZSBhIGRlZmF1bHQgdGhlbWUgYWNjb3JkaW5nIHRvIHlvdXIgZGVzaWduIHN0eWxlIChkYXJrIG9yIGxpZ2h0IGJnKSwgdGhhbiBjaGFuZ2UgY29sb3IgcGFsZXR0ZSBpbiBpbmRleC5jc3MKLy8gICB0byBrZWVwIGNvbnNpc3RlbnQgZm9yZWdyb3VuZC9iYWNrZ3JvdW5kIGNvbG9yIGFjcm9zcyBjb21wb25lbnRzCi8vIC0gSWYgeW91IHdhbnQgdG8gbWFrZSB0aGVtZSBzd2l0Y2hhYmxlLCBwYXNzIGBzd2l0Y2hhYmxlYCBUaGVtZVByb3ZpZGVyIGFuZCB1c2UgYHVzZVRoZW1lYCBob29rCgpmdW5jdGlvbiBBcHAoKSB7CiAgcmV0dXJuICgKICAgIDxFcnJvckJvdW5kYXJ5PgogICAgICA8VGhlbWVQcm92aWRlcgogICAgICAgIGRlZmF1bHRUaGVtZT0ibGlnaHQiCiAgICAgICAgLy8gc3dpdGNoYWJsZQogICAgICA+CiAgICAgICAgPFRvb2x0aXBQcm92aWRlcj4KICAgICAgICAgIDxUb2FzdGVyIC8+CiAgICAgICAgICA8Um91dGVyIC8+CiAgICAgICAgPC9Ub29sdGlwUHJvdmlkZXI+CiAgICAgIDwvVGhlbWVQcm92aWRlcj4KICAgIDwvRXJyb3JCb3VuZGFyeT4KICApOwp9CgpleHBvcnQgZGVmYXVsdCBBcHA7Cg==
+import { Toaster } from "@/components/ui/sonner";
+import { TooltipProvider } from "@/components/ui/tooltip";
+import Admin from "@/pages/Admin";
+import Checkin from "@/pages/Checkin";
+import Community from "@/pages/Community";
+import ContentDetail from "@/pages/ContentDetail";
+import Events from "@/pages/Events";
+import Library from "@/pages/Library";
+import LearningCenter from "@/pages/LearningCenter";
+import Membership from "@/pages/Membership";
+import NotFound from "@/pages/NotFound";
+import QuestionDetail from "@/pages/QuestionDetail";
+import Resources from "@/pages/Resources";
+import TopicDetail from "@/pages/TopicDetail";
+import Topics from "@/pages/Topics";
+import { Route, Switch } from "wouter";
+import ErrorBoundary from "./components/ErrorBoundary";
+import { ThemeProvider } from "./contexts/ThemeContext";
+import Home from "./pages/Home";
+
+function Router() {
+  // make sure to consider if you need authentication for certain routes
+  return (
+    <Switch>
+      <Route path={"/"} component={Home} />
+      <Route path={"/membership"} component={Membership} />
+      <Route path={"/learn"} component={LearningCenter} />
+      <Route path={"/library"} component={Library} />
+      <Route path={"/library/:id"} component={ContentDetail} />
+      <Route path={"/topics"} component={Topics} />
+      <Route path={"/topics/:id"} component={TopicDetail} />
+      <Route path={"/community"} component={Community} />
+      <Route path={"/community/:id"} component={QuestionDetail} />
+      <Route path={"/checkin"} component={Checkin} />
+      <Route path={"/events"} component={Events} />
+      <Route path={"/resources"} component={Resources} />
+      <Route path={"/admin"} component={Admin} />
+      <Route path={"/404"} component={NotFound} />
+      {/* Final fallback route */}
+      <Route component={NotFound} />
+    </Switch>
+  );
+}
+
+// NOTE: About Theme
+// - First choose a default theme according to your design style (dark or light bg), than change color palette in index.css
+//   to keep consistent foreground/background color across components
+// - If you want to make theme switchable, pass `switchable` ThemeProvider and use `useTheme` hook
+
+function App() {
+  return (
+    <ErrorBoundary>
+      <ThemeProvider
+        defaultTheme="light"
+        // switchable
+      >
+        <TooltipProvider>
+          <Toaster />
+          <Router />
+        </TooltipProvider>
+      </ThemeProvider>
+    </ErrorBoundary>
+  );
+}
+
+export default App;

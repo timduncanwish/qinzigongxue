@@ -1,1 +1,319 @@
-LyoqCiAqIEdvb2dsZSBNYXBzIEFQSSBJbnRlZ3JhdGlvbiBmb3IgTWFudXMgV2ViRGV2IFRlbXBsYXRlcwogKiAKICogTWFpbiBmdW5jdGlvbjogbWFrZVJlcXVlc3Q8VD4oZW5kcG9pbnQsIHBhcmFtcykgLSBNYWtlcyBhdXRoZW50aWNhdGVkIHJlcXVlc3RzIHRvIEdvb2dsZSBNYXBzIEFQSXMKICogQWxsIGNyZWRlbnRpYWxzIGFyZSBhdXRvbWF0aWNhbGx5IGluamVjdGVkLiBBcnJheSBwYXJhbWV0ZXJzIHVzZSB8IGFzIHNlcGFyYXRvci4KICogCiAqIFNlZSBBUEkgZXhhbXBsZXMgYmVsb3cgdGhlIHR5cGUgZGVmaW5pdGlvbnMgZm9yIHVzYWdlIHBhdHRlcm5zLgogKi8KCmltcG9ydCB7IEVOViB9IGZyb20gIi4vZW52IjsKCi8vID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KLy8gQ29uZmlndXJhdGlvbgovLyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09Cgp0eXBlIE1hcHNDb25maWcgPSB7CiAgYmFzZVVybDogc3RyaW5nOwogIGFwaUtleTogc3RyaW5nOwp9OwoKZnVuY3Rpb24gZ2V0TWFwc0NvbmZpZygpOiBNYXBzQ29uZmlnIHsKICBjb25zdCBiYXNlVXJsID0gRU5WLmZvcmdlQXBpVXJsOwogIGNvbnN0IGFwaUtleSA9IEVOVi5mb3JnZUFwaUtleTsKCiAgaWYgKCFiYXNlVXJsIHx8ICFhcGlLZXkpIHsKICAgIHRocm93IG5ldyBFcnJvcigKICAgICAgIkdvb2dsZSBNYXBzIHByb3h5IGNyZWRlbnRpYWxzIG1pc3Npbmc6IHNldCBCVUlMVF9JTl9GT1JHRV9BUElfVVJMIGFuZCBCVUlMVF9JTl9GT1JHRV9BUElfS0VZIgogICAgKTsKICB9CgogIHJldHVybiB7CiAgICBiYXNlVXJsOiBiYXNlVXJsLnJlcGxhY2UoL1wvKyQvLCAiIiksCiAgICBhcGlLZXksCiAgfTsKfQoKLy8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQovLyBDb3JlIFJlcXVlc3QgSGFuZGxlcgovLyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CgppbnRlcmZhY2UgUmVxdWVzdE9wdGlvbnMgewogIG1ldGhvZD86ICJHRVQiIHwgIlBPU1QiOwogIGJvZHk/OiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPjsKfQoKLyoqCiAqIE1ha2UgYXV0aGVudGljYXRlZCByZXF1ZXN0cyB0byBHb29nbGUgTWFwcyBBUElzCiAqIAogKiBAcGFyYW0gZW5kcG9pbnQgLSBUaGUgQVBJIGVuZHBvaW50IChlLmcuLCAiL21hcHMvYXBpL2dlb2NvZGUvanNvbiIpCiAqIEBwYXJhbSBwYXJhbXMgLSBRdWVyeSBwYXJhbWV0ZXJzIGZvciB0aGUgcmVxdWVzdAogKiBAcGFyYW0gb3B0aW9ucyAtIEFkZGl0aW9uYWwgcmVxdWVzdCBvcHRpb25zCiAqIEByZXR1cm5zIFRoZSBBUEkgcmVzcG9uc2UKICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBtYWtlUmVxdWVzdDxUID0gdW5rbm93bj4oCiAgZW5kcG9pbnQ6IHN0cmluZywKICBwYXJhbXM6IFJlY29yZDxzdHJpbmcsIHVua25vd24+ID0ge30sCiAgb3B0aW9uczogUmVxdWVzdE9wdGlvbnMgPSB7fQopOiBQcm9taXNlPFQ+IHsKICBjb25zdCB7IGJhc2VVcmwsIGFwaUtleSB9ID0gZ2V0TWFwc0NvbmZpZygpOwoKICAvLyBDb25zdHJ1Y3QgZnVsbCBVUkw6IGJhc2VVcmwgKyAvdjEvbWFwcy9wcm94eSArIGVuZHBvaW50CiAgY29uc3QgdXJsID0gbmV3IFVSTChgJHtiYXNlVXJsfS92MS9tYXBzL3Byb3h5JHtlbmRwb2ludH1gKTsKCiAgLy8gQWRkIEFQSSBrZXkgYXMgcXVlcnkgcGFyYW1ldGVyIChzdGFuZGFyZCBHb29nbGUgTWFwcyBBUEkgYXV0aGVudGljYXRpb24pCiAgdXJsLnNlYXJjaFBhcmFtcy5hcHBlbmQoImtleSIsIGFwaUtleSk7CgogIC8vIEFkZCBvdGhlciBxdWVyeSBwYXJhbWV0ZXJzCiAgT2JqZWN0LmVudHJpZXMocGFyYW1zKS5mb3JFYWNoKChba2V5LCB2YWx1ZV0pID0+IHsKICAgIGlmICh2YWx1ZSAhPT0gdW5kZWZpbmVkICYmIHZhbHVlICE9PSBudWxsKSB7CiAgICAgIHVybC5zZWFyY2hQYXJhbXMuYXBwZW5kKGtleSwgU3RyaW5nKHZhbHVlKSk7CiAgICB9CiAgfSk7CgogIGNvbnN0IHJlc3BvbnNlID0gYXdhaXQgZmV0Y2godXJsLnRvU3RyaW5nKCksIHsKICAgIG1ldGhvZDogb3B0aW9ucy5tZXRob2QgfHwgIkdFVCIsCiAgICBoZWFkZXJzOiB7CiAgICAgICJDb250ZW50LVR5cGUiOiAiYXBwbGljYXRpb24vanNvbiIsCiAgICB9LAogICAgYm9keTogb3B0aW9ucy5ib2R5ID8gSlNPTi5zdHJpbmdpZnkob3B0aW9ucy5ib2R5KSA6IHVuZGVmaW5lZCwKICB9KTsKCiAgaWYgKCFyZXNwb25zZS5vaykgewogICAgY29uc3QgZXJyb3JUZXh0ID0gYXdhaXQgcmVzcG9uc2UudGV4dCgpOwogICAgdGhyb3cgbmV3IEVycm9yKAogICAgICBgR29vZ2xlIE1hcHMgQVBJIHJlcXVlc3QgZmFpbGVkICgke3Jlc3BvbnNlLnN0YXR1c30gJHtyZXNwb25zZS5zdGF0dXNUZXh0fSk6ICR7ZXJyb3JUZXh0fWAKICAgICk7CiAgfQoKICByZXR1cm4gKGF3YWl0IHJlc3BvbnNlLmpzb24oKSkgYXMgVDsKfQoKLy8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQovLyBUeXBlIERlZmluaXRpb25zCi8vID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KCmV4cG9ydCB0eXBlIFRyYXZlbE1vZGUgPSAiZHJpdmluZyIgfCAid2Fsa2luZyIgfCAiYmljeWNsaW5nIiB8ICJ0cmFuc2l0IjsKZXhwb3J0IHR5cGUgTWFwVHlwZSA9ICJyb2FkbWFwIiB8ICJzYXRlbGxpdGUiIHwgInRlcnJhaW4iIHwgImh5YnJpZCI7CmV4cG9ydCB0eXBlIFNwZWVkVW5pdCA9ICJLUEgiIHwgIk1QSCI7CgpleHBvcnQgdHlwZSBMYXRMbmcgPSB7CiAgbGF0OiBudW1iZXI7CiAgbG5nOiBudW1iZXI7Cn07CgpleHBvcnQgdHlwZSBEaXJlY3Rpb25zUmVzdWx0ID0gewogIHJvdXRlczogQXJyYXk8ewogICAgbGVnczogQXJyYXk8ewogICAgICBkaXN0YW5jZTogeyB0ZXh0OiBzdHJpbmc7IHZhbHVlOiBudW1iZXIgfTsKICAgICAgZHVyYXRpb246IHsgdGV4dDogc3RyaW5nOyB2YWx1ZTogbnVtYmVyIH07CiAgICAgIHN0YXJ0X2FkZHJlc3M6IHN0cmluZzsKICAgICAgZW5kX2FkZHJlc3M6IHN0cmluZzsKICAgICAgc3RhcnRfbG9jYXRpb246IExhdExuZzsKICAgICAgZW5kX2xvY2F0aW9uOiBMYXRMbmc7CiAgICAgIHN0ZXBzOiBBcnJheTx7CiAgICAgICAgZGlzdGFuY2U6IHsgdGV4dDogc3RyaW5nOyB2YWx1ZTogbnVtYmVyIH07CiAgICAgICAgZHVyYXRpb246IHsgdGV4dDogc3RyaW5nOyB2YWx1ZTogbnVtYmVyIH07CiAgICAgICAgaHRtbF9pbnN0cnVjdGlvbnM6IHN0cmluZzsKICAgICAgICB0cmF2ZWxfbW9kZTogc3RyaW5nOwogICAgICAgIHN0YXJ0X2xvY2F0aW9uOiBMYXRMbmc7CiAgICAgICAgZW5kX2xvY2F0aW9uOiBMYXRMbmc7CiAgICAgIH0+OwogICAgfT47CiAgICBvdmVydmlld19wb2x5bGluZTogeyBwb2ludHM6IHN0cmluZyB9OwogICAgc3VtbWFyeTogc3RyaW5nOwogICAgd2FybmluZ3M6IHN0cmluZ1tdOwogICAgd2F5cG9pbnRfb3JkZXI6IG51bWJlcltdOwogIH0+OwogIHN0YXR1czogc3RyaW5nOwp9OwoKZXhwb3J0IHR5cGUgRGlzdGFuY2VNYXRyaXhSZXN1bHQgPSB7CiAgcm93czogQXJyYXk8ewogICAgZWxlbWVudHM6IEFycmF5PHsKICAgICAgZGlzdGFuY2U6IHsgdGV4dDogc3RyaW5nOyB2YWx1ZTogbnVtYmVyIH07CiAgICAgIGR1cmF0aW9uOiB7IHRleHQ6IHN0cmluZzsgdmFsdWU6IG51bWJlciB9OwogICAgICBzdGF0dXM6IHN0cmluZzsKICAgIH0+OwogIH0+OwogIG9yaWdpbl9hZGRyZXNzZXM6IHN0cmluZ1tdOwogIGRlc3RpbmF0aW9uX2FkZHJlc3Nlczogc3RyaW5nW107CiAgc3RhdHVzOiBzdHJpbmc7Cn07CgpleHBvcnQgdHlwZSBHZW9jb2RpbmdSZXN1bHQgPSB7CiAgcmVzdWx0czogQXJyYXk8ewogICAgYWRkcmVzc19jb21wb25lbnRzOiBBcnJheTx7CiAgICAgIGxvbmdfbmFtZTogc3RyaW5nOwogICAgICBzaG9ydF9uYW1lOiBzdHJpbmc7CiAgICAgIHR5cGVzOiBzdHJpbmdbXTsKICAgIH0+OwogICAgZm9ybWF0dGVkX2FkZHJlc3M6IHN0cmluZzsKICAgIGdlb21ldHJ5OiB7CiAgICAgIGxvY2F0aW9uOiBMYXRMbmc7CiAgICAgIGxvY2F0aW9uX3R5cGU6IHN0cmluZzsKICAgICAgdmlld3BvcnQ6IHsKICAgICAgICBub3J0aGVhc3Q6IExhdExuZzsKICAgICAgICBzb3V0aHdlc3Q6IExhdExuZzsKICAgICAgfTsKICAgIH07CiAgICBwbGFjZV9pZDogc3RyaW5nOwogICAgdHlwZXM6IHN0cmluZ1tdOwogIH0+OwogIHN0YXR1czogc3RyaW5nOwp9OwoKZXhwb3J0IHR5cGUgUGxhY2VzU2VhcmNoUmVzdWx0ID0gewogIHJlc3VsdHM6IEFycmF5PHsKICAgIHBsYWNlX2lkOiBzdHJpbmc7CiAgICBuYW1lOiBzdHJpbmc7CiAgICBmb3JtYXR0ZWRfYWRkcmVzczogc3RyaW5nOwogICAgZ2VvbWV0cnk6IHsKICAgICAgbG9jYXRpb246IExhdExuZzsKICAgIH07CiAgICByYXRpbmc/OiBudW1iZXI7CiAgICB1c2VyX3JhdGluZ3NfdG90YWw/OiBudW1iZXI7CiAgICBidXNpbmVzc19zdGF0dXM/OiBzdHJpbmc7CiAgICB0eXBlczogc3RyaW5nW107CiAgfT47CiAgc3RhdHVzOiBzdHJpbmc7Cn07CgpleHBvcnQgdHlwZSBQbGFjZURldGFpbHNSZXN1bHQgPSB7CiAgcmVzdWx0OiB7CiAgICBwbGFjZV9pZDogc3RyaW5nOwogICAgbmFtZTogc3RyaW5nOwogICAgZm9ybWF0dGVkX2FkZHJlc3M6IHN0cmluZzsKICAgIGZvcm1hdHRlZF9waG9uZV9udW1iZXI/OiBzdHJpbmc7CiAgICBpbnRlcm5hdGlvbmFsX3Bob25lX251bWJlcj86IHN0cmluZzsKICAgIHdlYnNpdGU/OiBzdHJpbmc7CiAgICByYXRpbmc/OiBudW1iZXI7CiAgICB1c2VyX3JhdGluZ3NfdG90YWw/OiBudW1iZXI7CiAgICByZXZpZXdzPzogQXJyYXk8ewogICAgICBhdXRob3JfbmFtZTogc3RyaW5nOwogICAgICByYXRpbmc6IG51bWJlcjsKICAgICAgdGV4dDogc3RyaW5nOwogICAgICB0aW1lOiBudW1iZXI7CiAgICB9PjsKICAgIG9wZW5pbmdfaG91cnM/OiB7CiAgICAgIG9wZW5fbm93OiBib29sZWFuOwogICAgICB3ZWVrZGF5X3RleHQ6IHN0cmluZ1tdOwogICAgfTsKICAgIGdlb21ldHJ5OiB7CiAgICAgIGxvY2F0aW9uOiBMYXRMbmc7CiAgICB9OwogIH07CiAgc3RhdHVzOiBzdHJpbmc7Cn07CgpleHBvcnQgdHlwZSBFbGV2YXRpb25SZXN1bHQgPSB7CiAgcmVzdWx0czogQXJyYXk8ewogICAgZWxldmF0aW9uOiBudW1iZXI7CiAgICBsb2NhdGlvbjogTGF0TG5nOwogICAgcmVzb2x1dGlvbjogbnVtYmVyOwogIH0+OwogIHN0YXR1czogc3RyaW5nOwp9OwoKZXhwb3J0IHR5cGUgVGltZVpvbmVSZXN1bHQgPSB7CiAgZHN0T2Zmc2V0OiBudW1iZXI7CiAgcmF3T2Zmc2V0OiBudW1iZXI7CiAgc3RhdHVzOiBzdHJpbmc7CiAgdGltZVpvbmVJZDogc3RyaW5nOwogIHRpbWVab25lTmFtZTogc3RyaW5nOwp9OwoKZXhwb3J0IHR5cGUgUm9hZHNSZXN1bHQgPSB7CiAgc25hcHBlZFBvaW50czogQXJyYXk8ewogICAgbG9jYXRpb246IExhdExuZzsKICAgIG9yaWdpbmFsSW5kZXg/OiBudW1iZXI7CiAgICBwbGFjZUlkOiBzdHJpbmc7CiAgfT47Cn07CgovLyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09Ci8vIEdvb2dsZSBNYXBzIEFQSSBSZWZlcmVuY2UKLy8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQoKLyoqCiAqIEdFT0NPRElORyAtIENvbnZlcnQgYmV0d2VlbiBhZGRyZXNzZXMgYW5kIGNvb3JkaW5hdGVzCiAqIEVuZHBvaW50OiAvbWFwcy9hcGkvZ2VvY29kZS9qc29uCiAqIElucHV0OiB7IGFkZHJlc3M6IHN0cmluZyB9IE9SIHsgbGF0bG5nOiBzdHJpbmcgfSAgLy8gbGF0bG5nOiAiMzcuNDIsLTEyMi4wOCIKICogT3V0cHV0OiBHZW9jb2RpbmdSZXN1bHQgIC8vIHJlc3VsdHNbMF0uZ2VvbWV0cnkubG9jYXRpb24sIHJlc3VsdHNbMF0uZm9ybWF0dGVkX2FkZHJlc3MKICovCgovKioKICogRElSRUNUSU9OUyAtIEdldCBuYXZpZ2F0aW9uIHJvdXRlcyBiZXR3ZWVuIGxvY2F0aW9ucwogKiBFbmRwb2ludDogL21hcHMvYXBpL2RpcmVjdGlvbnMvanNvbgogKiBJbnB1dDogeyBvcmlnaW46IHN0cmluZywgZGVzdGluYXRpb246IHN0cmluZywgbW9kZT86IFRyYXZlbE1vZGUsIHdheXBvaW50cz86IHN0cmluZywgYWx0ZXJuYXRpdmVzPzogYm9vbGVhbiB9CiAqIE91dHB1dDogRGlyZWN0aW9uc1Jlc3VsdCAgLy8gcm91dGVzWzBdLmxlZ3NbMF0uZGlzdGFuY2UsIGR1cmF0aW9uLCBzdGVwcwogKi8KCi8qKgogKiBESVNUQU5DRSBNQVRSSVggLSBDYWxjdWxhdGUgdHJhdmVsIHRpbWVzL2Rpc3RhbmNlcyBmb3IgbXVsdGlwbGUgb3JpZ2luLWRlc3RpbmF0aW9uIHBhaXJzCiAqIEVuZHBvaW50OiAvbWFwcy9hcGkvZGlzdGFuY2VtYXRyaXgvanNvbgogKiBJbnB1dDogeyBvcmlnaW5zOiBzdHJpbmcsIGRlc3RpbmF0aW9uczogc3RyaW5nLCBtb2RlPzogVHJhdmVsTW9kZSwgdW5pdHM/OiAibWV0cmljInwiaW1wZXJpYWwiIH0gIC8vIG9yaWdpbnM6ICJOWUN8Qm9zdG9uIgogKiBPdXRwdXQ6IERpc3RhbmNlTWF0cml4UmVzdWx0ICAvLyByb3dzWzBdLmVsZW1lbnRzWzFdID0gZmlyc3Qgb3JpZ2luIHRvIHNlY29uZCBkZXN0aW5hdGlvbgogKi8KCi8qKgogKiBQTEFDRSBTRUFSQ0ggLSBGaW5kIGJ1c2luZXNzZXMvUE9JcyBieSB0ZXh0IHF1ZXJ5CiAqIEVuZHBvaW50OiAvbWFwcy9hcGkvcGxhY2UvdGV4dHNlYXJjaC9qc29uCiAqIElucHV0OiB7IHF1ZXJ5OiBzdHJpbmcsIGxvY2F0aW9uPzogc3RyaW5nLCByYWRpdXM/OiBudW1iZXIsIHR5cGU/OiBzdHJpbmcgfSAgLy8gbG9jYXRpb246ICI0MC43LC03NC4wIgogKiBPdXRwdXQ6IFBsYWNlc1NlYXJjaFJlc3VsdCAgLy8gcmVzdWx0c1tdLm5hbWUsIHJhdGluZywgZ2VvbWV0cnkubG9jYXRpb24sIHBsYWNlX2lkCiAqLwoKLyoqCiAqIE5FQVJCWSBTRUFSQ0ggLSBGaW5kIHBsYWNlcyBuZWFyIGEgc3BlY2lmaWMgbG9jYXRpb24KICogRW5kcG9pbnQ6IC9tYXBzL2FwaS9wbGFjZS9uZWFyYnlzZWFyY2gvanNvbgogKiBJbnB1dDogeyBsb2NhdGlvbjogc3RyaW5nLCByYWRpdXM6IG51bWJlciwgdHlwZT86IHN0cmluZywga2V5d29yZD86IHN0cmluZyB9ICAvLyBsb2NhdGlvbjogIjQwLjcsLTc0LjAiCiAqIE91dHB1dDogUGxhY2VzU2VhcmNoUmVzdWx0CiAqLwoKLyoqCiAqIFBMQUNFIERFVEFJTFMgLSBHZXQgY29tcHJlaGVuc2l2ZSBpbmZvcm1hdGlvbiBhYm91dCBhIHNwZWNpZmljIHBsYWNlCiAqIEVuZHBvaW50OiAvbWFwcy9hcGkvcGxhY2UvZGV0YWlscy9qc29uCiAqIElucHV0OiB7IHBsYWNlX2lkOiBzdHJpbmcsIGZpZWxkcz86IHN0cmluZyB9ICAvLyBmaWVsZHM6ICJuYW1lLHJhdGluZyxvcGVuaW5nX2hvdXJzLHdlYnNpdGUiCiAqIE91dHB1dDogUGxhY2VEZXRhaWxzUmVzdWx0ICAvLyByZXN1bHQubmFtZSwgcmF0aW5nLCBvcGVuaW5nX2hvdXJzLCBldGMuCiAqLwoKLyoqCiAqIEVMRVZBVElPTiAtIEdldCBhbHRpdHVkZSBkYXRhIGZvciBnZW9ncmFwaGljIHBvaW50cwogKiBFbmRwb2ludDogL21hcHMvYXBpL2VsZXZhdGlvbi9qc29uCiAqIElucHV0OiB7IGxvY2F0aW9ucz86IHN0cmluZywgcGF0aD86IHN0cmluZywgc2FtcGxlcz86IG51bWJlciB9ICAvLyBsb2NhdGlvbnM6ICIzOS43MywtMTA0Ljk4fDM2LjQ1LC0xMTYuODYiCiAqIE91dHB1dDogRWxldmF0aW9uUmVzdWx0ICAvLyByZXN1bHRzW10uZWxldmF0aW9uIChtZXRlcnMpCiAqLwoKLyoqCiAqIFRJTUUgWk9ORSAtIEdldCB0aW1lem9uZSBpbmZvcm1hdGlvbiBmb3IgYSBsb2NhdGlvbgogKiBFbmRwb2ludDogL21hcHMvYXBpL3RpbWV6b25lL2pzb24KICogSW5wdXQ6IHsgbG9jYXRpb246IHN0cmluZywgdGltZXN0YW1wOiBudW1iZXIgfSAgLy8gdGltZXN0YW1wOiBNYXRoLmZsb29yKERhdGUubm93KCkvMTAwMCkKICogT3V0cHV0OiBUaW1lWm9uZVJlc3VsdCAgLy8gdGltZVpvbmVJZCwgdGltZVpvbmVOYW1lCiAqLwoKLyoqCiAqIFJPQURTIC0gU25hcCBHUFMgdHJhY2VzIHRvIHJvYWRzLCBmaW5kIG5lYXJlc3Qgcm9hZHMsIGdldCBzcGVlZCBsaW1pdHMKICogLSAvdjEvc25hcFRvUm9hZHM6IElucHV0OiB7IHBhdGg6IHN0cmluZywgaW50ZXJwb2xhdGU/OiBib29sZWFuIH0gIC8vIHBhdGg6ICJsYXQsbG5nfGxhdCxsbmciCiAqIC0gL3YxL25lYXJlc3RSb2FkczogSW5wdXQ6IHsgcG9pbnRzOiBzdHJpbmcgfSAgLy8gcG9pbnRzOiAibGF0LGxuZ3xsYXQsbG5nIgogKiAtIC92MS9zcGVlZExpbWl0czogSW5wdXQ6IHsgcGF0aDogc3RyaW5nLCB1bml0cz86IFNwZWVkVW5pdCB9CiAqIE91dHB1dDogUm9hZHNSZXN1bHQKICovCgovKioKICogUExBQ0UgQVVUT0NPTVBMRVRFIC0gUmVhbC10aW1lIHBsYWNlIHN1Z2dlc3Rpb25zIGFzIHVzZXIgdHlwZXMKICogRW5kcG9pbnQ6IC9tYXBzL2FwaS9wbGFjZS9hdXRvY29tcGxldGUvanNvbgogKiBJbnB1dDogeyBpbnB1dDogc3RyaW5nLCBsb2NhdGlvbj86IHN0cmluZywgcmFkaXVzPzogbnVtYmVyIH0KICogT3V0cHV0OiB7IHByZWRpY3Rpb25zOiBBcnJheTx7IGRlc2NyaXB0aW9uOiBzdHJpbmcsIHBsYWNlX2lkOiBzdHJpbmcgfT4gfQogKi8KCi8qKgogKiBTVEFUSUMgTUFQUyAtIEdlbmVyYXRlIG1hcCBpbWFnZXMgYXMgVVJMcyAoZm9yIGVtYWlscywgcmVwb3J0cywgPGltZz4gdGFncykKICogRW5kcG9pbnQ6IC9tYXBzL2FwaS9zdGF0aWNtYXAKICogSW5wdXQ6IFVSTCBwYXJhbXMgLSBjZW50ZXI6IHN0cmluZywgem9vbTogbnVtYmVyLCBzaXplOiBzdHJpbmcsIG1hcmtlcnM/OiBzdHJpbmcsIG1hcHR5cGU/OiBNYXBUeXBlCiAqIE91dHB1dDogSW1hZ2UgVVJMIChub3QgSlNPTikgLSB1c2UgZGlyZWN0bHkgaW4gPGltZyBzcmM9e3VybH0gLz4KICogTm90ZTogQ29uc3RydWN0IFVSTCBtYW51YWxseSB3aXRoIGdldE1hcHNDb25maWcoKSBmb3IgYXV0aAogKi8KCgoKCg==
+/**
+ * Google Maps API Integration for Manus WebDev Templates
+ * 
+ * Main function: makeRequest<T>(endpoint, params) - Makes authenticated requests to Google Maps APIs
+ * All credentials are automatically injected. Array parameters use | as separator.
+ * 
+ * See API examples below the type definitions for usage patterns.
+ */
+
+import { ENV } from "./env";
+
+// ============================================================================
+// Configuration
+// ============================================================================
+
+type MapsConfig = {
+  baseUrl: string;
+  apiKey: string;
+};
+
+function getMapsConfig(): MapsConfig {
+  const baseUrl = ENV.forgeApiUrl;
+  const apiKey = ENV.forgeApiKey;
+
+  if (!baseUrl || !apiKey) {
+    throw new Error(
+      "Google Maps proxy credentials missing: set BUILT_IN_FORGE_API_URL and BUILT_IN_FORGE_API_KEY"
+    );
+  }
+
+  return {
+    baseUrl: baseUrl.replace(/\/+$/, ""),
+    apiKey,
+  };
+}
+
+// ============================================================================
+// Core Request Handler
+// ============================================================================
+
+interface RequestOptions {
+  method?: "GET" | "POST";
+  body?: Record<string, unknown>;
+}
+
+/**
+ * Make authenticated requests to Google Maps APIs
+ * 
+ * @param endpoint - The API endpoint (e.g., "/maps/api/geocode/json")
+ * @param params - Query parameters for the request
+ * @param options - Additional request options
+ * @returns The API response
+ */
+export async function makeRequest<T = unknown>(
+  endpoint: string,
+  params: Record<string, unknown> = {},
+  options: RequestOptions = {}
+): Promise<T> {
+  const { baseUrl, apiKey } = getMapsConfig();
+
+  // Construct full URL: baseUrl + /v1/maps/proxy + endpoint
+  const url = new URL(`${baseUrl}/v1/maps/proxy${endpoint}`);
+
+  // Add API key as query parameter (standard Google Maps API authentication)
+  url.searchParams.append("key", apiKey);
+
+  // Add other query parameters
+  Object.entries(params).forEach(([key, value]) => {
+    if (value !== undefined && value !== null) {
+      url.searchParams.append(key, String(value));
+    }
+  });
+
+  const response = await fetch(url.toString(), {
+    method: options.method || "GET",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: options.body ? JSON.stringify(options.body) : undefined,
+  });
+
+  if (!response.ok) {
+    const errorText = await response.text();
+    throw new Error(
+      `Google Maps API request failed (${response.status} ${response.statusText}): ${errorText}`
+    );
+  }
+
+  return (await response.json()) as T;
+}
+
+// ============================================================================
+// Type Definitions
+// ============================================================================
+
+export type TravelMode = "driving" | "walking" | "bicycling" | "transit";
+export type MapType = "roadmap" | "satellite" | "terrain" | "hybrid";
+export type SpeedUnit = "KPH" | "MPH";
+
+export type LatLng = {
+  lat: number;
+  lng: number;
+};
+
+export type DirectionsResult = {
+  routes: Array<{
+    legs: Array<{
+      distance: { text: string; value: number };
+      duration: { text: string; value: number };
+      start_address: string;
+      end_address: string;
+      start_location: LatLng;
+      end_location: LatLng;
+      steps: Array<{
+        distance: { text: string; value: number };
+        duration: { text: string; value: number };
+        html_instructions: string;
+        travel_mode: string;
+        start_location: LatLng;
+        end_location: LatLng;
+      }>;
+    }>;
+    overview_polyline: { points: string };
+    summary: string;
+    warnings: string[];
+    waypoint_order: number[];
+  }>;
+  status: string;
+};
+
+export type DistanceMatrixResult = {
+  rows: Array<{
+    elements: Array<{
+      distance: { text: string; value: number };
+      duration: { text: string; value: number };
+      status: string;
+    }>;
+  }>;
+  origin_addresses: string[];
+  destination_addresses: string[];
+  status: string;
+};
+
+export type GeocodingResult = {
+  results: Array<{
+    address_components: Array<{
+      long_name: string;
+      short_name: string;
+      types: string[];
+    }>;
+    formatted_address: string;
+    geometry: {
+      location: LatLng;
+      location_type: string;
+      viewport: {
+        northeast: LatLng;
+        southwest: LatLng;
+      };
+    };
+    place_id: string;
+    types: string[];
+  }>;
+  status: string;
+};
+
+export type PlacesSearchResult = {
+  results: Array<{
+    place_id: string;
+    name: string;
+    formatted_address: string;
+    geometry: {
+      location: LatLng;
+    };
+    rating?: number;
+    user_ratings_total?: number;
+    business_status?: string;
+    types: string[];
+  }>;
+  status: string;
+};
+
+export type PlaceDetailsResult = {
+  result: {
+    place_id: string;
+    name: string;
+    formatted_address: string;
+    formatted_phone_number?: string;
+    international_phone_number?: string;
+    website?: string;
+    rating?: number;
+    user_ratings_total?: number;
+    reviews?: Array<{
+      author_name: string;
+      rating: number;
+      text: string;
+      time: number;
+    }>;
+    opening_hours?: {
+      open_now: boolean;
+      weekday_text: string[];
+    };
+    geometry: {
+      location: LatLng;
+    };
+  };
+  status: string;
+};
+
+export type ElevationResult = {
+  results: Array<{
+    elevation: number;
+    location: LatLng;
+    resolution: number;
+  }>;
+  status: string;
+};
+
+export type TimeZoneResult = {
+  dstOffset: number;
+  rawOffset: number;
+  status: string;
+  timeZoneId: string;
+  timeZoneName: string;
+};
+
+export type RoadsResult = {
+  snappedPoints: Array<{
+    location: LatLng;
+    originalIndex?: number;
+    placeId: string;
+  }>;
+};
+
+// ============================================================================
+// Google Maps API Reference
+// ============================================================================
+
+/**
+ * GEOCODING - Convert between addresses and coordinates
+ * Endpoint: /maps/api/geocode/json
+ * Input: { address: string } OR { latlng: string }  // latlng: "37.42,-122.08"
+ * Output: GeocodingResult  // results[0].geometry.location, results[0].formatted_address
+ */
+
+/**
+ * DIRECTIONS - Get navigation routes between locations
+ * Endpoint: /maps/api/directions/json
+ * Input: { origin: string, destination: string, mode?: TravelMode, waypoints?: string, alternatives?: boolean }
+ * Output: DirectionsResult  // routes[0].legs[0].distance, duration, steps
+ */
+
+/**
+ * DISTANCE MATRIX - Calculate travel times/distances for multiple origin-destination pairs
+ * Endpoint: /maps/api/distancematrix/json
+ * Input: { origins: string, destinations: string, mode?: TravelMode, units?: "metric"|"imperial" }  // origins: "NYC|Boston"
+ * Output: DistanceMatrixResult  // rows[0].elements[1] = first origin to second destination
+ */
+
+/**
+ * PLACE SEARCH - Find businesses/POIs by text query
+ * Endpoint: /maps/api/place/textsearch/json
+ * Input: { query: string, location?: string, radius?: number, type?: string }  // location: "40.7,-74.0"
+ * Output: PlacesSearchResult  // results[].name, rating, geometry.location, place_id
+ */
+
+/**
+ * NEARBY SEARCH - Find places near a specific location
+ * Endpoint: /maps/api/place/nearbysearch/json
+ * Input: { location: string, radius: number, type?: string, keyword?: string }  // location: "40.7,-74.0"
+ * Output: PlacesSearchResult
+ */
+
+/**
+ * PLACE DETAILS - Get comprehensive information about a specific place
+ * Endpoint: /maps/api/place/details/json
+ * Input: { place_id: string, fields?: string }  // fields: "name,rating,opening_hours,website"
+ * Output: PlaceDetailsResult  // result.name, rating, opening_hours, etc.
+ */
+
+/**
+ * ELEVATION - Get altitude data for geographic points
+ * Endpoint: /maps/api/elevation/json
+ * Input: { locations?: string, path?: string, samples?: number }  // locations: "39.73,-104.98|36.45,-116.86"
+ * Output: ElevationResult  // results[].elevation (meters)
+ */
+
+/**
+ * TIME ZONE - Get timezone information for a location
+ * Endpoint: /maps/api/timezone/json
+ * Input: { location: string, timestamp: number }  // timestamp: Math.floor(Date.now()/1000)
+ * Output: TimeZoneResult  // timeZoneId, timeZoneName
+ */
+
+/**
+ * ROADS - Snap GPS traces to roads, find nearest roads, get speed limits
+ * - /v1/snapToRoads: Input: { path: string, interpolate?: boolean }  // path: "lat,lng|lat,lng"
+ * - /v1/nearestRoads: Input: { points: string }  // points: "lat,lng|lat,lng"
+ * - /v1/speedLimits: Input: { path: string, units?: SpeedUnit }
+ * Output: RoadsResult
+ */
+
+/**
+ * PLACE AUTOCOMPLETE - Real-time place suggestions as user types
+ * Endpoint: /maps/api/place/autocomplete/json
+ * Input: { input: string, location?: string, radius?: number }
+ * Output: { predictions: Array<{ description: string, place_id: string }> }
+ */
+
+/**
+ * STATIC MAPS - Generate map images as URLs (for emails, reports, <img> tags)
+ * Endpoint: /maps/api/staticmap
+ * Input: URL params - center: string, zoom: number, size: string, markers?: string, maptype?: MapType
+ * Output: Image URL (not JSON) - use directly in <img src={url} />
+ * Note: Construct URL manually with getMapsConfig() for auth
+ */
+
+
+
+

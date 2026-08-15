@@ -1,1 +1,21 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICJ2aXRlc3QiOwppbXBvcnQgeyBmb3JtYXRNZW1iZXJzaGlwUHJpY2UsIE1FTUJFUlNISVBfUFJPRFVDVFMgfSBmcm9tICIuL3Byb2R1Y3RzIjsKCmRlc2NyaWJlKCJtZW1iZXJzaGlwIHByb2R1Y3RzIiwgKCkgPT4gewogIGl0KCJkZWZpbmVzIHRoZSBhbm51YWwgbWVtYmVyc2hpcCBhcyBhIHllYXJseSByZWN1cnJpbmcgcHJvZHVjdCIsICgpID0+IHsKICAgIGV4cGVjdChNRU1CRVJTSElQX1BST0RVQ1RTLmFubnVhbC5wbGFuKS50b0JlKCJhbm51YWwiKTsKICAgIGV4cGVjdChNRU1CRVJTSElQX1BST0RVQ1RTLmFubnVhbC5yZWN1cnJpbmcuaW50ZXJ2YWwpLnRvQmUoInllYXIiKTsKICAgIGV4cGVjdChNRU1CRVJTSElQX1BST0RVQ1RTLmFubnVhbC51bml0QW1vdW50KS50b0JlKDY5OTAwKTsKICB9KTsKCiAgaXQoImRlZmluZXMgbGlmZXRpbWUgbWVtYmVyc2hpcCBhcyBhIG9uZS10aW1lIHByb2R1Y3QiLCAoKSA9PiB7CiAgICBleHBlY3QoTUVNQkVSU0hJUF9QUk9EVUNUUy5saWZldGltZS5wbGFuKS50b0JlKCJsaWZldGltZSIpOwogICAgZXhwZWN0KCJyZWN1cnJpbmciIGluIE1FTUJFUlNISVBfUFJPRFVDVFMubGlmZXRpbWUpLnRvQmUoZmFsc2UpOwogICAgZXhwZWN0KE1FTUJFUlNISVBfUFJPRFVDVFMubGlmZXRpbWUudW5pdEFtb3VudCkudG9CZSgxOTk5MDApOwogIH0pOwoKICBpdCgiZm9ybWF0cyBtZW1iZXJzaGlwIHByaWNlcyBmb3IgdGhlIENoaW5lc2Ugc3RvcmVmcm9udCIsICgpID0+IHsKICAgIGV4cGVjdChmb3JtYXRNZW1iZXJzaGlwUHJpY2UoImFubnVhbCIpKS50b0NvbnRhaW4oIjY5OSIpOwogICAgZXhwZWN0KGZvcm1hdE1lbWJlcnNoaXBQcmljZSgibGlmZXRpbWUiKSkudG9Db250YWluKCIxLDk5OSIpOwogIH0pOwp9KTsK
+import { describe, expect, it } from "vitest";
+import { formatMembershipPrice, MEMBERSHIP_PRODUCTS } from "./products";
+
+describe("membership products", () => {
+  it("defines the annual membership as a one-time 365-day product", () => {
+    expect(MEMBERSHIP_PRODUCTS.annual.plan).toBe("annual");
+    expect("recurring" in MEMBERSHIP_PRODUCTS.annual).toBe(false);
+    expect(MEMBERSHIP_PRODUCTS.annual.unitAmount).toBe(69900);
+  });
+
+  it("defines lifetime membership as a one-time product", () => {
+    expect(MEMBERSHIP_PRODUCTS.lifetime.plan).toBe("lifetime");
+    expect("recurring" in MEMBERSHIP_PRODUCTS.lifetime).toBe(false);
+    expect(MEMBERSHIP_PRODUCTS.lifetime.unitAmount).toBe(199900);
+  });
+
+  it("formats membership prices for the Chinese storefront", () => {
+    expect(formatMembershipPrice("annual")).toContain("699");
+    expect(formatMembershipPrice("lifetime")).toContain("1,999");
+  });
+});

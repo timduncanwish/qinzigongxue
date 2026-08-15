@@ -1,1 +1,48 @@
-aW1wb3J0IHR5cGUgeyBDb29raWVPcHRpb25zLCBSZXF1ZXN0IH0gZnJvbSAiZXhwcmVzcyI7Cgpjb25zdCBMT0NBTF9IT1NUUyA9IG5ldyBTZXQoWyJsb2NhbGhvc3QiLCAiMTI3LjAuMC4xIiwgIjo6MSJdKTsKCmZ1bmN0aW9uIGlzSXBBZGRyZXNzKGhvc3Q6IHN0cmluZykgewogIC8vIEJhc2ljIElQdjQgY2hlY2sgYW5kIElQdjYgcHJlc2VuY2UgZGV0ZWN0aW9uLgogIGlmICgvXlxkezEsM30oXC5cZHsxLDN9KXszfSQvLnRlc3QoaG9zdCkpIHJldHVybiB0cnVlOwogIHJldHVybiBob3N0LmluY2x1ZGVzKCI6Iik7Cn0KCmZ1bmN0aW9uIGlzU2VjdXJlUmVxdWVzdChyZXE6IFJlcXVlc3QpIHsKICBpZiAocmVxLnByb3RvY29sID09PSAiaHR0cHMiKSByZXR1cm4gdHJ1ZTsKCiAgY29uc3QgZm9yd2FyZGVkUHJvdG8gPSByZXEuaGVhZGVyc1sieC1mb3J3YXJkZWQtcHJvdG8iXTsKICBpZiAoIWZvcndhcmRlZFByb3RvKSByZXR1cm4gZmFsc2U7CgogIGNvbnN0IHByb3RvTGlzdCA9IEFycmF5LmlzQXJyYXkoZm9yd2FyZGVkUHJvdG8pCiAgICA/IGZvcndhcmRlZFByb3RvCiAgICA6IGZvcndhcmRlZFByb3RvLnNwbGl0KCIsIik7CgogIHJldHVybiBwcm90b0xpc3Quc29tZShwcm90byA9PiBwcm90by50cmltKCkudG9Mb3dlckNhc2UoKSA9PT0gImh0dHBzIik7Cn0KCmV4cG9ydCBmdW5jdGlvbiBnZXRTZXNzaW9uQ29va2llT3B0aW9ucygKICByZXE6IFJlcXVlc3QKKTogUGljazxDb29raWVPcHRpb25zLCAiZG9tYWluIiB8ICJodHRwT25seSIgfCAicGF0aCIgfCAic2FtZVNpdGUiIHwgInNlY3VyZSI+IHsKICAvLyBjb25zdCBob3N0bmFtZSA9IHJlcS5ob3N0bmFtZTsKICAvLyBjb25zdCBzaG91bGRTZXREb21haW4gPQogIC8vICAgaG9zdG5hbWUgJiYKICAvLyAgICFMT0NBTF9IT1NUUy5oYXMoaG9zdG5hbWUpICYmCiAgLy8gICAhaXNJcEFkZHJlc3MoaG9zdG5hbWUpICYmCiAgLy8gICBob3N0bmFtZSAhPT0gIjEyNy4wLjAuMSIgJiYKICAvLyAgIGhvc3RuYW1lICE9PSAiOjoxIjsKCiAgLy8gY29uc3QgZG9tYWluID0KICAvLyAgIHNob3VsZFNldERvbWFpbiAmJiAhaG9zdG5hbWUuc3RhcnRzV2l0aCgiLiIpCiAgLy8gICAgID8gYC4ke2hvc3RuYW1lfWAKICAvLyAgICAgOiBzaG91bGRTZXREb21haW4KICAvLyAgICAgICA/IGhvc3RuYW1lCiAgLy8gICAgICAgOiB1bmRlZmluZWQ7CgogIHJldHVybiB7CiAgICBodHRwT25seTogdHJ1ZSwKICAgIHBhdGg6ICIvIiwKICAgIHNhbWVTaXRlOiAibm9uZSIsCiAgICBzZWN1cmU6IGlzU2VjdXJlUmVxdWVzdChyZXEpLAogIH07Cn0K
+import type { CookieOptions, Request } from "express";
+
+const LOCAL_HOSTS = new Set(["localhost", "127.0.0.1", "::1"]);
+
+function isIpAddress(host: string) {
+  // Basic IPv4 check and IPv6 presence detection.
+  if (/^\d{1,3}(\.\d{1,3}){3}$/.test(host)) return true;
+  return host.includes(":");
+}
+
+function isSecureRequest(req: Request) {
+  if (req.protocol === "https") return true;
+
+  const forwardedProto = req.headers["x-forwarded-proto"];
+  if (!forwardedProto) return false;
+
+  const protoList = Array.isArray(forwardedProto)
+    ? forwardedProto
+    : forwardedProto.split(",");
+
+  return protoList.some(proto => proto.trim().toLowerCase() === "https");
+}
+
+export function getSessionCookieOptions(
+  req: Request
+): Pick<CookieOptions, "domain" | "httpOnly" | "path" | "sameSite" | "secure"> {
+  // const hostname = req.hostname;
+  // const shouldSetDomain =
+  //   hostname &&
+  //   !LOCAL_HOSTS.has(hostname) &&
+  //   !isIpAddress(hostname) &&
+  //   hostname !== "127.0.0.1" &&
+  //   hostname !== "::1";
+
+  // const domain =
+  //   shouldSetDomain && !hostname.startsWith(".")
+  //     ? `.${hostname}`
+  //     : shouldSetDomain
+  //       ? hostname
+  //       : undefined;
+
+  return {
+    httpOnly: true,
+    path: "/",
+    sameSite: "none",
+    secure: isSecureRequest(req),
+  };
+}

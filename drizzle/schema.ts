@@ -1,1 +1,186 @@
-aW1wb3J0IHsgYm9vbGVhbiwgaW5kZXgsIGludCwgbG9uZ3RleHQsIG15c3FsRW51bSwgbXlzcWxUYWJsZSwgdGV4dCwgdGltZXN0YW1wLCB1bmlxdWVJbmRleCwgdmFyY2hhciB9IGZyb20gImRyaXp6bGUtb3JtL215c3FsLWNvcmUiOwoKZXhwb3J0IGNvbnN0IHVzZXJzID0gbXlzcWxUYWJsZSgidXNlcnMiLCB7CiAgaWQ6IGludCgiaWQiKS5hdXRvaW5jcmVtZW50KCkucHJpbWFyeUtleSgpLAogIG9wZW5JZDogdmFyY2hhcigib3BlbklkIiwgeyBsZW5ndGg6IDY0IH0pLm5vdE51bGwoKS51bmlxdWUoKSwKICBuYW1lOiB0ZXh0KCJuYW1lIiksCiAgZW1haWw6IHZhcmNoYXIoImVtYWlsIiwgeyBsZW5ndGg6IDMyMCB9KSwKICBsb2dpbk1ldGhvZDogdmFyY2hhcigibG9naW5NZXRob2QiLCB7IGxlbmd0aDogNjQgfSksCiAgcm9sZTogbXlzcWxFbnVtKCJyb2xlIiwgWyJ1c2VyIiwgImFkbWluIl0pLmRlZmF1bHQoInVzZXIiKS5ub3ROdWxsKCksCiAgc3RyaXBlQ3VzdG9tZXJJZDogdmFyY2hhcigic3RyaXBlQ3VzdG9tZXJJZCIsIHsgbGVuZ3RoOiAyNTUgfSkudW5pcXVlKCksCiAgY3JlYXRlZEF0OiB0aW1lc3RhbXAoImNyZWF0ZWRBdCIpLmRlZmF1bHROb3coKS5ub3ROdWxsKCksCiAgdXBkYXRlZEF0OiB0aW1lc3RhbXAoInVwZGF0ZWRBdCIpLmRlZmF1bHROb3coKS5vblVwZGF0ZU5vdygpLm5vdE51bGwoKSwKICBsYXN0U2lnbmVkSW46IHRpbWVzdGFtcCgibGFzdFNpZ25lZEluIikuZGVmYXVsdE5vdygpLm5vdE51bGwoKSwKfSk7CgpleHBvcnQgY29uc3QgbWVtYmVyc2hpcHMgPSBteXNxbFRhYmxlKCJtZW1iZXJzaGlwcyIsIHsKICBpZDogaW50KCJpZCIpLmF1dG9pbmNyZW1lbnQoKS5wcmltYXJ5S2V5KCksCiAgdXNlcklkOiBpbnQoInVzZXJJZCIpLm5vdE51bGwoKS5yZWZlcmVuY2VzKCgpID0+IHVzZXJzLmlkKSwKICBwbGFuOiBteXNxbEVudW0oInBsYW4iLCBbImFubnVhbCIsICJsaWZldGltZSJdKS5ub3ROdWxsKCksCiAgc3RhdHVzOiBteXNxbEVudW0oInN0YXR1cyIsIFsiYWN0aXZlIiwgImluYWN0aXZlIiwgImV4cGlyZWQiLCAiY2FuY2VsZWQiXSkuZGVmYXVsdCgiaW5hY3RpdmUiKS5ub3ROdWxsKCksCiAgc3RyaXBlU3Vic2NyaXB0aW9uSWQ6IHZhcmNoYXIoInN0cmlwZVN1YnNjcmlwdGlvbklkIiwgeyBsZW5ndGg6IDI1NSB9KS51bmlxdWUoKSwKICBzdHJpcGVQYXltZW50SW50ZW50SWQ6IHZhcmNoYXIoInN0cmlwZVBheW1lbnRJbnRlbnRJZCIsIHsgbGVuZ3RoOiAyNTUgfSkudW5pcXVlKCksCiAgc3RyaXBlQ2hlY2tvdXRTZXNzaW9uSWQ6IHZhcmNoYXIoInN0cmlwZUNoZWNrb3V0U2Vzc2lvbklkIiwgeyBsZW5ndGg6IDI1NSB9KS51bmlxdWUoKSwKICBhY3RpdmF0ZWRBdDogdGltZXN0YW1wKCJhY3RpdmF0ZWRBdCIpLAogIGV4cGlyZXNBdDogdGltZXN0YW1wKCJleHBpcmVzQXQiKSwKICBjcmVhdGVkQXQ6IHRpbWVzdGFtcCgiY3JlYXRlZEF0IikuZGVmYXVsdE5vdygpLm5vdE51bGwoKSwKICB1cGRhdGVkQXQ6IHRpbWVzdGFtcCgidXBkYXRlZEF0IikuZGVmYXVsdE5vdygpLm9uVXBkYXRlTm93KCkubm90TnVsbCgpLAp9LCB0YWJsZSA9PiBbaW5kZXgoIm1lbWJlcnNoaXBfdXNlcl9zdGF0dXNfaWR4Iikub24odGFibGUudXNlcklkLCB0YWJsZS5zdGF0dXMpXSk7CgpleHBvcnQgY29uc3QgbWVtYmVyT3JkZXJzID0gbXlzcWxUYWJsZSgibWVtYmVyT3JkZXJzIiwgewogIGlkOiBpbnQoImlkIikuYXV0b2luY3JlbWVudCgpLnByaW1hcnlLZXkoKSwKICB1c2VySWQ6IGludCgidXNlcklkIikubm90TnVsbCgpLnJlZmVyZW5jZXMoKCkgPT4gdXNlcnMuaWQpLAogIHBsYW46IG15c3FsRW51bSgicGxhbiIsIFsiYW5udWFsIiwgImxpZmV0aW1lIl0pLm5vdE51bGwoKSwKICBmdWxmaWxsbWVudFN0YXR1czogbXlzcWxFbnVtKCJmdWxmaWxsbWVudFN0YXR1cyIsIFsicGFpZCIsICJyZWZ1bmRlZCIsICJ2b2lkIl0pLmRlZmF1bHQoInBhaWQiKS5ub3ROdWxsKCksCiAgc3RyaXBlQ2hlY2tvdXRTZXNzaW9uSWQ6IHZhcmNoYXIoInN0cmlwZUNoZWNrb3V0U2Vzc2lvbklkIiwgeyBsZW5ndGg6IDI1NSB9KS5ub3ROdWxsKCkudW5pcXVlKCksCiAgc3RyaXBlUGF5bWVudEludGVudElkOiB2YXJjaGFyKCJzdHJpcGVQYXltZW50SW50ZW50SWQiLCB7IGxlbmd0aDogMjU1IH0pLnVuaXF1ZSgpLAogIHN0cmlwZVN1YnNjcmlwdGlvbklkOiB2YXJjaGFyKCJzdHJpcGVTdWJzY3JpcHRpb25JZCIsIHsgbGVuZ3RoOiAyNTUgfSkudW5pcXVlKCksCiAgY3JlYXRlZEF0OiB0aW1lc3RhbXAoImNyZWF0ZWRBdCIpLmRlZmF1bHROb3coKS5ub3ROdWxsKCksCiAgdXBkYXRlZEF0OiB0aW1lc3RhbXAoInVwZGF0ZWRBdCIpLmRlZmF1bHROb3coKS5vblVwZGF0ZU5vdygpLm5vdE51bGwoKSwKfSwgdGFibGUgPT4gW2luZGV4KCJtZW1iZXJfb3JkZXJfdXNlcl9zdGF0dXNfaWR4Iikub24odGFibGUudXNlcklkLCB0YWJsZS5mdWxmaWxsbWVudFN0YXR1cyldKTsKCmV4cG9ydCBjb25zdCBjb250ZW50SXRlbXMgPSBteXNxbFRhYmxlKCJjb250ZW50SXRlbXMiLCB7CiAgaWQ6IGludCgiaWQiKS5hdXRvaW5jcmVtZW50KCkucHJpbWFyeUtleSgpLAogIHRpdGxlOiB2YXJjaGFyKCJ0aXRsZSIsIHsgbGVuZ3RoOiAyNDAgfSkubm90TnVsbCgpLAogIGV4Y2VycHQ6IHRleHQoImV4Y2VycHQiKSwKICBib2R5OiBsb25ndGV4dCgiYm9keSIpLAogIGNvbnRlbnRUeXBlOiBteXNxbEVudW0oImNvbnRlbnRUeXBlIiwgWyJhcnRpY2xlIiwgInZpZGVvIl0pLmRlZmF1bHQoImFydGljbGUiKS5ub3ROdWxsKCksCiAgdmlkZW9Vcmw6IHRleHQoInZpZGVvVXJsIiksCiAgY292ZXJJbWFnZVVybDogdGV4dCgiY292ZXJJbWFnZVVybCIpLAogIGNhdGVnb3J5OiB2YXJjaGFyKCJjYXRlZ29yeSIsIHsgbGVuZ3RoOiA4MCB9KS5ub3ROdWxsKCksCiAgdGFnczogdmFyY2hhcigidGFncyIsIHsgbGVuZ3RoOiAxMDI0IH0pLmRlZmF1bHQoIiIpLm5vdE51bGwoKSwKICBpc1B1Ymxpc2hlZDogYm9vbGVhbigiaXNQdWJsaXNoZWQiKS5kZWZhdWx0KGZhbHNlKS5ub3ROdWxsKCksCiAgaXNNZW1iZXJPbmx5OiBib29sZWFuKCJpc01lbWJlck9ubHkiKS5kZWZhdWx0KHRydWUpLm5vdE51bGwoKSwKICBhdXRob3JJZDogaW50KCJhdXRob3JJZCIpLm5vdE51bGwoKS5yZWZlcmVuY2VzKCgpID0+IHVzZXJzLmlkKSwKICBwdWJsaXNoZWRBdDogdGltZXN0YW1wKCJwdWJsaXNoZWRBdCIpLAogIGNyZWF0ZWRBdDogdGltZXN0YW1wKCJjcmVhdGVkQXQiKS5kZWZhdWx0Tm93KCkubm90TnVsbCgpLAogIHVwZGF0ZWRBdDogdGltZXN0YW1wKCJ1cGRhdGVkQXQiKS5kZWZhdWx0Tm93KCkub25VcGRhdGVOb3coKS5ub3ROdWxsKCksCn0sIHRhYmxlID0+IFtpbmRleCgiY29udGVudF9wdWJsaXNoZWRfY2F0ZWdvcnlfaWR4Iikub24odGFibGUuaXNQdWJsaXNoZWQsIHRhYmxlLmNhdGVnb3J5KV0pOwoKZXhwb3J0IGNvbnN0IHRvcGljcyA9IG15c3FsVGFibGUoInRvcGljcyIsIHsKICBpZDogaW50KCJpZCIpLmF1dG9pbmNyZW1lbnQoKS5wcmltYXJ5S2V5KCksCiAgdGl0bGU6IHZhcmNoYXIoInRpdGxlIiwgeyBsZW5ndGg6IDI0MCB9KS5ub3ROdWxsKCksCiAgZGVzY3JpcHRpb246IHRleHQoImRlc2NyaXB0aW9uIiksCiAgY292ZXJJbWFnZVVybDogdGV4dCgiY292ZXJJbWFnZVVybCIpLAogIHNvcnRPcmRlcjogaW50KCJzb3J0T3JkZXIiKS5kZWZhdWx0KDApLm5vdE51bGwoKSwKICBpc1B1Ymxpc2hlZDogYm9vbGVhbigiaXNQdWJsaXNoZWQiKS5kZWZhdWx0KGZhbHNlKS5ub3ROdWxsKCksCiAgYXV0aG9ySWQ6IGludCgiYXV0aG9ySWQiKS5ub3ROdWxsKCkucmVmZXJlbmNlcygoKSA9PiB1c2Vycy5pZCksCiAgY3JlYXRlZEF0OiB0aW1lc3RhbXAoImNyZWF0ZWRBdCIpLmRlZmF1bHROb3coKS5ub3ROdWxsKCksCiAgdXBkYXRlZEF0OiB0aW1lc3RhbXAoInVwZGF0ZWRBdCIpLmRlZmF1bHROb3coKS5vblVwZGF0ZU5vdygpLm5vdE51bGwoKSwKfSwgdGFibGUgPT4gW2luZGV4KCJ0b3BpY19wdWJsaXNoX29yZGVyX2lkeCIpLm9uKHRhYmxlLmlzUHVibGlzaGVkLCB0YWJsZS5zb3J0T3JkZXIpXSk7CgpleHBvcnQgY29uc3QgdG9waWNMZXNzb25zID0gbXlzcWxUYWJsZSgidG9waWNMZXNzb25zIiwgewogIGlkOiBpbnQoImlkIikuYXV0b2luY3JlbWVudCgpLnByaW1hcnlLZXkoKSwKICB0b3BpY0lkOiBpbnQoInRvcGljSWQiKS5ub3ROdWxsKCkucmVmZXJlbmNlcygoKSA9PiB0b3BpY3MuaWQpLAogIGNvbnRlbnRJZDogaW50KCJjb250ZW50SWQiKS5ub3ROdWxsKCkucmVmZXJlbmNlcygoKSA9PiBjb250ZW50SXRlbXMuaWQpLAogIHNvcnRPcmRlcjogaW50KCJzb3J0T3JkZXIiKS5kZWZhdWx0KDApLm5vdE51bGwoKSwKICBjcmVhdGVkQXQ6IHRpbWVzdGFtcCgiY3JlYXRlZEF0IikuZGVmYXVsdE5vdygpLm5vdE51bGwoKSwKfSwgdGFibGUgPT4gW3VuaXF1ZUluZGV4KCJ0b3BpY19jb250ZW50X3VuaXF1ZSIpLm9uKHRhYmxlLnRvcGljSWQsIHRhYmxlLmNvbnRlbnRJZCldKTsKCmV4cG9ydCBjb25zdCBxdWVzdGlvbnMgPSBteXNxbFRhYmxlKCJxdWVzdGlvbnMiLCB7CiAgaWQ6IGludCgiaWQiKS5hdXRvaW5jcmVtZW50KCkucHJpbWFyeUtleSgpLAogIHRpdGxlOiB2YXJjaGFyKCJ0aXRsZSIsIHsgbGVuZ3RoOiAyNDAgfSkubm90TnVsbCgpLAogIGJvZHk6IGxvbmd0ZXh0KCJib2R5Iikubm90TnVsbCgpLAogIGF1dGhvcklkOiBpbnQoImF1dGhvcklkIikubm90TnVsbCgpLnJlZmVyZW5jZXMoKCkgPT4gdXNlcnMuaWQpLAogIGlzUGlubmVkOiBib29sZWFuKCJpc1Bpbm5lZCIpLmRlZmF1bHQoZmFsc2UpLm5vdE51bGwoKSwKICBjcmVhdGVkQXQ6IHRpbWVzdGFtcCgiY3JlYXRlZEF0IikuZGVmYXVsdE5vdygpLm5vdE51bGwoKSwKICB1cGRhdGVkQXQ6IHRpbWVzdGFtcCgidXBkYXRlZEF0IikuZGVmYXVsdE5vdygpLm9uVXBkYXRlTm93KCkubm90TnVsbCgpLAp9LCB0YWJsZSA9PiBbaW5kZXgoInF1ZXN0aW9uX3Bpbm5lZF9jcmVhdGVkX2lkeCIpLm9uKHRhYmxlLmlzUGlubmVkLCB0YWJsZS5jcmVhdGVkQXQpXSk7CgpleHBvcnQgY29uc3QgYW5zd2VycyA9IG15c3FsVGFibGUoImFuc3dlcnMiLCB7CiAgaWQ6IGludCgiaWQiKS5hdXRvaW5jcmVtZW50KCkucHJpbWFyeUtleSgpLAogIHF1ZXN0aW9uSWQ6IGludCgicXVlc3Rpb25JZCIpLm5vdE51bGwoKS5yZWZlcmVuY2VzKCgpID0+IHF1ZXN0aW9ucy5pZCksCiAgYm9keTogbG9uZ3RleHQoImJvZHkiKS5ub3ROdWxsKCksCiAgYXV0aG9ySWQ6IGludCgiYXV0aG9ySWQiKS5ub3ROdWxsKCkucmVmZXJlbmNlcygoKSA9PiB1c2Vycy5pZCksCiAgaXNGZWF0dXJlZDogYm9vbGVhbigiaXNGZWF0dXJlZCIpLmRlZmF1bHQoZmFsc2UpLm5vdE51bGwoKSwKICBsaWtlQ291bnQ6IGludCgibGlrZUNvdW50IikuZGVmYXVsdCgwKS5ub3ROdWxsKCksCiAgY3JlYXRlZEF0OiB0aW1lc3RhbXAoImNyZWF0ZWRBdCIpLmRlZmF1bHROb3coKS5ub3ROdWxsKCksCiAgdXBkYXRlZEF0OiB0aW1lc3RhbXAoInVwZGF0ZWRBdCIpLmRlZmF1bHROb3coKS5vblVwZGF0ZU5vdygpLm5vdE51bGwoKSwKfSwgdGFibGUgPT4gW2luZGV4KCJhbnN3ZXJfcXVlc3Rpb25fZmVhdHVyZWRfaWR4Iikub24odGFibGUucXVlc3Rpb25JZCwgdGFibGUuaXNGZWF0dXJlZCldKTsKCmV4cG9ydCBjb25zdCBhbnN3ZXJMaWtlcyA9IG15c3FsVGFibGUoImFuc3dlckxpa2VzIiwgewogIGlkOiBpbnQoImlkIikuYXV0b2luY3JlbWVudCgpLnByaW1hcnlLZXkoKSwKICBhbnN3ZXJJZDogaW50KCJhbnN3ZXJJZCIpLm5vdE51bGwoKS5yZWZlcmVuY2VzKCgpID0+IGFuc3dlcnMuaWQpLAogIHVzZXJJZDogaW50KCJ1c2VySWQiKS5ub3ROdWxsKCkucmVmZXJlbmNlcygoKSA9PiB1c2Vycy5pZCksCiAgY3JlYXRlZEF0OiB0aW1lc3RhbXAoImNyZWF0ZWRBdCIpLmRlZmF1bHROb3coKS5ub3ROdWxsKCksCn0sIHRhYmxlID0+IFt1bmlxdWVJbmRleCgiYW5zd2VyX3VzZXJfbGlrZV91bmlxdWUiKS5vbih0YWJsZS5hbnN3ZXJJZCwgdGFibGUudXNlcklkKV0pOwoKZXhwb3J0IGNvbnN0IGNoZWNraW5UYXNrcyA9IG15c3FsVGFibGUoImNoZWNraW5UYXNrcyIsIHsKICBpZDogaW50KCJpZCIpLmF1dG9pbmNyZW1lbnQoKS5wcmltYXJ5S2V5KCksCiAgdGl0bGU6IHZhcmNoYXIoInRpdGxlIiwgeyBsZW5ndGg6IDI0MCB9KS5ub3ROdWxsKCksCiAgZGVzY3JpcHRpb246IHRleHQoImRlc2NyaXB0aW9uIiksCiAgc3RhcnRzQXQ6IHRpbWVzdGFtcCgic3RhcnRzQXQiKSwKICBlbmRzQXQ6IHRpbWVzdGFtcCgiZW5kc0F0IiksCiAgaXNQdWJsaXNoZWQ6IGJvb2xlYW4oImlzUHVibGlzaGVkIikuZGVmYXVsdChmYWxzZSkubm90TnVsbCgpLAogIGF1dGhvcklkOiBpbnQoImF1dGhvcklkIikubm90TnVsbCgpLnJlZmVyZW5jZXMoKCkgPT4gdXNlcnMuaWQpLAogIGNyZWF0ZWRBdDogdGltZXN0YW1wKCJjcmVhdGVkQXQiKS5kZWZhdWx0Tm93KCkubm90TnVsbCgpLAogIHVwZGF0ZWRBdDogdGltZXN0YW1wKCJ1cGRhdGVkQXQiKS5kZWZhdWx0Tm93KCkub25VcGRhdGVOb3coKS5ub3ROdWxsKCksCn0sIHRhYmxlID0+IFtpbmRleCgiY2hlY2tpbl90YXNrX3B1Ymxpc2hlZF9pZHgiKS5vbih0YWJsZS5pc1B1Ymxpc2hlZCldKTsKCmV4cG9ydCBjb25zdCBjaGVja2luUmVjb3JkcyA9IG15c3FsVGFibGUoImNoZWNraW5SZWNvcmRzIiwgewogIGlkOiBpbnQoImlkIikuYXV0b2luY3JlbWVudCgpLnByaW1hcnlLZXkoKSwKICB0YXNrSWQ6IGludCgidGFza0lkIikubm90TnVsbCgpLnJlZmVyZW5jZXMoKCkgPT4gY2hlY2tpblRhc2tzLmlkKSwKICB1c2VySWQ6IGludCgidXNlcklkIikubm90TnVsbCgpLnJlZmVyZW5jZXMoKCkgPT4gdXNlcnMuaWQpLAogIGJvZHk6IHRleHQoImJvZHkiKSwKICBpbWFnZVVybDogdGV4dCgiaW1hZ2VVcmwiKSwKICBjaGVja2luRGF0ZTogdmFyY2hhcigiY2hlY2tpbkRhdGUiLCB7IGxlbmd0aDogMTAgfSkubm90TnVsbCgpLAogIHN0cmVha0F0U3VibWlzc2lvbjogaW50KCJzdHJlYWtBdFN1Ym1pc3Npb24iKS5kZWZhdWx0KDEpLm5vdE51bGwoKSwKICBjcmVhdGVkQXQ6IHRpbWVzdGFtcCgiY3JlYXRlZEF0IikuZGVmYXVsdE5vdygpLm5vdE51bGwoKSwKfSwgdGFibGUgPT4gW3VuaXF1ZUluZGV4KCJ0YXNrX3VzZXJfZGF0ZV91bmlxdWUiKS5vbih0YWJsZS50YXNrSWQsIHRhYmxlLnVzZXJJZCwgdGFibGUuY2hlY2tpbkRhdGUpLCBpbmRleCgiY2hlY2tpbl90YXNrX2RhdGVfaWR4Iikub24odGFibGUudGFza0lkLCB0YWJsZS5jaGVja2luRGF0ZSldKTsKCmV4cG9ydCBjb25zdCBldmVudHMgPSBteXNxbFRhYmxlKCJldmVudHMiLCB7CiAgaWQ6IGludCgiaWQiKS5hdXRvaW5jcmVtZW50KCkucHJpbWFyeUtleSgpLAogIHRpdGxlOiB2YXJjaGFyKCJ0aXRsZSIsIHsgbGVuZ3RoOiAyNDAgfSkubm90TnVsbCgpLAogIGRlc2NyaXB0aW9uOiBsb25ndGV4dCgiZGVzY3JpcHRpb24iKSwKICBldmVudFR5cGU6IG15c3FsRW51bSgiZXZlbnRUeXBlIiwgWyJvbmxpbmUiLCAib2ZmbGluZSJdKS5ub3ROdWxsKCksCiAgdmVudWU6IHZhcmNoYXIoInZlbnVlIiwgeyBsZW5ndGg6IDI1NSB9KSwKICBiYW5uZXJVcmw6IHRleHQoImJhbm5lclVybCIpLAogIGNhcGFjaXR5OiBpbnQoImNhcGFjaXR5IikuZGVmYXVsdCgwKS5ub3ROdWxsKCksCiAgc3RhcnRzQXQ6IHRpbWVzdGFtcCgic3RhcnRzQXQiKS5ub3ROdWxsKCksCiAgZW5kc0F0OiB0aW1lc3RhbXAoImVuZHNBdCIpLAogIGlzUHVibGlzaGVkOiBib29sZWFuKCJpc1B1Ymxpc2hlZCIpLmRlZmF1bHQoZmFsc2UpLm5vdE51bGwoKSwKICBhdXRob3JJZDogaW50KCJhdXRob3JJZCIpLm5vdE51bGwoKS5yZWZlcmVuY2VzKCgpID0+IHVzZXJzLmlkKSwKICBjcmVhdGVkQXQ6IHRpbWVzdGFtcCgiY3JlYXRlZEF0IikuZGVmYXVsdE5vdygpLm5vdE51bGwoKSwKICB1cGRhdGVkQXQ6IHRpbWVzdGFtcCgidXBkYXRlZEF0IikuZGVmYXVsdE5vdygpLm9uVXBkYXRlTm93KCkubm90TnVsbCgpLAp9LCB0YWJsZSA9PiBbaW5kZXgoImV2ZW50X3B1Ymxpc2hfc3RhcnRzX2lkeCIpLm9uKHRhYmxlLmlzUHVibGlzaGVkLCB0YWJsZS5zdGFydHNBdCldKTsKCmV4cG9ydCBjb25zdCBldmVudFJlZ2lzdHJhdGlvbnMgPSBteXNxbFRhYmxlKCJldmVudFJlZ2lzdHJhdGlvbnMiLCB7CiAgaWQ6IGludCgiaWQiKS5hdXRvaW5jcmVtZW50KCkucHJpbWFyeUtleSgpLAogIGV2ZW50SWQ6IGludCgiZXZlbnRJZCIpLm5vdE51bGwoKS5yZWZlcmVuY2VzKCgpID0+IGV2ZW50cy5pZCksCiAgdXNlcklkOiBpbnQoInVzZXJJZCIpLm5vdE51bGwoKS5yZWZlcmVuY2VzKCgpID0+IHVzZXJzLmlkKSwKICBzdGF0dXM6IG15c3FsRW51bSgic3RhdHVzIiwgWyJyZWdpc3RlcmVkIiwgImNhbmNlbGxlZCJdKS5kZWZhdWx0KCJyZWdpc3RlcmVkIikubm90TnVsbCgpLAogIGNyZWF0ZWRBdDogdGltZXN0YW1wKCJjcmVhdGVkQXQiKS5kZWZhdWx0Tm93KCkubm90TnVsbCgpLAp9LCB0YWJsZSA9PiBbdW5pcXVlSW5kZXgoImV2ZW50X3VzZXJfcmVnaXN0cmF0aW9uX3VuaXF1ZSIpLm9uKHRhYmxlLmV2ZW50SWQsIHRhYmxlLnVzZXJJZCldKTsKCmV4cG9ydCBjb25zdCByZXNvdXJjZXMgPSBteXNxbFRhYmxlKCJyZXNvdXJjZXMiLCB7CiAgaWQ6IGludCgiaWQiKS5hdXRvaW5jcmVtZW50KCkucHJpbWFyeUtleSgpLAogIHRpdGxlOiB2YXJjaGFyKCJ0aXRsZSIsIHsgbGVuZ3RoOiAyNDAgfSkubm90TnVsbCgpLAogIGRlc2NyaXB0aW9uOiB0ZXh0KCJkZXNjcmlwdGlvbiIpLAogIGNhdGVnb3J5OiB2YXJjaGFyKCJjYXRlZ29yeSIsIHsgbGVuZ3RoOiA4MCB9KS5ub3ROdWxsKCksCiAgZmlsZU5hbWU6IHZhcmNoYXIoImZpbGVOYW1lIiwgeyBsZW5ndGg6IDI1NSB9KS5ub3ROdWxsKCksCiAgZmlsZUtleTogdmFyY2hhcigiZmlsZUtleSIsIHsgbGVuZ3RoOiAxMDI0IH0pLm5vdE51bGwoKSwKICBmaWxlVXJsOiB0ZXh0KCJmaWxlVXJsIikubm90TnVsbCgpLAogIHByZXZpZXdVcmw6IHRleHQoInByZXZpZXdVcmwiKSwKICBpc1B1Ymxpc2hlZDogYm9vbGVhbigiaXNQdWJsaXNoZWQiKS5kZWZhdWx0KGZhbHNlKS5ub3ROdWxsKCksCiAgYXV0aG9ySWQ6IGludCgiYXV0aG9ySWQiKS5ub3ROdWxsKCkucmVmZXJlbmNlcygoKSA9PiB1c2Vycy5pZCksCiAgY3JlYXRlZEF0OiB0aW1lc3RhbXAoImNyZWF0ZWRBdCIpLmRlZmF1bHROb3coKS5ub3ROdWxsKCksCiAgdXBkYXRlZEF0OiB0aW1lc3RhbXAoInVwZGF0ZWRBdCIpLmRlZmF1bHROb3coKS5vblVwZGF0ZU5vdygpLm5vdE51bGwoKSwKfSwgdGFibGUgPT4gW2luZGV4KCJyZXNvdXJjZV9wdWJsaXNoX2NhdGVnb3J5X2lkeCIpLm9uKHRhYmxlLmlzUHVibGlzaGVkLCB0YWJsZS5jYXRlZ29yeSldKTsKCmV4cG9ydCB0eXBlIFVzZXIgPSB0eXBlb2YgdXNlcnMuJGluZmVyU2VsZWN0OwpleHBvcnQgdHlwZSBJbnNlcnRVc2VyID0gdHlwZW9mIHVzZXJzLiRpbmZlckluc2VydDsK
+import { boolean, index, int, longtext, mysqlEnum, mysqlTable, text, timestamp, uniqueIndex, varchar } from "drizzle-orm/mysql-core";
+
+export const users = mysqlTable("users", {
+  id: int("id").autoincrement().primaryKey(),
+  openId: varchar("openId", { length: 64 }).notNull().unique(),
+  name: text("name"),
+  email: varchar("email", { length: 320 }),
+  loginMethod: varchar("loginMethod", { length: 64 }),
+  role: mysqlEnum("role", ["user", "admin"]).default("user").notNull(),
+  stripeCustomerId: varchar("stripeCustomerId", { length: 255 }).unique(),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+  updatedAt: timestamp("updatedAt").defaultNow().onUpdateNow().notNull(),
+  lastSignedIn: timestamp("lastSignedIn").defaultNow().notNull(),
+});
+
+export const memberships = mysqlTable("memberships", {
+  id: int("id").autoincrement().primaryKey(),
+  userId: int("userId").notNull().references(() => users.id),
+  plan: mysqlEnum("plan", ["annual", "lifetime"]).notNull(),
+  status: mysqlEnum("status", ["active", "inactive", "expired", "canceled"]).default("inactive").notNull(),
+  paymentProvider: mysqlEnum("paymentProvider", ["stripe", "wechat_pay", "alipay"]).default("stripe").notNull(),
+  providerOrderId: varchar("providerOrderId", { length: 128 }),
+  providerTransactionId: varchar("providerTransactionId", { length: 255 }),
+  stripeSubscriptionId: varchar("stripeSubscriptionId", { length: 255 }).unique(),
+  stripePaymentIntentId: varchar("stripePaymentIntentId", { length: 255 }).unique(),
+  stripeCheckoutSessionId: varchar("stripeCheckoutSessionId", { length: 255 }).unique(),
+  activatedAt: timestamp("activatedAt"),
+  expiresAt: timestamp("expiresAt"),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+  updatedAt: timestamp("updatedAt").defaultNow().onUpdateNow().notNull(),
+}, table => [index("membership_user_status_idx").on(table.userId, table.status), uniqueIndex("membership_provider_order_unique").on(table.paymentProvider, table.providerOrderId)]);
+
+export const memberOrders = mysqlTable("memberOrders", {
+  id: int("id").autoincrement().primaryKey(),
+  userId: int("userId").notNull().references(() => users.id),
+  plan: mysqlEnum("plan", ["annual", "lifetime"]).notNull(),
+  paymentProvider: mysqlEnum("paymentProvider", ["stripe", "wechat_pay", "alipay"]).default("stripe").notNull(),
+  providerOrderId: varchar("providerOrderId", { length: 128 }),
+  providerTransactionId: varchar("providerTransactionId", { length: 255 }),
+  fulfillmentStatus: mysqlEnum("fulfillmentStatus", ["pending", "paid", "refunded", "void"]).default("paid").notNull(),
+  stripeCheckoutSessionId: varchar("stripeCheckoutSessionId", { length: 255 }).unique(),
+  stripePaymentIntentId: varchar("stripePaymentIntentId", { length: 255 }).unique(),
+  stripeSubscriptionId: varchar("stripeSubscriptionId", { length: 255 }).unique(),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+  updatedAt: timestamp("updatedAt").defaultNow().onUpdateNow().notNull(),
+}, table => [index("member_order_user_status_idx").on(table.userId, table.fulfillmentStatus), uniqueIndex("member_order_provider_order_unique").on(table.paymentProvider, table.providerOrderId)]);
+
+export const contentItems = mysqlTable("contentItems", {
+  id: int("id").autoincrement().primaryKey(),
+  title: varchar("title", { length: 240 }).notNull(),
+  excerpt: text("excerpt"),
+  body: longtext("body"),
+  contentType: mysqlEnum("contentType", ["article", "video"]).default("article").notNull(),
+  videoUrl: text("videoUrl"),
+  coverImageUrl: text("coverImageUrl"),
+  category: varchar("category", { length: 80 }).notNull(),
+  tags: varchar("tags", { length: 1024 }).default("").notNull(),
+  isPublished: boolean("isPublished").default(false).notNull(),
+  isMemberOnly: boolean("isMemberOnly").default(true).notNull(),
+  authorId: int("authorId").notNull().references(() => users.id),
+  publishedAt: timestamp("publishedAt"),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+  updatedAt: timestamp("updatedAt").defaultNow().onUpdateNow().notNull(),
+}, table => [index("content_published_category_idx").on(table.isPublished, table.category)]);
+
+export const topics = mysqlTable("topics", {
+  id: int("id").autoincrement().primaryKey(),
+  title: varchar("title", { length: 240 }).notNull(),
+  description: text("description"),
+  coverImageUrl: text("coverImageUrl"),
+  sortOrder: int("sortOrder").default(0).notNull(),
+  isPublished: boolean("isPublished").default(false).notNull(),
+  authorId: int("authorId").notNull().references(() => users.id),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+  updatedAt: timestamp("updatedAt").defaultNow().onUpdateNow().notNull(),
+}, table => [index("topic_publish_order_idx").on(table.isPublished, table.sortOrder)]);
+
+export const topicLessons = mysqlTable("topicLessons", {
+  id: int("id").autoincrement().primaryKey(),
+  topicId: int("topicId").notNull().references(() => topics.id),
+  contentId: int("contentId").notNull().references(() => contentItems.id),
+  sortOrder: int("sortOrder").default(0).notNull(),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+}, table => [uniqueIndex("topic_content_unique").on(table.topicId, table.contentId)]);
+
+export const learningProgress = mysqlTable("learningProgress", {
+  id: int("id").autoincrement().primaryKey(),
+  userId: int("userId").notNull().references(() => users.id),
+  contentId: int("contentId").notNull().references(() => contentItems.id),
+  completedAt: timestamp("completedAt").defaultNow().notNull(),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+  updatedAt: timestamp("updatedAt").defaultNow().onUpdateNow().notNull(),
+}, table => [uniqueIndex("learning_progress_user_content_unique").on(table.userId, table.contentId), index("learning_progress_user_completed_idx").on(table.userId, table.completedAt)]);
+
+export const questions = mysqlTable("questions", {
+  id: int("id").autoincrement().primaryKey(),
+  title: varchar("title", { length: 240 }).notNull(),
+  body: longtext("body").notNull(),
+  authorId: int("authorId").notNull().references(() => users.id),
+  isPinned: boolean("isPinned").default(false).notNull(),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+  updatedAt: timestamp("updatedAt").defaultNow().onUpdateNow().notNull(),
+}, table => [index("question_pinned_created_idx").on(table.isPinned, table.createdAt)]);
+
+export const answers = mysqlTable("answers", {
+  id: int("id").autoincrement().primaryKey(),
+  questionId: int("questionId").notNull().references(() => questions.id),
+  body: longtext("body").notNull(),
+  authorId: int("authorId").notNull().references(() => users.id),
+  isFeatured: boolean("isFeatured").default(false).notNull(),
+  likeCount: int("likeCount").default(0).notNull(),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+  updatedAt: timestamp("updatedAt").defaultNow().onUpdateNow().notNull(),
+}, table => [index("answer_question_featured_idx").on(table.questionId, table.isFeatured)]);
+
+export const answerLikes = mysqlTable("answerLikes", {
+  id: int("id").autoincrement().primaryKey(),
+  answerId: int("answerId").notNull().references(() => answers.id),
+  userId: int("userId").notNull().references(() => users.id),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+}, table => [uniqueIndex("answer_user_like_unique").on(table.answerId, table.userId)]);
+
+export const checkinTasks = mysqlTable("checkinTasks", {
+  id: int("id").autoincrement().primaryKey(),
+  title: varchar("title", { length: 240 }).notNull(),
+  description: text("description"),
+  startsAt: timestamp("startsAt"),
+  endsAt: timestamp("endsAt"),
+  isPublished: boolean("isPublished").default(false).notNull(),
+  authorId: int("authorId").notNull().references(() => users.id),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+  updatedAt: timestamp("updatedAt").defaultNow().onUpdateNow().notNull(),
+}, table => [index("checkin_task_published_idx").on(table.isPublished)]);
+
+export const checkinRecords = mysqlTable("checkinRecords", {
+  id: int("id").autoincrement().primaryKey(),
+  taskId: int("taskId").notNull().references(() => checkinTasks.id),
+  userId: int("userId").notNull().references(() => users.id),
+  body: text("body"),
+  imageUrl: text("imageUrl"),
+  checkinDate: varchar("checkinDate", { length: 10 }).notNull(),
+  streakAtSubmission: int("streakAtSubmission").default(1).notNull(),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+}, table => [uniqueIndex("task_user_date_unique").on(table.taskId, table.userId, table.checkinDate), index("checkin_task_date_idx").on(table.taskId, table.checkinDate)]);
+
+export const events = mysqlTable("events", {
+  id: int("id").autoincrement().primaryKey(),
+  title: varchar("title", { length: 240 }).notNull(),
+  description: longtext("description"),
+  eventType: mysqlEnum("eventType", ["online", "offline"]).notNull(),
+  venue: varchar("venue", { length: 255 }),
+  bannerUrl: text("bannerUrl"),
+  capacity: int("capacity").default(0).notNull(),
+  startsAt: timestamp("startsAt").notNull(),
+  endsAt: timestamp("endsAt"),
+  isPublished: boolean("isPublished").default(false).notNull(),
+  authorId: int("authorId").notNull().references(() => users.id),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+  updatedAt: timestamp("updatedAt").defaultNow().onUpdateNow().notNull(),
+}, table => [index("event_publish_starts_idx").on(table.isPublished, table.startsAt)]);
+
+export const eventRegistrations = mysqlTable("eventRegistrations", {
+  id: int("id").autoincrement().primaryKey(),
+  eventId: int("eventId").notNull().references(() => events.id),
+  userId: int("userId").notNull().references(() => users.id),
+  status: mysqlEnum("status", ["registered", "cancelled"]).default("registered").notNull(),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+}, table => [uniqueIndex("event_user_registration_unique").on(table.eventId, table.userId)]);
+
+export const resources = mysqlTable("resources", {
+  id: int("id").autoincrement().primaryKey(),
+  title: varchar("title", { length: 240 }).notNull(),
+  description: text("description"),
+  category: varchar("category", { length: 80 }).notNull(),
+  fileName: varchar("fileName", { length: 255 }).notNull(),
+  fileKey: varchar("fileKey", { length: 1024 }).notNull(),
+  fileUrl: text("fileUrl").notNull(),
+  previewUrl: text("previewUrl"),
+  isPublished: boolean("isPublished").default(false).notNull(),
+  authorId: int("authorId").notNull().references(() => users.id),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+  updatedAt: timestamp("updatedAt").defaultNow().onUpdateNow().notNull(),
+}, table => [index("resource_publish_category_idx").on(table.isPublished, table.category)]);
+
+export type User = typeof users.$inferSelect;
+export type InsertUser = typeof users.$inferInsert;

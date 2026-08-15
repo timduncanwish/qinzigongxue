@@ -1,1 +1,157 @@
-aW1wb3J0IHsgQ09PS0lFX05BTUUgfSBmcm9tICJAc2hhcmVkL2NvbnN0IjsKaW1wb3J0IHsgVFJQQ0Vycm9yIH0gZnJvbSAiQHRycGMvc2VydmVyIjsKaW1wb3J0IHsgeiB9IGZyb20gInpvZCI7CmltcG9ydCB7IGdldFNlc3Npb25Db29raWVPcHRpb25zIH0gZnJvbSAiLi9fY29yZS9jb29raWVzIjsKaW1wb3J0IHsgc3lzdGVtUm91dGVyIH0gZnJvbSAiLi9fY29yZS9zeXN0ZW1Sb3V0ZXIiOwppbXBvcnQgeyBwcm90ZWN0ZWRQcm9jZWR1cmUsIHB1YmxpY1Byb2NlZHVyZSwgcm91dGVyIH0gZnJvbSAiLi9fY29yZS90cnBjIjsKaW1wb3J0ICogYXMgZGIgZnJvbSAiLi9kYiI7CmltcG9ydCB7IGFkbWluUHJvY2VkdXJlLCBtZW1iZXJQcm9jZWR1cmUgfSBmcm9tICIuL3Blcm1pc3Npb25zIjsKaW1wb3J0IHsgdHlwZSBNZW1iZXJzaGlwUGxhbiB9IGZyb20gIi4vcHJvZHVjdHMiOwppbXBvcnQgeyBjcmVhdGVNZW1iZXJzaGlwQ2hlY2tvdXQgfSBmcm9tICIuL3N0cmlwZSI7CmltcG9ydCB7IHN0b3JhZ2VQdXQgfSBmcm9tICIuL3N0b3JhZ2UiOwoKY29uc3QgcGFnaW5hdGlvbklucHV0ID0gei5vYmplY3QoeyBjYXRlZ29yeTogei5zdHJpbmcoKS5vcHRpb25hbCgpLCB0YWc6IHouc3RyaW5nKCkub3B0aW9uYWwoKSB9KS5vcHRpb25hbCgpOwpjb25zdCBmaWxlSW5wdXQgPSB6Lm9iamVjdCh7IGZpbGVOYW1lOiB6LnN0cmluZygpLm1pbigxKS5tYXgoMjU1KSwgY29udGVudFR5cGU6IHouc3RyaW5nKCkubWluKDEpLm1heCgxMjApLCBiYXNlNjQ6IHouc3RyaW5nKCkubWluKDEpLCBwdXJwb3NlOiB6LmVudW0oWyJjaGVja2luIiwgInJlc291cmNlIl0pIH0pOwpjb25zdCBjb250ZW50SW5wdXQgPSB6Lm9iamVjdCh7IGlkOiB6Lm51bWJlcigpLmludCgpLnBvc2l0aXZlKCkub3B0aW9uYWwoKSwgdGl0bGU6IHouc3RyaW5nKCkubWluKDIpLm1heCgyNDApLCBleGNlcnB0OiB6LnN0cmluZygpLm1heCgyMDAwKS5vcHRpb25hbCgpLCBib2R5OiB6LnN0cmluZygpLm1heCgxMDAwMDApLm9wdGlvbmFsKCksIGNvbnRlbnRUeXBlOiB6LmVudW0oWyJhcnRpY2xlIiwgInZpZGVvIl0pLCB2aWRlb1VybDogei5zdHJpbmcoKS51cmwoKS5vcHRpb25hbCgpLm9yKHoubGl0ZXJhbCgiIikpLCBjb3ZlckltYWdlVXJsOiB6LnN0cmluZygpLnVybCgpLm9wdGlvbmFsKCkub3Ioei5saXRlcmFsKCIiKSksIGNhdGVnb3J5OiB6LnN0cmluZygpLm1pbigxKS5tYXgoODApLCB0YWdzOiB6LnN0cmluZygpLm1heCgxMDI0KS5vcHRpb25hbCgpLCBpc1B1Ymxpc2hlZDogei5ib29sZWFuKCksIGlzTWVtYmVyT25seTogei5ib29sZWFuKCkgfSk7CmNvbnN0IHRvcGljSW5wdXQgPSB6Lm9iamVjdCh7IGlkOiB6Lm51bWJlcigpLmludCgpLnBvc2l0aXZlKCkub3B0aW9uYWwoKSwgdGl0bGU6IHouc3RyaW5nKCkubWluKDIpLm1heCgyNDApLCBkZXNjcmlwdGlvbjogei5zdHJpbmcoKS5tYXgoNDAwMCkub3B0aW9uYWwoKSwgY292ZXJJbWFnZVVybDogei5zdHJpbmcoKS51cmwoKS5vcHRpb25hbCgpLm9yKHoubGl0ZXJhbCgiIikpLCBzb3J0T3JkZXI6IHoubnVtYmVyKCkuaW50KCkubWluKDApLCBpc1B1Ymxpc2hlZDogei5ib29sZWFuKCkgfSk7CmNvbnN0IHRhc2tJbnB1dCA9IHoub2JqZWN0KHsgaWQ6IHoubnVtYmVyKCkuaW50KCkucG9zaXRpdmUoKS5vcHRpb25hbCgpLCB0aXRsZTogei5zdHJpbmcoKS5taW4oMikubWF4KDI0MCksIGRlc2NyaXB0aW9uOiB6LnN0cmluZygpLm1heCg0MDAwKS5vcHRpb25hbCgpLCBzdGFydHNBdDogei5jb2VyY2UuZGF0ZSgpLm9wdGlvbmFsKCksIGVuZHNBdDogei5jb2VyY2UuZGF0ZSgpLm9wdGlvbmFsKCksIGlzUHVibGlzaGVkOiB6LmJvb2xlYW4oKSB9KTsKY29uc3QgZXZlbnRJbnB1dCA9IHoub2JqZWN0KHsgaWQ6IHoubnVtYmVyKCkuaW50KCkucG9zaXRpdmUoKS5vcHRpb25hbCgpLCB0aXRsZTogei5zdHJpbmcoKS5taW4oMikubWF4KDI0MCksIGRlc2NyaXB0aW9uOiB6LnN0cmluZygpLm1heCgxMDAwMCkub3B0aW9uYWwoKSwgZXZlbnRUeXBlOiB6LmVudW0oWyJvbmxpbmUiLCAib2ZmbGluZSJdKSwgdmVudWU6IHouc3RyaW5nKCkubWF4KDI1NSkub3B0aW9uYWwoKSwgYmFubmVyVXJsOiB6LnN0cmluZygpLnVybCgpLm9wdGlvbmFsKCkub3Ioei5saXRlcmFsKCIiKSksIGNhcGFjaXR5OiB6Lm51bWJlcigpLmludCgpLm1pbigwKS5tYXgoMTAwMDAwKSwgc3RhcnRzQXQ6IHouY29lcmNlLmRhdGUoKSwgZW5kc0F0OiB6LmNvZXJjZS5kYXRlKCkub3B0aW9uYWwoKSwgaXNQdWJsaXNoZWQ6IHouYm9vbGVhbigpIH0pOwpjb25zdCByZXNvdXJjZUlucHV0ID0gei5vYmplY3QoeyBpZDogei5udW1iZXIoKS5pbnQoKS5wb3NpdGl2ZSgpLm9wdGlvbmFsKCksIHRpdGxlOiB6LnN0cmluZygpLm1pbigyKS5tYXgoMjQwKSwgZGVzY3JpcHRpb246IHouc3RyaW5nKCkubWF4KDIwMDApLm9wdGlvbmFsKCksIGNhdGVnb3J5OiB6LnN0cmluZygpLm1pbigxKS5tYXgoODApLCBmaWxlTmFtZTogei5zdHJpbmcoKS5taW4oMSkubWF4KDI1NSksIGZpbGVLZXk6IHouc3RyaW5nKCkubWluKDEpLm1heCgxMDI0KSwgZmlsZVVybDogei5zdHJpbmcoKS5taW4oMSksIHByZXZpZXdVcmw6IHouc3RyaW5nKCkudXJsKCkub3B0aW9uYWwoKS5vcih6LmxpdGVyYWwoIiIpKSwgaXNQdWJsaXNoZWQ6IHouYm9vbGVhbigpIH0pOwoKZXhwb3J0IGNvbnN0IGFwcFJvdXRlciA9IHJvdXRlcih7CiAgc3lzdGVtOiBzeXN0ZW1Sb3V0ZXIsCiAgYXV0aDogcm91dGVyKHsKICAgIG1lOiBwdWJsaWNQcm9jZWR1cmUucXVlcnkob3B0cyA9PiBvcHRzLmN0eC51c2VyKSwKICAgIGxvZ291dDogcHVibGljUHJvY2VkdXJlLm11dGF0aW9uKCh7IGN0eCB9KSA9PiB7CiAgICAgIGNvbnN0IGNvb2tpZU9wdGlvbnMgPSBnZXRTZXNzaW9uQ29va2llT3B0aW9ucyhjdHgucmVxKTsKICAgICAgY3R4LnJlcy5jbGVhckNvb2tpZShDT09LSUVfTkFNRSwgeyAuLi5jb29raWVPcHRpb25zLCBtYXhBZ2U6IC0xIH0pOwogICAgICByZXR1cm4gewogICAgICAgIHN1Y2Nlc3M6IHRydWUsCiAgICAgIH0gYXMgY29uc3Q7CiAgICB9KSwKICB9KSwKCiAgbWVtYmVyc2hpcDogcm91dGVyKHsKICAgIHN0YXR1czogcHJvdGVjdGVkUHJvY2VkdXJlLnF1ZXJ5KGFzeW5jICh7IGN0eCB9KSA9PiAoeyBtZW1iZXJzaGlwOiBhd2FpdCBkYi5nZXRDdXJyZW50TWVtYmVyc2hpcChjdHgudXNlci5pZCkgfSkpLAogICAgaGlzdG9yeTogcHJvdGVjdGVkUHJvY2VkdXJlLnF1ZXJ5KGFzeW5jICh7IGN0eCB9KSA9PiBkYi5saXN0VXNlck1lbWJlcnNoaXBzKGN0eC51c2VyLmlkKSksCiAgICBvcmRlcnM6IHByb3RlY3RlZFByb2NlZHVyZS5xdWVyeShhc3luYyAoeyBjdHggfSkgPT4gZGIubGlzdFVzZXJPcmRlcnMoY3R4LnVzZXIuaWQpKSwKICAgIGNoZWNrb3V0OiBwcm90ZWN0ZWRQcm9jZWR1cmUuaW5wdXQoei5vYmplY3QoeyBwbGFuOiB6LmVudW0oWyJhbm51YWwiLCAibGlmZXRpbWUiXSkgfSkpLm11dGF0aW9uKGFzeW5jICh7IGN0eCwgaW5wdXQgfSkgPT4gewogICAgICBjb25zdCBvcmlnaW4gPSBjdHgucmVxLmhlYWRlcnMub3JpZ2luOwogICAgICBpZiAoIW9yaWdpbiB8fCBBcnJheS5pc0FycmF5KG9yaWdpbikpIHRocm93IG5ldyBUUlBDRXJyb3IoeyBjb2RlOiAiQkFEX1JFUVVFU1QiLCBtZXNzYWdlOiAi5peg5rOV6K+G5Yir5pSv5LuY5p2l5rqQ77yM6K+35LuO56uZ5YaF5YWl5Lya6aG16Z2i5Y+R6LW36LSt5Lmw44CCIiB9KTsKICAgICAgY29uc3QgY2hlY2tvdXRVcmwgPSBhd2FpdCBjcmVhdGVNZW1iZXJzaGlwQ2hlY2tvdXQoeyBwbGFuOiBpbnB1dC5wbGFuIGFzIE1lbWJlcnNoaXBQbGFuLCB1c2VyOiBjdHgudXNlciwgb3JpZ2luIH0pOwogICAgICByZXR1cm4geyBjaGVja291dFVybCB9OwogICAgfSksCiAgfSksCgogIGNvbnRlbnQ6IHJvdXRlcih7CiAgICBsaXN0OiBwdWJsaWNQcm9jZWR1cmUuaW5wdXQocGFnaW5hdGlvbklucHV0KS5xdWVyeShhc3luYyAoeyBpbnB1dCB9KSA9PiBkYi5saXN0UHVibGlzaGVkQ29udGVudChpbnB1dCkpLAogICAgZ2V0OiBwdWJsaWNQcm9jZWR1cmUuaW5wdXQoei5vYmplY3QoeyBpZDogei5udW1iZXIoKS5pbnQoKS5wb3NpdGl2ZSgpIH0pKS5xdWVyeShhc3luYyAoeyBjdHgsIGlucHV0IH0pID0+IHsKICAgICAgY29uc3QgaXRlbSA9IGF3YWl0IGRiLmdldENvbnRlbnRCeUlkKGlucHV0LmlkKTsKICAgICAgaWYgKCFpdGVtIHx8ICFpdGVtLmlzUHVibGlzaGVkKSB0aHJvdyBuZXcgVFJQQ0Vycm9yKHsgY29kZTogIk5PVF9GT1VORCIsIG1lc3NhZ2U6ICLlhoXlrrnkuI3lrZjlnKjmiJblsJrmnKrlj5HluIPjgIIiIH0pOwogICAgICBjb25zdCBtZW1iZXJzaGlwID0gY3R4LnVzZXIgPyBhd2FpdCBkYi5nZXRDdXJyZW50TWVtYmVyc2hpcChjdHgudXNlci5pZCkgOiB1bmRlZmluZWQ7CiAgICAgIGNvbnN0IGxvY2tlZCA9IGl0ZW0uaXNNZW1iZXJPbmx5ICYmICFtZW1iZXJzaGlwICYmIGN0eC51c2VyPy5yb2xlICE9PSAiYWRtaW4iOwogICAgICByZXR1cm4geyAuLi5pdGVtLCBib2R5OiBsb2NrZWQgPyBudWxsIDogaXRlbS5ib2R5LCB2aWRlb1VybDogbG9ja2VkID8gbnVsbCA6IGl0ZW0udmlkZW9VcmwsIGxvY2tlZCB9OwogICAgfSksCiAgfSksCgogIHRvcGljOiByb3V0ZXIoewogICAgbGlzdDogcHVibGljUHJvY2VkdXJlLnF1ZXJ5KCgpID0+IGRiLmxpc3RUb3BpY3MoKSksCiAgICBnZXQ6IG1lbWJlclByb2NlZHVyZS5pbnB1dCh6Lm9iamVjdCh7IGlkOiB6Lm51bWJlcigpLmludCgpLnBvc2l0aXZlKCkgfSkpLnF1ZXJ5KGFzeW5jICh7IGlucHV0IH0pID0+IHsKICAgICAgY29uc3QgZGV0YWlsID0gYXdhaXQgZGIuZ2V0VG9waWNEZXRhaWwoaW5wdXQuaWQpOwogICAgICBpZiAoIWRldGFpbCB8fCAhZGV0YWlsLnRvcGljLmlzUHVibGlzaGVkKSB0aHJvdyBuZXcgVFJQQ0Vycm9yKHsgY29kZTogIk5PVF9GT1VORCIsIG1lc3NhZ2U6ICLkuJPpopjkuI3lrZjlnKjmiJblsJrmnKrlj5HluIPjgIIiIH0pOwogICAgICByZXR1cm4gZGV0YWlsOwogICAgfSksCiAgfSksCgogIHFuYTogcm91dGVyKHsKICAgIGxpc3Q6IG1lbWJlclByb2NlZHVyZS5xdWVyeSgoKSA9PiBkYi5saXN0UXVlc3Rpb25zKCkpLAogICAgZ2V0OiBtZW1iZXJQcm9jZWR1cmUuaW5wdXQoei5vYmplY3QoeyBpZDogei5udW1iZXIoKS5pbnQoKS5wb3NpdGl2ZSgpIH0pKS5xdWVyeShhc3luYyAoeyBjdHgsIGlucHV0IH0pID0+IHsKICAgICAgY29uc3QgZGV0YWlsID0gYXdhaXQgZGIuZ2V0UXVlc3Rpb25EZXRhaWwoaW5wdXQuaWQsIGN0eC51c2VyLmlkKTsKICAgICAgaWYgKCFkZXRhaWwpIHRocm93IG5ldyBUUlBDRXJyb3IoeyBjb2RlOiAiTk9UX0ZPVU5EIiwgbWVzc2FnZTogIuaPkOmXruS4jeWtmOWcqOOAgiIgfSk7CiAgICAgIHJldHVybiBkZXRhaWw7CiAgICB9KSwKICAgIGNyZWF0ZVF1ZXN0aW9uOiBtZW1iZXJQcm9jZWR1cmUuaW5wdXQoei5vYmplY3QoeyB0aXRsZTogei5zdHJpbmcoKS5taW4oNCkubWF4KDI0MCksIGJvZHk6IHouc3RyaW5nKCkubWluKDQpLm1heCgxMDAwMCkgfSkpLm11dGF0aW9uKCh7IGN0eCwgaW5wdXQgfSkgPT4gZGIuY3JlYXRlUXVlc3Rpb24oY3R4LnVzZXIuaWQsIGlucHV0LnRpdGxlLCBpbnB1dC5ib2R5KSksCiAgICBjcmVhdGVBbnN3ZXI6IG1lbWJlclByb2NlZHVyZS5pbnB1dCh6Lm9iamVjdCh7IHF1ZXN0aW9uSWQ6IHoubnVtYmVyKCkuaW50KCkucG9zaXRpdmUoKSwgYm9keTogei5zdHJpbmcoKS5taW4oMikubWF4KDEwMDAwKSB9KSkubXV0YXRpb24oKHsgY3R4LCBpbnB1dCB9KSA9PiBkYi5jcmVhdGVBbnN3ZXIoY3R4LnVzZXIuaWQsIGlucHV0LnF1ZXN0aW9uSWQsIGlucHV0LmJvZHkpKSwKICAgIHRvZ2dsZUxpa2U6IG1lbWJlclByb2NlZHVyZS5pbnB1dCh6Lm9iamVjdCh7IGFuc3dlcklkOiB6Lm51bWJlcigpLmludCgpLnBvc2l0aXZlKCkgfSkpLm11dGF0aW9uKCh7IGN0eCwgaW5wdXQgfSkgPT4gZGIudG9nZ2xlQW5zd2VyTGlrZShjdHgudXNlci5pZCwgaW5wdXQuYW5zd2VySWQpKSwKICB9KSwKCiAgY2hlY2tpbjogcm91dGVyKHsKICAgIGxpc3RUYXNrczogbWVtYmVyUHJvY2VkdXJlLnF1ZXJ5KCgpID0+IGRiLmxpc3RDaGVja2luVGFza3MoKSksCiAgICBkYXNoYm9hcmQ6IG1lbWJlclByb2NlZHVyZS5pbnB1dCh6Lm9iamVjdCh7IHRhc2tJZDogei5udW1iZXIoKS5pbnQoKS5wb3NpdGl2ZSgpIH0pKS5xdWVyeShhc3luYyAoeyBpbnB1dCB9KSA9PiB7CiAgICAgIGNvbnN0IGRhc2hib2FyZCA9IGF3YWl0IGRiLmdldENoZWNraW5EYXNoYm9hcmQoaW5wdXQudGFza0lkKTsKICAgICAgaWYgKCFkYXNoYm9hcmQgfHwgIWRhc2hib2FyZC50YXNrLmlzUHVibGlzaGVkKSB0aHJvdyBuZXcgVFJQQ0Vycm9yKHsgY29kZTogIk5PVF9GT1VORCIsIG1lc3NhZ2U6ICLmiZPljaHku7vliqHkuI3lrZjlnKjjgIIiIH0pOwogICAgICByZXR1cm4gZGFzaGJvYXJkOwogICAgfSksCiAgICBzdWJtaXQ6IG1lbWJlclByb2NlZHVyZS5pbnB1dCh6Lm9iamVjdCh7IHRhc2tJZDogei5udW1iZXIoKS5pbnQoKS5wb3NpdGl2ZSgpLCBib2R5OiB6LnN0cmluZygpLm1heCgzMDAwKS5vcHRpb25hbCgpLCBpbWFnZVVybDogei5zdHJpbmcoKS5tYXgoMjA0OCkub3B0aW9uYWwoKSB9KSkubXV0YXRpb24oKHsgY3R4LCBpbnB1dCB9KSA9PiBkYi5jcmVhdGVDaGVja2luKHsgLi4uaW5wdXQsIHVzZXJJZDogY3R4LnVzZXIuaWQgfSkpLAogIH0pLAoKICBldmVudDogcm91dGVyKHsKICAgIGxpc3Q6IHB1YmxpY1Byb2NlZHVyZS5xdWVyeSgoKSA9PiBkYi5saXN0RXZlbnRzKCkpLAogICAgZ2V0OiBwdWJsaWNQcm9jZWR1cmUuaW5wdXQoei5vYmplY3QoeyBpZDogei5udW1iZXIoKS5pbnQoKS5wb3NpdGl2ZSgpIH0pKS5xdWVyeShhc3luYyAoeyBjdHgsIGlucHV0IH0pID0+IHsKICAgICAgY29uc3QgZGV0YWlsID0gYXdhaXQgZGIuZ2V0RXZlbnREZXRhaWwoaW5wdXQuaWQsIGN0eC51c2VyPy5pZCk7CiAgICAgIGlmICghZGV0YWlsIHx8ICFkZXRhaWwuZXZlbnQuaXNQdWJsaXNoZWQpIHRocm93IG5ldyBUUlBDRXJyb3IoeyBjb2RlOiAiTk9UX0ZPVU5EIiwgbWVzc2FnZTogIua0u+WKqOS4jeWtmOWcqOaIluWwmuacquWPkeW4g+OAgiIgfSk7CiAgICAgIHJldHVybiB7IGV2ZW50OiBkZXRhaWwuZXZlbnQsIHJlZ2lzdHJhdGlvbkNvdW50OiBkZXRhaWwucmVnaXN0cmF0aW9ucy5maWx0ZXIocm93ID0+IHJvdy5yZWdpc3RyYXRpb24uc3RhdHVzID09PSAicmVnaXN0ZXJlZCIpLmxlbmd0aCwgdmlld2VyUmVnaXN0cmF0aW9uOiBkZXRhaWwudmlld2VyUmVnaXN0cmF0aW9uIH07CiAgICB9KSwKICAgIHJlZ2lzdGVyOiBtZW1iZXJQcm9jZWR1cmUuaW5wdXQoei5vYmplY3QoeyBldmVudElkOiB6Lm51bWJlcigpLmludCgpLnBvc2l0aXZlKCkgfSkpLm11dGF0aW9uKCh7IGN0eCwgaW5wdXQgfSkgPT4gZGIucmVnaXN0ZXJGb3JFdmVudChpbnB1dC5ldmVudElkLCBjdHgudXNlci5pZCkpLAogIH0pLAoKICByZXNvdXJjZTogcm91dGVyKHsKICAgIGxpc3Q6IG1lbWJlclByb2NlZHVyZS5xdWVyeSgoKSA9PiBkYi5saXN0UmVzb3VyY2VzKCkpLAogIH0pLAoKICB1cGxvYWQ6IHJvdXRlcih7CiAgICBmaWxlOiBwcm90ZWN0ZWRQcm9jZWR1cmUuaW5wdXQoZmlsZUlucHV0KS5tdXRhdGlvbihhc3luYyAoeyBjdHgsIGlucHV0IH0pID0+IHsKICAgICAgaWYgKGlucHV0LnB1cnBvc2UgPT09ICJyZXNvdXJjZSIgJiYgY3R4LnVzZXIucm9sZSAhPT0gImFkbWluIikgdGhyb3cgbmV3IFRSUENFcnJvcih7IGNvZGU6ICJGT1JCSURERU4iLCBtZXNzYWdlOiAi5Y+q5pyJ566h55CG5ZGY5Y+v5LiK5Lyg5a2m5Lmg6LWE5rqQ44CCIiB9KTsKICAgICAgaWYgKGlucHV0LmJhc2U2NC5sZW5ndGggPiAxNV8wMDBfMDAwKSB0aHJvdyBuZXcgVFJQQ0Vycm9yKHsgY29kZTogIlBBWUxPQURfVE9PX0xBUkdFIiwgbWVzc2FnZTogIuWNleS4quaWh+S7tuivt+aOp+WItuWcqCAxME1CIOS7peWGheOAgiIgfSk7CiAgICAgIGNvbnN0IHJhdyA9IGlucHV0LmJhc2U2NC5pbmNsdWRlcygiLCIpID8gaW5wdXQuYmFzZTY0LnNwbGl0KCIsIilbMV0gOiBpbnB1dC5iYXNlNjQ7CiAgICAgIGNvbnN0IHNhZmVGaWxlTmFtZSA9IGlucHV0LmZpbGVOYW1lLnJlcGxhY2UoL1teYS16QS1aMC05Ll8tXS9nLCAiXyIpOwogICAgICBjb25zdCB7IGtleSwgdXJsIH0gPSBhd2FpdCBzdG9yYWdlUHV0KGAke2lucHV0LnB1cnBvc2V9LyR7Y3R4LnVzZXIuaWR9LyR7c2FmZUZpbGVOYW1lfWAsIEJ1ZmZlci5mcm9tKHJhdywgImJhc2U2NCIpLCBpbnB1dC5jb250ZW50VHlwZSk7CiAgICAgIHJldHVybiB7IGtleSwgdXJsLCBmaWxlTmFtZTogaW5wdXQuZmlsZU5hbWUgfTsKICAgIH0pLAogIH0pLAoKICBhZG1pbjogcm91dGVyKHsKICAgIG92ZXJ2aWV3OiBhZG1pblByb2NlZHVyZS5xdWVyeShhc3luYyAoKSA9PiB7CiAgICAgIGNvbnN0IFtjb250ZW50LCB0b3BpYywgdGFzaywgZXZlbnQsIHJlc291cmNlLCBtZW1iZXJzaGlwXSA9IGF3YWl0IFByb21pc2UuYWxsKFtkYi5saXN0QWRtaW5Db250ZW50KCksIGRiLmxpc3RUb3BpY3ModHJ1ZSksIGRiLmxpc3RDaGVja2luVGFza3ModHJ1ZSksIGRiLmxpc3RFdmVudHModHJ1ZSksIGRiLmxpc3RSZXNvdXJjZXModHJ1ZSksIGRiLmxpc3RNZW1iZXJzaGlwcygpXSk7CiAgICAgIHJldHVybiB7IGNvdW50czogeyBjb250ZW50OiBjb250ZW50Lmxlbmd0aCwgdG9waWNzOiB0b3BpYy5sZW5ndGgsIHRhc2tzOiB0YXNrLmxlbmd0aCwgZXZlbnRzOiBldmVudC5sZW5ndGgsIHJlc291cmNlczogcmVzb3VyY2UubGVuZ3RoLCBtZW1iZXJzaGlwczogbWVtYmVyc2hpcC5sZW5ndGggfSB9OwogICAgfSksCiAgICBjb250ZW50TGlzdDogYWRtaW5Qcm9jZWR1cmUucXVlcnkoKCkgPT4gZGIubGlzdEFkbWluQ29udGVudCgpKSwKICAgIHNhdmVDb250ZW50OiBhZG1pblByb2NlZHVyZS5pbnB1dChjb250ZW50SW5wdXQpLm11dGF0aW9uKCh7IGN0eCwgaW5wdXQgfSkgPT4gZGIuc2F2ZUNvbnRlbnQoeyAuLi5pbnB1dCwgdmlkZW9Vcmw6IGlucHV0LnZpZGVvVXJsIHx8IHVuZGVmaW5lZCwgY292ZXJJbWFnZVVybDogaW5wdXQuY292ZXJJbWFnZVVybCB8fCB1bmRlZmluZWQsIGF1dGhvcklkOiBjdHgudXNlci5pZCB9KSksCiAgICB0b3BpY0xpc3Q6IGFkbWluUHJvY2VkdXJlLnF1ZXJ5KCgpID0+IGRiLmxpc3RUb3BpY3ModHJ1ZSkpLAogICAgc2F2ZVRvcGljOiBhZG1pblByb2NlZHVyZS5pbnB1dCh0b3BpY0lucHV0KS5tdXRhdGlvbigoeyBjdHgsIGlucHV0IH0pID0+IGRiLnNhdmVUb3BpYyh7IC4uLmlucHV0LCBjb3ZlckltYWdlVXJsOiBpbnB1dC5jb3ZlckltYWdlVXJsIHx8IHVuZGVmaW5lZCwgYXV0aG9ySWQ6IGN0eC51c2VyLmlkIH0pKSwKICAgIGFkZFRvcGljTGVzc29uOiBhZG1pblByb2NlZHVyZS5pbnB1dCh6Lm9iamVjdCh7IHRvcGljSWQ6IHoubnVtYmVyKCkuaW50KCkucG9zaXRpdmUoKSwgY29udGVudElkOiB6Lm51bWJlcigpLmludCgpLnBvc2l0aXZlKCksIHNvcnRPcmRlcjogei5udW1iZXIoKS5pbnQoKS5taW4oMCkgfSkpLm11dGF0aW9uKCh7IGlucHV0IH0pID0+IGRiLmFkZFRvcGljTGVzc29uKGlucHV0LnRvcGljSWQsIGlucHV0LmNvbnRlbnRJZCwgaW5wdXQuc29ydE9yZGVyKSksCiAgICB0YXNrTGlzdDogYWRtaW5Qcm9jZWR1cmUucXVlcnkoKCkgPT4gZGIubGlzdENoZWNraW5UYXNrcyh0cnVlKSksCiAgICBzYXZlVGFzazogYWRtaW5Qcm9jZWR1cmUuaW5wdXQodGFza0lucHV0KS5tdXRhdGlvbigoeyBjdHgsIGlucHV0IH0pID0+IGRiLnNhdmVDaGVja2luVGFzayh7IC4uLmlucHV0LCBhdXRob3JJZDogY3R4LnVzZXIuaWQgfSkpLAogICAgZXZlbnRMaXN0OiBhZG1pblByb2NlZHVyZS5xdWVyeSgoKSA9PiBkYi5saXN0RXZlbnRzKHRydWUpKSwKICAgIGdldEV2ZW50UmVnaXN0cmF0aW9uczogYWRtaW5Qcm9jZWR1cmUuaW5wdXQoei5vYmplY3QoeyBldmVudElkOiB6Lm51bWJlcigpLmludCgpLnBvc2l0aXZlKCkgfSkpLnF1ZXJ5KGFzeW5jICh7IGlucHV0IH0pID0+IHsKICAgICAgY29uc3QgZGV0YWlsID0gYXdhaXQgZGIuZ2V0RXZlbnREZXRhaWwoaW5wdXQuZXZlbnRJZCk7CiAgICAgIGlmICghZGV0YWlsKSB0aHJvdyBuZXcgVFJQQ0Vycm9yKHsgY29kZTogIk5PVF9GT1VORCIsIG1lc3NhZ2U6ICLmtLvliqjkuI3lrZjlnKjjgIIiIH0pOwogICAgICByZXR1cm4gZGV0YWlsOwogICAgfSksCiAgICBzYXZlRXZlbnQ6IGFkbWluUHJvY2VkdXJlLmlucHV0KGV2ZW50SW5wdXQpLm11dGF0aW9uKCh7IGN0eCwgaW5wdXQgfSkgPT4gZGIuc2F2ZUV2ZW50KHsgLi4uaW5wdXQsIGJhbm5lclVybDogaW5wdXQuYmFubmVyVXJsIHx8IHVuZGVmaW5lZCwgdmVudWU6IGlucHV0LnZlbnVlIHx8IHVuZGVmaW5lZCwgYXV0aG9ySWQ6IGN0eC51c2VyLmlkIH0pKSwKICAgIHJlc291cmNlTGlzdDogYWRtaW5Qcm9jZWR1cmUucXVlcnkoKCkgPT4gZGIubGlzdFJlc291cmNlcyh0cnVlKSksCiAgICBzYXZlUmVzb3VyY2U6IGFkbWluUHJvY2VkdXJlLmlucHV0KHJlc291cmNlSW5wdXQpLm11dGF0aW9uKCh7IGN0eCwgaW5wdXQgfSkgPT4gZGIuc2F2ZVJlc291cmNlKHsgLi4uaW5wdXQsIHByZXZpZXdVcmw6IGlucHV0LnByZXZpZXdVcmwgfHwgdW5kZWZpbmVkLCBhdXRob3JJZDogY3R4LnVzZXIuaWQgfSkpLAogICAgbWVtYmVyc2hpcExpc3Q6IGFkbWluUHJvY2VkdXJlLnF1ZXJ5KCgpID0+IGRiLmxpc3RNZW1iZXJzaGlwcygpKSwKICAgIG9yZGVyTGlzdDogYWRtaW5Qcm9jZWR1cmUucXVlcnkoKCkgPT4gZGIubGlzdE1lbWJlck9yZGVycygpKSwKICAgIHNldE1lbWJlcnNoaXBTdGF0dXM6IGFkbWluUHJvY2VkdXJlLmlucHV0KHoub2JqZWN0KHsgaWQ6IHoubnVtYmVyKCkuaW50KCkucG9zaXRpdmUoKSwgc3RhdHVzOiB6LmVudW0oWyJhY3RpdmUiLCAiaW5hY3RpdmUiLCAiZXhwaXJlZCIsICJjYW5jZWxlZCJdKSB9KSkubXV0YXRpb24oKHsgaW5wdXQgfSkgPT4gZGIuc2V0TWVtYmVyc2hpcFN0YXR1cyhpbnB1dC5pZCwgaW5wdXQuc3RhdHVzKSksCiAgICBzZXRGZWF0dXJlZEFuc3dlcjogYWRtaW5Qcm9jZWR1cmUuaW5wdXQoei5vYmplY3QoeyBhbnN3ZXJJZDogei5udW1iZXIoKS5pbnQoKS5wb3NpdGl2ZSgpLCBpc0ZlYXR1cmVkOiB6LmJvb2xlYW4oKSB9KSkubXV0YXRpb24oKHsgaW5wdXQgfSkgPT4gZGIuc2V0RmVhdHVyZWRBbnN3ZXIoaW5wdXQuYW5zd2VySWQsIGlucHV0LmlzRmVhdHVyZWQpKSwKICAgIHNldFBpbm5lZFF1ZXN0aW9uOiBhZG1pblByb2NlZHVyZS5pbnB1dCh6Lm9iamVjdCh7IHF1ZXN0aW9uSWQ6IHoubnVtYmVyKCkuaW50KCkucG9zaXRpdmUoKSwgaXNQaW5uZWQ6IHouYm9vbGVhbigpIH0pKS5tdXRhdGlvbigoeyBpbnB1dCB9KSA9PiBkYi5zZXRQaW5uZWRRdWVzdGlvbihpbnB1dC5xdWVzdGlvbklkLCBpbnB1dC5pc1Bpbm5lZCkpLAogICAgcXVlc3Rpb25MaXN0OiBhZG1pblByb2NlZHVyZS5xdWVyeSgoKSA9PiBkYi5saXN0UXVlc3Rpb25zKCkpLAogICAgcXVlc3Rpb25EZXRhaWw6IGFkbWluUHJvY2VkdXJlLmlucHV0KHoub2JqZWN0KHsgcXVlc3Rpb25JZDogei5udW1iZXIoKS5pbnQoKS5wb3NpdGl2ZSgpIH0pKS5xdWVyeShhc3luYyAoeyBpbnB1dCB9KSA9PiB7CiAgICAgIGNvbnN0IGRldGFpbCA9IGF3YWl0IGRiLmdldFF1ZXN0aW9uRGV0YWlsKGlucHV0LnF1ZXN0aW9uSWQpOwogICAgICBpZiAoIWRldGFpbCkgdGhyb3cgbmV3IFRSUENFcnJvcih7IGNvZGU6ICJOT1RfRk9VTkQiLCBtZXNzYWdlOiAi5o+Q6Zeu5LiN5a2Y5Zyo44CCIiB9KTsKICAgICAgcmV0dXJuIGRldGFpbDsKICAgIH0pLAogIH0pLAp9KTsKCmV4cG9ydCB0eXBlIEFwcFJvdXRlciA9IHR5cGVvZiBhcHBSb3V0ZXI7Cg==
+import { COOKIE_NAME } from "@shared/const";
+import { TRPCError } from "@trpc/server";
+import { z } from "zod";
+import { getSessionCookieOptions } from "./_core/cookies";
+import { systemRouter } from "./_core/systemRouter";
+import { protectedProcedure, publicProcedure, router } from "./_core/trpc";
+import * as db from "./db";
+import { adminProcedure, memberProcedure } from "./permissions";
+import { type MembershipPlan } from "./products";
+import { isPaymentProviderReady, listPaymentProviders, type PaymentProvider } from "./paymentProviders";
+import { createMembershipCheckout } from "./stripe";
+import { storagePut } from "./storage";
+
+const paginationInput = z.object({ category: z.string().optional(), tag: z.string().optional() }).optional();
+const fileInput = z.object({ fileName: z.string().min(1).max(255), contentType: z.string().min(1).max(120), base64: z.string().min(1), purpose: z.enum(["checkin", "resource"]) });
+const contentInput = z.object({ id: z.number().int().positive().optional(), title: z.string().min(2).max(240), excerpt: z.string().max(2000).optional(), body: z.string().max(100000).optional(), contentType: z.enum(["article", "video"]), videoUrl: z.string().url().optional().or(z.literal("")), coverImageUrl: z.string().url().optional().or(z.literal("")), category: z.string().min(1).max(80), tags: z.string().max(1024).optional(), isPublished: z.boolean(), isMemberOnly: z.boolean() });
+const topicInput = z.object({ id: z.number().int().positive().optional(), title: z.string().min(2).max(240), description: z.string().max(4000).optional(), coverImageUrl: z.string().url().optional().or(z.literal("")), sortOrder: z.number().int().min(0), isPublished: z.boolean() });
+const taskInput = z.object({ id: z.number().int().positive().optional(), title: z.string().min(2).max(240), description: z.string().max(4000).optional(), startsAt: z.coerce.date().optional(), endsAt: z.coerce.date().optional(), isPublished: z.boolean() });
+const eventInput = z.object({ id: z.number().int().positive().optional(), title: z.string().min(2).max(240), description: z.string().max(10000).optional(), eventType: z.enum(["online", "offline"]), venue: z.string().max(255).optional(), bannerUrl: z.string().url().optional().or(z.literal("")), capacity: z.number().int().min(0).max(100000), startsAt: z.coerce.date(), endsAt: z.coerce.date().optional(), isPublished: z.boolean() });
+const resourceInput = z.object({ id: z.number().int().positive().optional(), title: z.string().min(2).max(240), description: z.string().max(2000).optional(), category: z.string().min(1).max(80), fileName: z.string().min(1).max(255), fileKey: z.string().min(1).max(1024), fileUrl: z.string().min(1), previewUrl: z.string().url().optional().or(z.literal("")), isPublished: z.boolean() });
+
+export const appRouter = router({
+  system: systemRouter,
+  auth: router({
+    me: publicProcedure.query(opts => opts.ctx.user),
+    logout: publicProcedure.mutation(({ ctx }) => {
+      const cookieOptions = getSessionCookieOptions(ctx.req);
+      ctx.res.clearCookie(COOKIE_NAME, { ...cookieOptions, maxAge: -1 });
+      return {
+        success: true,
+      } as const;
+    }),
+  }),
+
+  membership: router({
+    status: protectedProcedure.query(async ({ ctx }) => ({ membership: await db.getCurrentMembership(ctx.user.id) })),
+    history: protectedProcedure.query(async ({ ctx }) => db.listUserMemberships(ctx.user.id)),
+    orders: protectedProcedure.query(async ({ ctx }) => db.listUserOrders(ctx.user.id)),
+    paymentOptions: publicProcedure.query(() => listPaymentProviders()),
+    checkout: protectedProcedure.input(z.object({ plan: z.enum(["annual", "lifetime"]), provider: z.enum(["stripe", "wechat_pay", "alipay"]).default("stripe") })).mutation(async ({ ctx, input }) => {
+      const origin = ctx.req.headers.origin;
+      if (!origin || Array.isArray(origin)) throw new TRPCError({ code: "BAD_REQUEST", message: "无法识别支付来源，请从站内入会页面发起购买。" });
+      if (!isPaymentProviderReady(input.provider as PaymentProvider)) throw new TRPCError({ code: "PRECONDITION_FAILED", message: input.provider === "wechat_pay" ? "微信支付正在等待商户签约与域名配置完成。" : "支付宝正在等待应用签约与安全密钥配置完成。" });
+      const checkoutUrl = await createMembershipCheckout({ plan: input.plan as MembershipPlan, user: ctx.user, origin });
+      return { checkoutUrl };
+    }),
+  }),
+
+  content: router({
+    list: publicProcedure.input(paginationInput).query(async ({ input }) => db.listPublishedContent(input)),
+    get: publicProcedure.input(z.object({ id: z.number().int().positive() })).query(async ({ ctx, input }) => {
+      const item = await db.getContentById(input.id);
+      if (!item || !item.isPublished) throw new TRPCError({ code: "NOT_FOUND", message: "内容不存在或尚未发布。" });
+      const membership = ctx.user ? await db.getCurrentMembership(ctx.user.id) : undefined;
+      const locked = item.isMemberOnly && !membership && ctx.user?.role !== "admin";
+      const completed = membership ? await db.isContentCompleted(ctx.user!.id, item.id) : false;
+      return { ...item, body: locked ? null : item.body, videoUrl: locked ? null : item.videoUrl, locked, completed, canTrackProgress: Boolean(membership) };
+    }),
+  }),
+
+  topic: router({
+    list: publicProcedure.query(() => db.listTopics()),
+    get: memberProcedure.input(z.object({ id: z.number().int().positive() })).query(async ({ ctx, input }) => {
+      const detail = await db.getTopicDetail(input.id, ctx.user.id);
+      if (!detail || !detail.topic.isPublished) throw new TRPCError({ code: "NOT_FOUND", message: "专题不存在或尚未发布。" });
+      return detail;
+    }),
+  }),
+
+  learning: router({
+    center: memberProcedure.query(({ ctx }) => db.getLearningCenter(ctx.user.id)),
+    setContentCompletion: memberProcedure.input(z.object({ contentId: z.number().int().positive(), completed: z.boolean() })).mutation(({ ctx, input }) => db.setContentCompletion(ctx.user.id, input.contentId, input.completed)),
+  }),
+
+  qna: router({
+    list: memberProcedure.query(() => db.listQuestions()),
+    get: memberProcedure.input(z.object({ id: z.number().int().positive() })).query(async ({ ctx, input }) => {
+      const detail = await db.getQuestionDetail(input.id, ctx.user.id);
+      if (!detail) throw new TRPCError({ code: "NOT_FOUND", message: "提问不存在。" });
+      return detail;
+    }),
+    createQuestion: memberProcedure.input(z.object({ title: z.string().min(4).max(240), body: z.string().min(4).max(10000) })).mutation(({ ctx, input }) => db.createQuestion(ctx.user.id, input.title, input.body)),
+    createAnswer: memberProcedure.input(z.object({ questionId: z.number().int().positive(), body: z.string().min(2).max(10000) })).mutation(({ ctx, input }) => db.createAnswer(ctx.user.id, input.questionId, input.body)),
+    toggleLike: memberProcedure.input(z.object({ answerId: z.number().int().positive() })).mutation(({ ctx, input }) => db.toggleAnswerLike(ctx.user.id, input.answerId)),
+  }),
+
+  checkin: router({
+    listTasks: memberProcedure.query(() => db.listCheckinTasks()),
+    dashboard: memberProcedure.input(z.object({ taskId: z.number().int().positive() })).query(async ({ input }) => {
+      const dashboard = await db.getCheckinDashboard(input.taskId);
+      if (!dashboard || !dashboard.task.isPublished) throw new TRPCError({ code: "NOT_FOUND", message: "打卡任务不存在。" });
+      return dashboard;
+    }),
+    submit: memberProcedure.input(z.object({ taskId: z.number().int().positive(), body: z.string().max(3000).optional(), imageUrl: z.string().max(2048).optional() })).mutation(({ ctx, input }) => db.createCheckin({ ...input, userId: ctx.user.id })),
+  }),
+
+  event: router({
+    list: publicProcedure.query(() => db.listEvents()),
+    get: publicProcedure.input(z.object({ id: z.number().int().positive() })).query(async ({ ctx, input }) => {
+      const detail = await db.getEventDetail(input.id, ctx.user?.id);
+      if (!detail || !detail.event.isPublished) throw new TRPCError({ code: "NOT_FOUND", message: "活动不存在或尚未发布。" });
+      return { event: detail.event, registrationCount: detail.registrations.filter(row => row.registration.status === "registered").length, viewerRegistration: detail.viewerRegistration };
+    }),
+    register: memberProcedure.input(z.object({ eventId: z.number().int().positive() })).mutation(({ ctx, input }) => db.registerForEvent(input.eventId, ctx.user.id)),
+  }),
+
+  resource: router({
+    list: memberProcedure.query(() => db.listResources()),
+  }),
+
+  upload: router({
+    file: protectedProcedure.input(fileInput).mutation(async ({ ctx, input }) => {
+      if (input.purpose === "resource" && ctx.user.role !== "admin") throw new TRPCError({ code: "FORBIDDEN", message: "只有管理员可上传学习资源。" });
+      if (input.base64.length > 15_000_000) throw new TRPCError({ code: "PAYLOAD_TOO_LARGE", message: "单个文件请控制在 10MB 以内。" });
+      const raw = input.base64.includes(",") ? input.base64.split(",")[1] : input.base64;
+      const safeFileName = input.fileName.replace(/[^a-zA-Z0-9._-]/g, "_");
+      const { key, url } = await storagePut(`${input.purpose}/${ctx.user.id}/${safeFileName}`, Buffer.from(raw, "base64"), input.contentType);
+      return { key, url, fileName: input.fileName };
+    }),
+  }),
+
+  admin: router({
+    overview: adminProcedure.query(async () => {
+      const [content, topic, task, event, resource, membership] = await Promise.all([db.listAdminContent(), db.listTopics(true), db.listCheckinTasks(true), db.listEvents(true), db.listResources(true), db.listMemberships()]);
+      return { counts: { content: content.length, topics: topic.length, tasks: task.length, events: event.length, resources: resource.length, memberships: membership.length } };
+    }),
+    contentList: adminProcedure.query(() => db.listAdminContent()),
+    saveContent: adminProcedure.input(contentInput).mutation(({ ctx, input }) => db.saveContent({ ...input, videoUrl: input.videoUrl || undefined, coverImageUrl: input.coverImageUrl || undefined, authorId: ctx.user.id })),
+    topicList: adminProcedure.query(() => db.listTopics(true)),
+    saveTopic: adminProcedure.input(topicInput).mutation(({ ctx, input }) => db.saveTopic({ ...input, coverImageUrl: input.coverImageUrl || undefined, authorId: ctx.user.id })),
+    addTopicLesson: adminProcedure.input(z.object({ topicId: z.number().int().positive(), contentId: z.number().int().positive(), sortOrder: z.number().int().min(0) })).mutation(({ input }) => db.addTopicLesson(input.topicId, input.contentId, input.sortOrder)),
+    taskList: adminProcedure.query(() => db.listCheckinTasks(true)),
+    saveTask: adminProcedure.input(taskInput).mutation(({ ctx, input }) => db.saveCheckinTask({ ...input, authorId: ctx.user.id })),
+    eventList: adminProcedure.query(() => db.listEvents(true)),
+    getEventRegistrations: adminProcedure.input(z.object({ eventId: z.number().int().positive() })).query(async ({ input }) => {
+      const detail = await db.getEventDetail(input.eventId);
+      if (!detail) throw new TRPCError({ code: "NOT_FOUND", message: "活动不存在。" });
+      return detail;
+    }),
+    saveEvent: adminProcedure.input(eventInput).mutation(({ ctx, input }) => db.saveEvent({ ...input, bannerUrl: input.bannerUrl || undefined, venue: input.venue || undefined, authorId: ctx.user.id })),
+    resourceList: adminProcedure.query(() => db.listResources(true)),
+    saveResource: adminProcedure.input(resourceInput).mutation(({ ctx, input }) => db.saveResource({ ...input, previewUrl: input.previewUrl || undefined, authorId: ctx.user.id })),
+    membershipList: adminProcedure.query(() => db.listMemberships()),
+    orderList: adminProcedure.query(() => db.listMemberOrders()),
+    setMembershipStatus: adminProcedure.input(z.object({ id: z.number().int().positive(), status: z.enum(["active", "inactive", "expired", "canceled"]) })).mutation(({ input }) => db.setMembershipStatus(input.id, input.status)),
+    setFeaturedAnswer: adminProcedure.input(z.object({ answerId: z.number().int().positive(), isFeatured: z.boolean() })).mutation(({ input }) => db.setFeaturedAnswer(input.answerId, input.isFeatured)),
+    setPinnedQuestion: adminProcedure.input(z.object({ questionId: z.number().int().positive(), isPinned: z.boolean() })).mutation(({ input }) => db.setPinnedQuestion(input.questionId, input.isPinned)),
+    questionList: adminProcedure.query(() => db.listQuestions()),
+    questionDetail: adminProcedure.input(z.object({ questionId: z.number().int().positive() })).query(async ({ input }) => {
+      const detail = await db.getQuestionDetail(input.questionId);
+      if (!detail) throw new TRPCError({ code: "NOT_FOUND", message: "提问不存在。" });
+      return detail;
+    }),
+  }),
+});
+
+export type AppRouter = typeof appRouter;
