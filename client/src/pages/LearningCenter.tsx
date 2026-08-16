@@ -1,17 +1,19 @@
 import { MemberGate } from "@/components/MemberGate";
 import { SiteShell } from "@/components/SiteShell";
 import { trpc } from "@/lib/trpc";
-import { CalendarDays, CheckCircle2, CircleDot, Crown, Flame, GraduationCap } from "lucide-react";
+import { CalendarDays, CheckCircle2, CircleDot, Crown, Flame, GraduationCap, RefreshCw, TriangleAlert } from "lucide-react";
 import { Link } from "wouter";
+import { resolveLearningCenterViewState } from "./learningCenterStatus";
 
 export default function LearningCenter() {
   return <SiteShell><main className="container py-10 sm:py-16"><MemberGate><LearningCenterBody /></MemberGate></main></SiteShell>;
 }
 
 function LearningCenterBody() {
-  const center = trpc.learning.center.useQuery();
-  if (center.isLoading) return <div className="h-[32rem] animate-pulse rounded-[1.5rem] bg-[#eadfcb]" />;
-  if (!center.data) return <p className="text-[#755e48]">学习中心暂时无法加载，请稍后重试。</p>;
+  const center = trpc.learning.center.useQuery(undefined, { retry: 1 });
+  const viewState = resolveLearningCenterViewState({ isLoading: center.isLoading, isError: center.isError, hasData: Boolean(center.data) });
+  if (viewState === "loading") return <LearningCenterLoading />;
+  if (viewState === "error" || !center.data) return <LearningCenterError onRetry={() => void center.refetch()} />;
   const data = center.data;
   const membershipLabel = data.membership?.plan === "lifetime" ? "终身会员" : "年度会员";
   const expiryLabel = data.membership?.plan === "lifetime" ? "长期有效" : data.membership?.expiresAt ? `有效至 ${new Date(data.membership.expiresAt).toLocaleDateString()}` : "有效期将在购买记录中更新";
@@ -27,3 +29,5 @@ function LearningCenterBody() {
 function Stat({ icon, label, value }: { icon: React.ReactNode; label: string; value: string }) { return <div className="rounded-xl border border-[#e2d1b8] bg-[#fffaf1] p-5"><div className="flex items-center gap-2 text-[#a0723a]">{icon}<span className="text-xs font-bold tracking-[.12em]">{label}</span></div><p className="display-serif mt-3 text-3xl text-[#3d2b1e]">{value}</p></div>; }
 function Empty({ label }: { label: string }) { return <p className="rounded-lg border border-dashed border-[#dcc5a7] p-4 text-sm leading-6 text-[#806955]">{label}</p>; }
 function ActivityCard({ icon, eyebrow, title, link, linkLabel, empty, children }: { icon: React.ReactNode; eyebrow: string; title: string; link: string; linkLabel: string; empty: string; children: React.ReactNode[] }) { return <section className="premium-card rounded-[1.4rem] p-6"><div className="flex items-start justify-between gap-4"><div><p className="flex items-center gap-1.5 text-xs font-bold tracking-[.16em] text-[#9b7041]">{icon}{eyebrow}</p><h2 className="display-serif mt-2 text-2xl text-[#3b291d]">{title}</h2></div><Link href={link} className="text-sm font-semibold text-[#855c31]">{linkLabel}</Link></div><div className="mt-6 grid gap-3">{children.length ? children : <Empty label={empty} />}</div></section>; }
+function LearningCenterLoading() { return <section aria-busy="true" aria-live="polite" className="rounded-[1.6rem] border border-[#e1cfb5] bg-[#fffaf1] p-6 sm:p-10"><p className="text-xs font-bold tracking-[.16em] text-[#9b7041]">MY LEARNING SPACE</p><h1 className="display-serif mt-3 text-3xl text-[#3b291d] sm:text-4xl">正在整理您的学习记录</h1><p className="mt-3 text-sm leading-6 text-[#755e48]">正在同步会员权益、专题进度和最近完成内容，请稍候。</p><div className="mt-7 grid gap-4 sm:grid-cols-3">{["会员权益", "专题进度", "最近完成"].map(label => <div key={label} className="animate-pulse rounded-xl border border-[#e7d9c5] bg-white/70 p-5"><p className="text-xs font-bold tracking-[.12em] text-[#9b7041]">{label}</p><div className="mt-4 h-7 rounded bg-[#eadfcb]" /></div>)}</div></section>; }
+function LearningCenterError({ onRetry }: { onRetry: () => void }) { return <section role="alert" className="rounded-[1.6rem] border border-[#e1cfb5] bg-[#fffaf1] p-6 text-center sm:p-10"><TriangleAlert className="mx-auto size-7 text-[#a57438]" /><h1 className="display-serif mt-3 text-2xl text-[#3b291d]">学习记录暂时无法加载</h1><p className="mx-auto mt-3 max-w-lg text-sm leading-6 text-[#755e48]">请检查网络后重新加载。您的会员资格和既有学习记录不会因本次查询失败而丢失。</p><button type="button" onClick={onRetry} className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#3a291e] px-4 py-2 text-sm font-semibold text-[#fff9ed] transition hover:bg-[#523928] active:scale-[.97]"><RefreshCw className="size-4" />重新加载</button></section>; }
